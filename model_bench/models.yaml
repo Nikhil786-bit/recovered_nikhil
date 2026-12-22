@@ -1,0 +1,145 @@
+# Isolated OCR benchmark model configuration.
+#
+# Every repo id / command / prompt / generation setting below was copied from
+# the official model card or official repository (URLs are in the comments).
+# Anything that could not be verified is marked with TODO(verify: ...) and is
+# also listed in unverified.json.
+#
+# Adapter types (see adapters.py):
+#   paddle  : local PaddleOCRVL pipeline (pipeline_version)
+#   openai  : OpenAI-compatible /v1/chat/completions server (vLLM/SGLang)
+#   command : CLI reading one image and printing markdown/HTML/JSON to stdout
+#   replay  : read saved outputs from a directory (tests/offline)
+#
+# Relative `python` paths are resolved against the model_bench/ folder.
+
+models:
+  paddle16:
+    display_name: PaddleOCR-VL-1.6
+    type: paddle
+    pipeline_version: "v1.6"
+    # Optional: interpreter of the PaddleOCR-VL venv. If set, bench.py invokes
+    # run_paddle_one_image.py with it (isolated venv). If omitted, paddleocr is
+    # imported in the interpreter running bench.py.
+    # python: "envs/paddle16.venv/bin/python"
+    huggingface_id: "PaddlePaddle/PaddleOCR-VL-1.6"
+    # Official source: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6
+    #   Section "Basic Usage":
+    #     paddleocr doc_parser -i <image> --pipeline_version v1.6
+    #     from paddleocr import PaddleOCRVL
+    #     pipeline = PaddleOCRVL(pipeline_version="v1.6")
+    #     output = pipeline.predict("<image>")
+    #   Install (same card):
+    #     python -m pip install paddlepaddle-gpu==3.2.1 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
+    #     python -m pip install -U "paddleocr[doc-parser]>=3.6.0"
+    #   Optional external VLM server (same card, "Accelerate VLM Inference via
+    #   Optimized Inference Servers"): paddleocr genai_server ... --port 8080 --backend vllm
+
+  teleocr:
+    display_name: TeleOCR
+    type: command
+    command: ["{python}", "run_teleocr_one_image.py", "--image", "{image}"]
+    python: "envs/teleocr.venv/bin/python"
+    model_id: "StarDoc-AI/TeleOCR"
+    huggingface_id: "XingChen-AGI/TeleOCR"
+    # Official sources:
+    #   HF model card: https://huggingface.co/XingChen-AGI/TeleOCR
+    #     (https://huggingface.co/StarDoc-AI/TeleOCR redirects to XingChen-AGI/TeleOCR)
+    #   GitHub: https://github.com/caipeng328/TeleOCR
+    # Official inference (GitHub README "Inference"):
+    #   git clone https://github.com/caipeng328/TeleOCR.git && pip install -e .
+    #   python infer.py --image_sub_path <dir> --result_save_path <dir> --use_async \
+    #       --override model_path="StarDoc-AI/TeleOCR" BACKEND="vllm-async-engine" LAYOUT_MODE="Detection"
+    # Config defaults (TeleOCR/config.py, README parameter table):
+    #   BACKEND: vllm-engine / vllm-async-engine
+    #   LAYOUT_MODE: Detection / Segmentation
+    #   MAX_MODEL_LEN=16384, GPU_MEMORY_UTILIZATION=0.95, MAX_PIXELS=8000*8000
+    # The model card documents a pipeline (layout + recognition) via infer.py /
+    # TeleOCR.engine.do_parse; it does NOT document a standalone prompt string or
+    # an OpenAI-compatible server. run_teleocr_one_image.py wraps the official
+    # do_parse pipeline for a single image.
+    # TODO(verify): a single-image VLM prompt/chat template is not documented on
+    # the model card; confirm in https://github.com/caipeng328/TeleOCR before
+    # attempting a direct vLLM chat-only integration.
+
+  ovisocr2:
+    display_name: OvisOCR2
+    type: command
+    command: ["{python}", "run_ovisocr2_one_image.py", "--image", "{image}"]
+    python: "envs/ovisocr2.venv/bin/python"
+    model_id: "ATH-MaaS/OvisOCR2"
+    # Official source: https://huggingface.co/ATH-MaaS/OvisOCR2 (section "Inference")
+    # Official prompt (verbatim from the model card):
+    prompt: >-
+      Extract all readable content from the image in natural human reading order and output the result as a single Markdown document. For charts or images, represent them using an HTML image tag: <img src="images/bbox_{left}_{top}_{right}_{bottom}.jpg" />, where left, top, right, bottom are bounding box coordinates scaled to [0, 1000). Format formulas as LaTeX. Format tables as HTML: <table>...</table>. Transcribe all other text as standard Markdown. Preserve the original text without translation or paraphrasing.
+    # Official generation settings (same card):
+    #   SamplingParams(max_tokens=16384, temperature=0.0)
+    #   chat template: apply_chat_template(..., add_generation_prompt=True, enable_thinking=False)
+    #   vllm LLM(...): tensor_parallel_size=1, gpu_memory_utilization=0.8, gdn_prefill_backend="triton"
+    #   mm_processor_kwargs images_kwargs: min_pixels=448*448, max_pixels=2880*2880
+    #   install: pip install "vllm==0.22.1" pillow
+    generation:
+      max_tokens: 16384
+      temperature: 0.0
+      enable_thinking: false
+    # TODO(verify): the card documents the in-process vLLM LLM API (used by the
+    # command runner), not `vllm serve`; serve_ovisocr2.sh is therefore marked
+    # TODO(verify).
+
+  glm_ocr:
+    display_name: GLM-OCR
+    type: openai
+    base_url: "http://127.0.0.1:8003/v1"
+    model: "glm-ocr"
+    api_key: "EMPTY"
+    # Official sources:
+    #   HF model card: https://huggingface.co/zai-org/GLM-OCR
+    #   GitHub: https://github.com/zai-org/GLM-OCR (section "Option 2: Self-host with vLLM / SGLang")
+    #   vLLM recipe: https://recipes.vllm.ai/zai-org/GLM-OCR
+    # Official vLLM launch (GitHub README):
+    #   pip install "transformers>=5.3.0"
+    #   vllm serve zai-org/GLM-OCR --port 8080 \
+    #     --speculative-config '{"method": "mtp", "num_speculative_tokens": 3}' \
+    #     --served-model-name glm-ocr
+    # Official client (vLLM recipe "OpenAI SDK"):
+    #   messages = [{"role": "user", "content": [
+    #       {"type": "image_url", "image_url": {"url": ...}},
+    #       {"type": "text", "text": "Text Recognition:"}]}]
+    #   response = client.chat.completions.create(model="zai-org/GLM-OCR",
+    #       messages=messages, max_tokens=2048, temperature=0.0)
+    # Document parsing prompts supported by the model card:
+    #   "Text Recognition:", "Formula Recognition:", "Table Recognition:"
+    prompt: "Text Recognition:"
+    max_tokens: 2048
+    temperature: 0.0
+    # TODO(verify): the HF card strongly recommends the GLM-OCR SDK (layout
+    # analysis + parallel recognition via PP-DocLayout-V3). This entry uses the
+    # documented model-only vLLM/OpenAI path; if you want the SDK two-stage
+    # pipeline, verify its output format before integrating.
+    # TODO(verify): whether one prompt ("Text Recognition:") covers tables on
+    # full-page invoices; the card lists separate table/formula prompts.
+
+  mineru:
+    display_name: MinerU2.5-Pro
+    type: command
+    command: ["{python}", "run_mineru_one_image.py", "--image", "{image}"]
+    python: "envs/mineru.venv/bin/python"
+    model_id: "opendatalab/MinerU2.5-Pro-2605-1.2B"
+    # Official sources:
+    #   HF model card: https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B
+    #   GitHub: https://github.com/opendatalab/MinerU
+    # Official API (HF card "1.2 transformers Example" / "1.3 vllm-engine Example"):
+    #   pip install "mineru-vl-utils[transformers]"
+    #   model = Qwen2VLForConditionalGeneration.from_pretrained(
+    #       "opendatalab/MinerU2.5-Pro-2605-1.2B", dtype="auto", device_map="auto")
+    #   processor = AutoProcessor.from_pretrained(
+    #       "opendatalab/MinerU2.5-Pro-2605-1.2B", use_fast=True)
+    #   client = MinerUClient(backend="transformers", model=model, processor=processor,
+    #                         image_analysis=False)
+    #   content_list = client.two_step_extract(Image.open("..."))
+    #   md_res = json2md(content_list)
+    # Official CLI (GitHub README): mineru >=4.0,<5
+    #   mineru parse document.pdf
+    # TODO(verify): whether the `mineru` CLI default tier loads exactly
+    # opendatalab/MinerU2.5-Pro-2605-1.2B (card uses MinerUClient directly, so
+    # run_mineru_one_image.py uses the documented MinerUClient API).

@@ -1,0 +1,36 @@
+{
+  "label": "published, not measured here",
+  "note": "Vendor-published OmniDocBench scores for general documents, as supplied in the task brief. These are NOT results of this benchmark and were not measured on this dataset. Verify against the OmniDocBench leaderboard / official model cards before external use.",
+  "scores": [
+    {
+      "model": "teleocr",
+      "display_name": "TeleOCR",
+      "score": 96.91,
+      "source": "published vendor score (task brief); see unverified.json for observed model-card table differences"
+    },
+    {
+      "model": "ovisocr2",
+      "display_name": "OvisOCR2",
+      "score": 96.47,
+      "source": "published vendor score (task brief); see unverified.json for observed model-card table differences"
+    },
+    {
+      "model": "paddle16",
+      "display_name": "PaddleOCR-VL-1.6",
+      "score": 96.34,
+      "source": "published vendor score (task brief); https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6"
+    },
+    {
+      "model": "mineru",
+      "display_name": "MinerU2.5-Pro",
+      "score": 95.75,
+      "source": "published vendor score (task brief); https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B"
+    },
+    {
+      "model": "glm_ocr",
+      "display_name": "GLM-OCR",
+      "score": 95.22,
+      "source": "published vendor score (task brief); https://huggingface.co/zai-org/GLM-OCR"
+    }
+  ]
+}

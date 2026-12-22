@@ -1,0 +1,318 @@
+cd /home/ekak-11/Desktop/Nikhil/documents/ocr
+
+cat > benchmark_ocr_models.py <<'PY'
+import json
+import re
+import difflib
+from pathlib import Path
+import pandas as pd
+
+BASE = Path(__file__).resolve().parent
+
+PADDLE = BASE / "output_pagewise" / "China"
+LITE = BASE / "liteparse_batch_output"
+OUT = BASE / "ocr_model_comparison"
+
+OUT.mkdir(exist_ok=True)
+
+REPORT = OUT / "OCR_Model_Benchmark.xlsx"
+
+DOCUMENTS = {
+    "Bill of Export": {
+        "paddle": PADDLE / "9945158 BE",
+        "lite": LITE / "9945158 BE-1.md",
+    },
+    "Commercial Invoice": {
+        "paddle": PADDLE / "CNIN00298A",
+        "lite": LITE / "CNIN00298A.md",
+    },
+    "Customs Document": {
+        "paddle": PADDLE / "HAWB (CNIN00298)",
+        "lite": LITE / "HAWB (CNIN00298).md",
+    },
+}
+
+
+def clean(text):
+    text = str(text or "")
+    text = re.sub(r"<[^>]*>", " ", text)
+    text = re.sub(r"\s+", " ", text)
+    return text.strip()
+
+
+def read_paddle(path):
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as error:
+        return "", "Unreadable JSON", None, str(error)
+
+    status = data.get("status", "unknown")
+    processing_time = data.get("processing_time_seconds")
+    error = data.get("error", "")
+
+    if status != "success":
+        return "", status, processing_time, error
+
+    extracted = []
+
+    def walk(obj):
+        if isinstance(obj, dict):
+            content = obj.get("block_content")
+            if isinstance(content, str) and content.strip():
+                extracted.append(content)
+
+            for key, value in obj.items():
+                if key != "block_content":
+                    walk(value)
+
+        elif isinstance(obj, list):
+            for item in obj:
+                walk(item)
+
+    walk(data.get("result", []))
+
+    return clean(" ".join(extracted)), status, processing_time, ""
+
+
+def normalize(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def text_similarity(a, b):
+    a = normalize(a)
+    b = normalize(b)
+
+    if not a or not b:
+        return 0
+
+    return round(
+        difflib.SequenceMatcher(None, a, b).ratio() * 100, 2
+    )
+
+
+def extract_fields(text):
+    patterns = {
+        "Invoice Value": [
+            r"(?:invoice\s*(?:total|value|amount)|total\s*invoice\s*value)"
+            r"\s*[:\-]?\s*(?:USD|INR|CNY)?\s*([\d,]+(?:\.\d+)?)"
+        ],
+        "Currency": [
+            r"\b(USD|INR|CNY|EUR|JPY|SGD)\b"
+        ],
+        "Assessment Value": [
+            r"(?:TOT\.?\s*ASS(?:ESSMENT)?\.?\s*VAL(?:UE)?|ASSESSMENT\s*VALUE)"
+            r"\s*[:\-]?\s*([\d,]+(?:\.\d+)?)"
+        ],
+        "Item Name": [
+            r"\b(MAGNETS?|PARTS?|COMPONENTS?)\b"
+        ],
+        "Item Description": [
+            r"(?:description|commodity|goods)\s*[:\-]?\s*"
+            r"([A-Z0-9 ,./()\-]{3,100})"
+        ],
+        "Item Quantity": [
+            r"(?:qty|quantity|no\.?\s*of\s*pieces)"
+            r"\s*[:\-]?\s*([\d,]+(?:\.\d+)?)"
+        ],
+        "Duty Amount": [
+            r"(?:total\s*duty|duty\s*amount|14\.?\s*TOTAL\s*DUTY)"
+            r"\s*[:\-]?\s*([\d,]+(?:\.\d+)?)"
+        ],
+    }
+
+    results = {}
+
+    for field, regexes in patterns.items():
+        values = []
+
+        for pattern in regexes:
+            matches = re.findall(pattern, text, flags=re.I)
+
+            for match in matches:
+                value = clean(match)
+                if value and value not in values:
+                    values.append(value)
+
+        results[field] = " | ".join(values[:8])
+
+    return results
+
+
+summary_rows = []
+page_rows = []
+field_rows = []
+raw_rows = []
+
+for document, paths in DOCUMENTS.items():
+
+    print(f"\nProcessing: {document}")
+
+    paddle_folder = paths["paddle"]
+    lite_file = paths["lite"]
+
+    lite_text = ""
+
+    if lite_file.exists():
+        lite_text = clean(
+            lite_file.read_text(
+                encoding="utf-8",
+                errors="replace"
+            )
+        )
+    else:
+        print("WARNING: LiteParse output missing:", lite_file)
+
+    paddle_texts = []
+    paddle_times = []
+
+    page_files = sorted(paddle_folder.glob("page_*.json"))
+
+    for file in page_files:
+
+        text, status, seconds, error = read_paddle(file)
+
+        page_rows.append({
+            "Document": document,
+            "File": file.name,
+            "Status": status,
+            "Processing Time (seconds)": seconds,
+            "Extracted Characters": len(text),
+            "Error": error[:1000] if error else "",
+        })
+
+        if text:
+            paddle_texts.append(text)
+
+        if isinstance(seconds, (int, float)):
+            paddle_times.append(float(seconds))
+
+    paddle_text = clean(" ".join(paddle_texts))
+
+    similarity = text_similarity(paddle_text, lite_text)
+
+    summary_rows.append({
+        "Document": document,
+        "Paddle JSON Files": len(page_files),
+        "Paddle Successful Files": sum(
+            1 for row in page_rows
+            if row["Document"] == document
+            and row["Status"] == "success"
+        ),
+        "Paddle Failed Files": sum(
+            1 for row in page_rows
+            if row["Document"] == document
+            and row["Status"] != "success"
+        ),
+        "Paddle Processing Time (seconds)": round(
+            sum(paddle_times), 2
+        ),
+        "Paddle Characters": len(paddle_text),
+        "LiteParse Characters": len(lite_text),
+        "Text Similarity (%)": similarity,
+        "LiteParse Output": "Available" if lite_file.exists() else "Missing",
+    })
+
+    for model, text in [
+        ("PaddleOCR-VL", paddle_text),
+        ("LiteParse + OCRia Nano", lite_text),
+    ]:
+
+        raw_rows.append({
+            "Document": document,
+            "Model": model,
+            "Extracted Text": text,
+        })
+
+        fields = extract_fields(text)
+
+        for field, value in fields.items():
+            field_rows.append({
+                "Document": document,
+                "Model": model,
+                "Field": field,
+                "Candidate Value": value,
+                "Verification Status": "Needs Ground Truth Verification",
+            })
+
+
+summary = pd.DataFrame(summary_rows)
+pages = pd.DataFrame(page_rows)
+fields = pd.DataFrame(field_rows)
+raw = pd.DataFrame(raw_rows)
+
+methodology = pd.DataFrame([
+    {
+        "Metric": "Text Similarity",
+        "Explanation": "Normalized full-document text similarity. Not actual OCR accuracy."
+    },
+    {
+        "Metric": "Ground Truth",
+        "Explanation": "Original PDF values must be manually verified before calculating field accuracy."
+    },
+    {
+        "Metric": "Paddle Timing",
+        "Explanation": "Sum of processing_time_seconds recorded in Paddle JSON files."
+    },
+    {
+        "Metric": "LiteParse Timing",
+        "Explanation": "Not available in the supplied Markdown outputs; not estimated."
+    },
+    {
+        "Metric": "Field Extraction",
+        "Explanation": "Regex-based candidate extraction. Blank does not automatically mean OCR failure."
+    },
+    {
+        "Metric": "Page Comparison",
+        "Explanation": "Paddle output is page-wise JSON; LiteParse output is document-level Markdown."
+    },
+])
+
+with pd.ExcelWriter(REPORT, engine="openpyxl") as writer:
+
+    summary.to_excel(
+        writer, sheet_name="Overall Summary", index=False
+    )
+
+    pages.to_excel(
+        writer, sheet_name="Paddle Page Status", index=False
+    )
+
+    fields.to_excel(
+        writer, sheet_name="Field Candidates", index=False
+    )
+
+    raw.to_excel(
+        writer, sheet_name="Raw OCR Text", index=False
+    )
+
+    methodology.to_excel(
+        writer, sheet_name="Methodology", index=False
+    )
+
+    for sheet in writer.book.worksheets:
+
+        sheet.freeze_panes = "A2"
+        sheet.auto_filter.ref = sheet.dimensions
+
+        for column in sheet.columns:
+            max_length = max(
+                len(str(cell.value or ""))
+                for cell in list(column)[:200]
+            )
+
+            sheet.column_dimensions[
+                column[0].column_letter
+            ].width = min(max(max_length + 2, 14), 60)
+
+
+print("\n===================================")
+print("OCR BENCHMARK COMPLETED")
+print("===================================")
+print("Excel Report:", REPORT)
+print("\nDocument Summary:")
+print(summary.to_string(index=False))
+
+print("\nNOTE:")
+print("Text similarity is NOT actual OCR accuracy.")
+print("Verify extracted fields against original PDFs.")
+PY

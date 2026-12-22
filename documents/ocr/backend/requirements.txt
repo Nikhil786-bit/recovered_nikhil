@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+openpyxl
+pandas
+pymupdf
+# OCR (already present in the shared .venv_paddleocr_vl environment)
+paddleocr
+paddlepaddle-gpu

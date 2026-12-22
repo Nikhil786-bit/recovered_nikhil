@@ -1,0 +1,60 @@
+{
+  "note": "Items marked TODO(verify) in models.yaml, serve/ or runners. Check the official pages before trusting the related integration.",
+  "items": [
+    {
+      "file": "models.yaml (teleocr)",
+      "item": "No standalone single-image VLM prompt / chat template is documented on the HF model card; the benchmark uses the official TeleOCR pipeline (infer.py / TeleOCR.engine.do_parse).",
+      "where": "https://huggingface.co/XingChen-AGI/TeleOCR and https://github.com/caipeng328/TeleOCR"
+    },
+    {
+      "file": "models.yaml (teleocr)",
+      "item": "StarDoc-AI/TeleOCR on Hugging Face redirected to XingChen-AGI/TeleOCR when checked on 2026-12-22; confirm which id to pin in your environment.",
+      "where": "https://huggingface.co/StarDoc-AI/TeleOCR and https://huggingface.co/XingChen-AGI/TeleOCR"
+    },
+    {
+      "file": "envs/README.md (teleocr)",
+      "item": "Confirm whether `pip install -e .` in the TeleOCR repo also installs the out-of-tree vLLM plugin described in TeleOCR-vllm/README.md, or whether `pip install -e TeleOCR-vllm` is additionally required.",
+      "where": "https://github.com/caipeng328/TeleOCR/tree/main/TeleOCR-vllm"
+    },
+    {
+      "file": "serve/serve_teleocr.sh",
+      "item": "The TeleOCR card/repo does not document an OpenAI-compatible server; the vllm serve command in this script is a placeholder and is not the benchmark default (default adapter is the command runner).",
+      "where": "https://github.com/caipeng328/TeleOCR"
+    },
+    {
+      "file": "models.yaml (ovisocr2)",
+      "item": "The OvisOCR2 card documents the in-process vLLM LLM(...) API (used by run_ovisocr2_one_image.py), not `vllm serve`; confirm before using serve/serve_ovisocr2.sh or the openai adapter.",
+      "where": "https://huggingface.co/ATH-MaaS/OvisOCR2"
+    },
+    {
+      "file": "models.yaml (glm_ocr)",
+      "item": "The HF card recommends the GLM-OCR SDK (PP-DocLayout-V3 layout analysis + parallel recognition). This benchmark uses the documented model-only vLLM/OpenAI path with the 'Text Recognition:' prompt; verify whether one prompt covers tables on full-page invoices, or switch to the SDK two-stage pipeline.",
+      "where": "https://huggingface.co/zai-org/GLM-OCR and https://github.com/zai-org/GLM-OCR"
+    },
+    {
+      "file": "envs/README.md (glm_ocr)",
+      "item": "Model card GitHub says `transformers>=5.3.0`; the vLLM recipe says `transformers>=5.0.0` and recommends the nightly vLLM wheel. Pin versions after checking the current recipe.",
+      "where": "https://recipes.vllm.ai/zai-org/GLM-OCR"
+    },
+    {
+      "file": "models.yaml (mineru)",
+      "item": "Whether the MinerU 4.x CLI (`mineru parse <image>`) loads exactly opendatalab/MinerU2.5-Pro-2605-1.2B is not stated on the model card; the runner uses the documented MinerUClient API instead. Confirm 2605 is the intended Pro checkpoint (a 2604 version also exists).",
+      "where": "https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B and https://github.com/opendatalab/MinerU"
+    },
+    {
+      "file": "serve/serve_paddle16.sh",
+      "item": "The PaddleOCR-VL-1.6 card shows the genai_server command inside a Docker container with port 8080; confirm the local pip `paddleocr genai_server` flags and how to cap GPU memory (no documented flag was found on the card).",
+      "where": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6"
+    },
+    {
+      "file": "serve/serve_mineru.sh",
+      "item": "MinerU's local server port / OpenAI compatibility is not documented on the MinerU2.5-Pro card; the benchmark default for MinerU is the command runner, not a server.",
+      "where": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "file": "published_scores.json",
+      "item": "Published OmniDocBench numbers in the brief differ slightly from the model-card tables observed on 2026-12-22 (e.g. TeleOCR card table 96.87, OvisOCR2 96.58, PaddleOCR-VL-1.6 96.33). Verify against the official OmniDocBench leaderboard before quoting them.",
+      "where": "https://huggingface.co/XingChen-AGI/TeleOCR , https://huggingface.co/ATH-MaaS/OvisOCR2 , https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6"
+    }
+  ]
+}

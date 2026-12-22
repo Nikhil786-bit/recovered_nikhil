@@ -1,0 +1,3 @@
+country,document,pdf,doc_type
+China,HAWB (CNIN00298),/path/to/HAWB (CNIN00298).pdf,air_waybill
+India,sample_bill_of_entry,/path/to/sample_bill_of_entry.pdf,customs_document

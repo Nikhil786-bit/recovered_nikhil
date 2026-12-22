@@ -1,0 +1,8 @@
+# Benchmark core environment (bench.py / make_report.py / tests only).
+# Installed inside model_bench/envs/bench.venv; never added to product requirements.
+PyYAML==6.0.5
+matplotlib==3.11.2
+python-docx==1.2.0
+openpyxl==3.1.5
+pymupdf==2.3
+pytest==9.2.0
