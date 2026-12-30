@@ -1,0 +1,283 @@
+{
+  "status": "success",
+  "source_pdf": "c9cc1ad6e683412bb18589d57fdfae5c_SGIN00048.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_29/c9cc1ad6e683412bb18589d57fdfae5c_SGIN00048.pdf",
+  "country": "China",
+  "page": 2,
+  "dpi": 200,
+  "processing_time_seconds": 12.33,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.063,
+    "inference_seconds": 12.261,
+    "parse_seconds": 0.006
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [],
+      "preserved": [],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_29/doc_29_SGIN00048/_tmp_images/page_002.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 2339,
+        "height": 1653,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "figure_title",
+            "block_content": "<div style=\"text-align: center;\">INVOICE ATTACHED SHEETS Invoice No. SGIN00048</div>\n",
+            "block_bbox": [
+              1,
+              1,
+              1262,
+              60
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+              [
+                0.58135986328125,
+                2.3623275756835938
+              ],
+              [
+                1258.01171875,
+                0.8468914031982422
+              ],
+              [
+                1261.554443359375,
+                58.50808334350586
+              ],
+              [
+                3.39306640625,
+                59.73591995239258
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>NO.</td><td style='text-align: center; word-wrap: break-word;'>ORDER NO. (CUSTOMER ORDER REF NO.)</td><td style='text-align: center; word-wrap: break-word;'>PART NO.</td><td style='text-align: center; word-wrap: break-word;'>DESCRIPTION</td><td style='text-align: center; word-wrap: break-word;'>QTY</td><td style='text-align: center; word-wrap: break-word;'>UOM</td><td style='text-align: center; word-wrap: break-word;'>UNIT PRICE (USD)</td><td style='text-align: center; word-wrap: break-word;'>AMOUNT (USD)</td><td style='text-align: center; word-wrap: break-word;'>REMARKS</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>MSG05965 (DEC&#x27;25 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>M13C5110000</td><td style='text-align: center; word-wrap: break-word;'>SOLENOID ASSY,SHIFT</td><td style='text-align: center; word-wrap: break-word;'>900</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>2.730</td><td style='text-align: center; word-wrap: break-word;'>2,457.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>MSG05965 (DEC&#x27;25 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>M13D511000B</td><td style='text-align: center; word-wrap: break-word;'>SOLENOID ASSY,SHIFT LOCK</td><td style='text-align: center; word-wrap: break-word;'>10,800</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>3.077</td><td style='text-align: center; word-wrap: break-word;'>33,231.600</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'>MSG05965 (DEC&#x27;25 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>M13E504000C</td><td style='text-align: center; word-wrap: break-word;'>SOLENOID ASSY,SHIFT LOCK</td><td style='text-align: center; word-wrap: break-word;'>25,000</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>2.639</td><td style='text-align: center; word-wrap: break-word;'>65,975.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'>MSG05965 (DEC&#x27;25 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>ME83A1001C</td><td style='text-align: center; word-wrap: break-word;'>Solenoid Set</td><td style='text-align: center; word-wrap: break-word;'>4,000</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>1.729</td><td style='text-align: center; word-wrap: break-word;'>6,916.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>MSG05965 (DEC&#x27;25 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>MEF7A1102A</td><td style='text-align: center; word-wrap: break-word;'>Solenoid Shift Lock</td><td style='text-align: center; word-wrap: break-word;'>5,600</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>2.315</td><td style='text-align: center; word-wrap: break-word;'>12,964.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"8\">TOTAL 46,300 PC</td><td style='text-align: center; word-wrap: break-word;'>USD 121,543.60</td></tr></table>",
+            "block_bbox": [
+              0,
+              76,
+              2337,
+              1529
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_quad": [
+              [
+                -2.262451171875,
+                79.82745361328125
+              ],
+              [
+                2336.690673828125,
+                76.13385009765625
+              ],
+              [
+                2336.690673828125,
+                1527.42236328125
+              ],
+              [
+                -2.262451171875,
+                1529.351318359375
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 7,
+              "label": "figure_title",
+              "score": 0.44247275590896606,
+              "coordinate": [
+                1,
+                1,
+                1262,
+                60
+              ],
+              "order": null,
+              "quad": [
+                [
+                  0.58135986328125,
+                  2.3623275756835938
+                ],
+                [
+                  1258.01171875,
+                  0.8468914031982422
+                ],
+                [
+                  1261.554443359375,
+                  58.50808334350586
+                ],
+                [
+                  3.39306640625,
+                  59.73591995239258
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4999300241470337,
+              "coordinate": [
+                911,
+                13,
+                1263,
+                55
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  910.7927856445312,
+                  13.767009735107422
+                ],
+                [
+                  1262.3193359375,
+                  13.343591690063477
+                ],
+                [
+                  1262.6258544921875,
+                  55.08714294433594
+                ],
+                [
+                  911.1078491210938,
+                  55.34685516357422
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.9189555644989014,
+              "coordinate": [
+                0,
+                76,
+                2337,
+                1529
+              ],
+              "order": null,
+              "quad": [
+                [
+                  -2.262451171875,
+                  79.82745361328125
+                ],
+                [
+                  2336.690673828125,
+                  76.13385009765625
+                ],
+                [
+                  2336.690673828125,
+                  1527.42236328125
+                ],
+                [
+                  -2.262451171875,
+                  1529.351318359375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3572670817375183,
+              "coordinate": [
+                8,
+                1493,
+                276,
+                1535
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  7.6786651611328125,
+                  1494.851806640625
+                ],
+                [
+                  274.1963195800781,
+                  1493.0447998046875
+                ],
+                [
+                  275.5072326660156,
+                  1533.283935546875
+                ],
+                [
+                  8.943435668945312,
+                  1534.9737548828125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3342956602573395,
+              "coordinate": [
+                1879,
+                1470,
+                2325,
+                1510
+              ],
+              "order": 3,
+              "quad": [
+                [
+                  1879.3212890625,
+                  1470.971435546875
+                ],
+                [
+                  2325.129638671875,
+                  1470.4176025390625
+                ],
+                [
+                  2324.432373046875,
+                  1509.3848876953125
+                ],
+                [
+                  1879.06103515625,
+                  1509.8919677734375
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.22589111328125,
+            0.9974840879440308,
+            0.441281795501709,
+            -0.0008274174761027098,
+            -0.000287500093691051
+          ]
+        }
+      }
+    }
+  ]
+}

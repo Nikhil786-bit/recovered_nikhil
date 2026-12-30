@@ -1,0 +1,3045 @@
+{
+  "source_pdf": "a957787f35874a4982dd8849bb3ace3c_BL.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_47/a957787f35874a4982dd8849bb3ace3c_BL.pdf",
+  "ocr_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_47/doc_48_BL",
+  "page_count": 1,
+  "successful_pages": 1,
+  "failed_pages": 0,
+  "pages": [
+    {
+      "page": 1,
+      "status": "success",
+      "processing_time_seconds": 27.1,
+      "dpi": 200,
+      "blocks": [
+        {
+          "block_id": 0,
+          "block_label": "header",
+          "block_order": null,
+          "block_bbox": [
+            843,
+            68,
+            1538,
+            114
+          ],
+          "block_quad": [
+            [
+              843.332763671875,
+              67.83340454101562
+            ],
+            [
+              1537.9024658203125,
+              67.84978485107422
+            ],
+            [
+              1537.97705078125,
+              114.26231384277344
+            ],
+            [
+              843.370361328125,
+              114.24850463867188
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 0,
+          "raw_content": "Multimodal Transport Bill of Landing",
+          "text": "Multimodal Transport Bill of Landing",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 1,
+          "block_label": "text",
+          "block_order": 1,
+          "block_bbox": [
+            109,
+            139,
+            556,
+            174
+          ],
+          "block_quad": [
+            [
+              109.01084899902344,
+              138.7365264892578
+            ],
+            [
+              555.7442626953125,
+              140.63551330566406
+            ],
+            [
+              555.693115234375,
+              174.3328094482422
+            ],
+            [
+              108.99458312988281,
+              172.45558166503906
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 1,
+          "raw_content": "Consignor\n\nTOYOTA TSUSHO (SHANGHAI) CO.,LTD.",
+          "text": "Consignor TOYOTA TSUSHO (SHANGHAI) CO.,LTD.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 2,
+          "block_label": "text",
+          "block_order": 2,
+          "block_bbox": [
+            108,
+            157,
+            942,
+            284
+          ],
+          "block_quad": [
+            [
+              107.7005615234375,
+              157.25936889648438
+            ],
+            [
+              941.4119262695312,
+              158.26043701171875
+            ],
+            [
+              941.534912109375,
+              284.0938720703125
+            ],
+            [
+              107.65277099609375,
+              283.044921875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 2,
+          "raw_content": "TOYOTA TSUSHO (SHANGHAI) CO.,LTD.\n\n2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI\n\n200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA\n\nPACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE\n\n068809 PHONE +65 6222 3711 FAX +65 6222 5674\n\nB/L No. SHAMUN26020044",
+          "text": "TOYOTA TSUSHO (SHANGHAI) CO.,LTD. 2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI 200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA PACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE 068809 PHONE +65 6222 3711 FAX +65 6222 5674 B/L No. SHAMUN26020044",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 3,
+          "block_label": "text",
+          "block_order": 3,
+          "block_bbox": [
+            1022,
+            145,
+            1383,
+            187
+          ],
+          "block_quad": [
+            [
+              1021.97509765625,
+              145.23614501953125
+            ],
+            [
+              1382.779541015625,
+              144.9207763671875
+            ],
+            [
+              1382.9300537109375,
+              186.69830322265625
+            ],
+            [
+              1022.1503295898438,
+              186.8308868408203
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 3,
+          "raw_content": "",
+          "text": "",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 4,
+          "block_label": "text",
+          "block_order": 4,
+          "block_bbox": [
+            105,
+            297,
+            481,
+            330
+          ],
+          "block_quad": [
+            [
+              105.38902282714844,
+              297.3790588378906
+            ],
+            [
+              481.1704406738281,
+              297.36749267578125
+            ],
+            [
+              481.24761962890625,
+              329.48724365234375
+            ],
+            [
+              105.49446105957031,
+              329.5223693847656
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 4,
+          "raw_content": "TOYOTA TSUSHO INDIA PVT. LTD.",
+          "text": "TOYOTA TSUSHO INDIA PVT. LTD.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 5,
+          "block_label": "text",
+          "block_order": 5,
+          "block_bbox": [
+            102,
+            320,
+            808,
+            470
+          ],
+          "block_quad": [
+            [
+              101.60073852539062,
+              320.4521179199219
+            ],
+            [
+              807.3473510742188,
+              320.21832275390625
+            ],
+            [
+              807.5806274414062,
+              469.6306457519531
+            ],
+            [
+              101.666015625,
+              469.8804626464844
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 5,
+          "raw_content": "UNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN &\n\nABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454",
+          "text": "UNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN & ABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 6,
+          "block_label": "text",
+          "block_order": 6,
+          "block_bbox": [
+            109,
+            486,
+            358,
+            543
+          ],
+          "block_quad": [
+            [
+              108.5386734008789,
+              486.0422058105469
+            ],
+            [
+              357.94659423828125,
+              486.6933288574219
+            ],
+            [
+              358.04388427734375,
+              543.2565307617188
+            ],
+            [
+              108.54488372802734,
+              542.3449096679688
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 6,
+          "raw_content": "Notify address\n\nSAME AS CONSIGNEE",
+          "text": "Notify address SAME AS CONSIGNEE",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 7,
+          "block_label": "text",
+          "block_order": 7,
+          "block_bbox": [
+            479,
+            684,
+            640,
+            711
+          ],
+          "block_quad": [
+            [
+              478.9595031738281,
+              684.4439697265625
+            ],
+            [
+              640.4403076171875,
+              684.4224243164062
+            ],
+            [
+              640.479248046875,
+              711.2251586914062
+            ],
+            [
+              478.9410400390625,
+              711.2034912109375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 7,
+          "raw_content": "Place of receipt",
+          "text": "Place of receipt",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 8,
+          "block_label": "text",
+          "block_order": 8,
+          "block_bbox": [
+            493,
+            718,
+            706,
+            750
+          ],
+          "block_quad": [
+            [
+              493.281005859375,
+              718.6278686523438
+            ],
+            [
+              705.1554565429688,
+              718.4986572265625
+            ],
+            [
+              705.95068359375,
+              750.2840576171875
+            ],
+            [
+              494.0119323730469,
+              750.2996215820312
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 8,
+          "raw_content": "SHANGHAI, CHINA",
+          "text": "SHANGHAI, CHINA",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 9,
+          "block_label": "text",
+          "block_order": 9,
+          "block_bbox": [
+            110,
+            788,
+            820,
+            848
+          ],
+          "block_quad": [
+            [
+              110.27066040039062,
+              788.0516357421875
+            ],
+            [
+              820.2530517578125,
+              787.6945190429688
+            ],
+            [
+              820.245361328125,
+              847.3005981445312
+            ],
+            [
+              110.100341796875,
+              848.0770263671875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 9,
+          "raw_content": "CELSIUS NAPLES V.916W SHANGHAI, CHINA\n\nPort of discharge Place of delivery\n\nAOF CARGO",
+          "text": "CELSIUS NAPLES V.916W SHANGHAI, CHINA Port of discharge Place of delivery AOF CARGO",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 10,
+          "block_label": "text",
+          "block_order": 10,
+          "block_bbox": [
+            997,
+            359,
+            1399,
+            425
+          ],
+          "block_quad": [
+            [
+              997.0209350585938,
+              358.75372314453125
+            ],
+            [
+              1399.30126953125,
+              359.0528259277344
+            ],
+            [
+              1399.4990234375,
+              424.7201232910156
+            ],
+            [
+              997.1793212890625,
+              424.4962158203125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 10,
+          "raw_content": "",
+          "text": "",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 11,
+          "block_label": "text",
+          "block_order": 11,
+          "block_bbox": [
+            110,
+            863,
+            681,
+            892
+          ],
+          "block_quad": [
+            [
+              110.05630493164062,
+              862.9888916015625
+            ],
+            [
+              680.5325317382812,
+              862.534423828125
+            ],
+            [
+              680.7886962890625,
+              891.0509033203125
+            ],
+            [
+              110.15240478515625,
+              891.6898193359375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 11,
+          "raw_content": "MUNDRA, INDIA MUNDRA, INDIA",
+          "text": "MUNDRA, INDIA MUNDRA, INDIA",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 12,
+          "block_label": "text",
+          "block_order": 12,
+          "block_bbox": [
+            114,
+            892,
+            725,
+            922
+          ],
+          "block_quad": [
+            [
+              113.63784790039062,
+              892.0455322265625
+            ],
+            [
+              724.9201049804688,
+              892.240966796875
+            ],
+            [
+              724.9927978515625,
+              921.73681640625
+            ],
+            [
+              113.64959716796875,
+              921.616455078125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 12,
+          "raw_content": "Marks and numbers\n\nNumber and kind of packages\n\nLOGISTICS SHANGHAI CO., LTD.",
+          "text": "Marks and numbers Number and kind of packages LOGISTICS SHANGHAI CO., LTD.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 13,
+          "block_label": "text",
+          "block_order": 13,
+          "block_bbox": [
+            865,
+            455,
+            1539,
+            507
+          ],
+          "block_quad": [
+            [
+              865.42529296875,
+              455.18609619140625
+            ],
+            [
+              1538.3780517578125,
+              455.7519836425781
+            ],
+            [
+              1538.5152587890625,
+              507.0735168457031
+            ],
+            [
+              865.5194091796875,
+              506.51641845703125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 13,
+          "raw_content": "",
+          "text": "",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 14,
+          "block_label": "text",
+          "block_order": 14,
+          "block_bbox": [
+            878,
+            526,
+            1523,
+            577
+          ],
+          "block_quad": [
+            [
+              878.4669799804688,
+              526.3380737304688
+            ],
+            [
+              1523.280029296875,
+              526.8670654296875
+            ],
+            [
+              1523.42626953125,
+              576.851806640625
+            ],
+            [
+              878.58349609375,
+              576.3107299804688
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 14,
+          "raw_content": "OCEAN BILL OF LADING",
+          "text": "OCEAN BILL OF LADING",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 15,
+          "block_label": "text",
+          "block_order": 15,
+          "block_bbox": [
+            910,
+            598,
+            1473,
+            646
+          ],
+          "block_quad": [
+            [
+              910.4903564453125,
+              598.2261352539062
+            ],
+            [
+              1472.5433349609375,
+              598.5966186523438
+            ],
+            [
+              1472.76416015625,
+              646.2914428710938
+            ],
+            [
+              910.6737670898438,
+              645.880615234375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 15,
+          "raw_content": "(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE)\n\nNOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"",
+          "text": "(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE) NOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 16,
+          "block_label": "text",
+          "block_order": 16,
+          "block_bbox": [
+            875,
+            661,
+            1524,
+            691
+          ],
+          "block_quad": [
+            [
+              874.9383544921875,
+              661.0226440429688
+            ],
+            [
+              1523.99560546875,
+              661.3623657226562
+            ],
+            [
+              1524.2073974609375,
+              691.2888793945312
+            ],
+            [
+              875.0240478515625,
+              690.9105224609375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 16,
+          "raw_content": "THE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER",
+          "text": "THE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 17,
+          "block_label": "text",
+          "block_order": 17,
+          "block_bbox": [
+            895,
+            719,
+            1511,
+            791
+          ],
+          "block_quad": [
+            [
+              894.84326171875,
+              718.7584838867188
+            ],
+            [
+              1510.2176513671875,
+              718.870849609375
+            ],
+            [
+              1510.5166015625,
+              791.083251953125
+            ],
+            [
+              894.9574584960938,
+              790.5810546875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 17,
+          "raw_content": "Do not release D/O without original FBL unless telex released.",
+          "text": "Do not release D/O without original FBL unless telex released.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 18,
+          "block_label": "text",
+          "block_order": 18,
+          "block_bbox": [
+            895,
+            787,
+            1512,
+            855
+          ],
+          "block_quad": [
+            [
+              895.2220458984375,
+              787.2523803710938
+            ],
+            [
+              1512.218017578125,
+              787.8511962890625
+            ],
+            [
+              1512.45458984375,
+              854.7319946289062
+            ],
+            [
+              895.386962890625,
+              854.1153564453125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 18,
+          "raw_content": "Failure to comply shall be held responsible for damage and loss.",
+          "text": "Failure to comply shall be held responsible for damage and loss.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 19,
+          "block_label": "text",
+          "block_order": 19,
+          "block_bbox": [
+            847,
+            894,
+            1048,
+            923
+          ],
+          "block_quad": [
+            [
+              847.439208984375,
+              894.363525390625
+            ],
+            [
+              1048.1068115234375,
+              894.3923950195312
+            ],
+            [
+              1048.1080322265625,
+              922.9176025390625
+            ],
+            [
+              847.4328002929688,
+              922.8770141601562
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 19,
+          "raw_content": "Description of goods",
+          "text": "Description of goods",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 20,
+          "block_label": "text",
+          "block_order": 20,
+          "block_bbox": [
+            1174,
+            895,
+            1313,
+            925
+          ],
+          "block_quad": [
+            [
+              1174.005126953125,
+              895.0789794921875
+            ],
+            [
+              1313.046630859375,
+              895.1426391601562
+            ],
+            [
+              1313.0322265625,
+              925.141357421875
+            ],
+            [
+              1174.00048828125,
+              925.0843505859375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 20,
+          "raw_content": "Gross weight",
+          "text": "Gross weight",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 21,
+          "block_label": "text",
+          "block_order": 21,
+          "block_bbox": [
+            1397,
+            896,
+            1540,
+            925
+          ],
+          "block_quad": [
+            [
+              1396.8802490234375,
+              896.2465209960938
+            ],
+            [
+              1540.1385498046875,
+              896.2572021484375
+            ],
+            [
+              1540.492431640625,
+              924.5030517578125
+            ],
+            [
+              1397.2808837890625,
+              924.5194091796875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 21,
+          "raw_content": "Measurement",
+          "text": "Measurement",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 22,
+          "block_label": "text",
+          "block_order": 22,
+          "block_bbox": [
+            109,
+            948,
+            477,
+            979
+          ],
+          "block_quad": [
+            [
+              109.11801147460938,
+              947.6602783203125
+            ],
+            [
+              477.4171142578125,
+              947.661865234375
+            ],
+            [
+              477.45953369140625,
+              978.8399658203125
+            ],
+            [
+              109.14344787597656,
+              978.854736328125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 22,
+          "raw_content": "SHIPPER'S LOAD & COUNT S.T.C",
+          "text": "SHIPPER'S LOAD & COUNT S.T.C",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 23,
+          "block_label": "text",
+          "block_order": 23,
+          "block_bbox": [
+            1154,
+            953,
+            1555,
+            986
+          ],
+          "block_quad": [
+            [
+              1154.291015625,
+              952.8184204101562
+            ],
+            [
+              1555.0604248046875,
+              952.71435546875
+            ],
+            [
+              1555.077392578125,
+              985.6903686523438
+            ],
+            [
+              1154.4190673828125,
+              985.7041625976562
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 23,
+          "raw_content": "1,630.40 KGS 10.400 CBM",
+          "text": "1,630.40 KGS 10.400 CBM",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 24,
+          "block_label": "text",
+          "block_order": 24,
+          "block_bbox": [
+            108,
+            1025,
+            159,
+            1054
+          ],
+          "block_quad": [
+            [
+              108.31310272216797,
+              1024.8775634765625
+            ],
+            [
+              158.66131591796875,
+              1024.8753662109375
+            ],
+            [
+              158.67393493652344,
+              1054.3687744140625
+            ],
+            [
+              108.39502716064453,
+              1054.3785400390625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 24,
+          "raw_content": "N/M",
+          "text": "N/M",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 25,
+          "block_label": "text",
+          "block_order": 25,
+          "block_bbox": [
+            647,
+            956,
+            773,
+            985
+          ],
+          "block_quad": [
+            [
+              647.2171630859375,
+              955.8145141601562
+            ],
+            [
+              773.208251953125,
+              955.85546875
+            ],
+            [
+              773.2202758789062,
+              985.431884765625
+            ],
+            [
+              647.1890869140625,
+              985.4146118164062
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 25,
+          "raw_content": "8 PALLETS",
+          "text": "8 PALLETS",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 26,
+          "block_label": "text",
+          "block_order": 26,
+          "block_bbox": [
+            547,
+            1023,
+            1008,
+            1134
+          ],
+          "block_quad": [
+            [
+              547.3680419921875,
+              1022.6095581054688
+            ],
+            [
+              1008.2207641601562,
+              1022.7177124023438
+            ],
+            [
+              1008.4190063476562,
+              1134.38623046875
+            ],
+            [
+              547.7730102539062,
+              1134.173583984375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 26,
+          "raw_content": "HOSE DISCHARG ROLL (SHP)\n\nHOSE DISCHARG SUMITOMO RIKO (LWP)\n\nHS CODE: 40093100\n\nINVOICE NO. CNIN00260",
+          "text": "HOSE DISCHARG ROLL (SHP) HOSE DISCHARG SUMITOMO RIKO (LWP) HS CODE: 40093100 INVOICE NO. CNIN00260",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 27,
+          "block_label": "text",
+          "block_order": 27,
+          "block_bbox": [
+            507,
+            1424,
+            1324,
+            1571
+          ],
+          "block_quad": [
+            [
+              506.90643310546875,
+              1423.5001220703125
+            ],
+            [
+              1323.1485595703125,
+              1425.7353515625
+            ],
+            [
+              1323.9263916015625,
+              1570.9637451171875
+            ],
+            [
+              507.2527160644531,
+              1568.8369140625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 27,
+          "raw_content": "\"FREIGHT COLLECT\"\n\nON BOARD FEB.19.2026\n\nSAY TOTAL: ONE (1) 20' CONTAINER ONLY.\n\nCONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM",
+          "text": "\"FREIGHT COLLECT\" ON BOARD FEB.19.2026 SAY TOTAL: ONE (1) 20' CONTAINER ONLY. CONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 28,
+          "block_label": "text",
+          "block_order": 28,
+          "block_bbox": [
+            109,
+            1529,
+            321,
+            1559
+          ],
+          "block_quad": [
+            [
+              108.82456970214844,
+              1529.427734375
+            ],
+            [
+              320.8092956542969,
+              1529.5906982421875
+            ],
+            [
+              320.7823791503906,
+              1558.6407470703125
+            ],
+            [
+              108.80159759521484,
+              1558.3858642578125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 28,
+          "raw_content": "\"OCEAN FREIGHT\"",
+          "text": "\"OCEAN FREIGHT\"",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 29,
+          "block_label": "text",
+          "block_order": 29,
+          "block_bbox": [
+            115,
+            1604,
+            1080,
+            1684
+          ],
+          "block_quad": [
+            [
+              115.37603759765625,
+              1603.874267578125
+            ],
+            [
+              1080.1448974609375,
+              1610.43359375
+            ],
+            [
+              1080.087158203125,
+              1683.5892333984375
+            ],
+            [
+              115.5423583984375,
+              1676.24658203125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 29,
+          "raw_content": "**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE**\n\naccording to the declaration of the consignor\n\nCOPY",
+          "text": "**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE** according to the declaration of the consignor COPY",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 30,
+          "block_label": "text",
+          "block_order": 30,
+          "block_bbox": [
+            1260,
+            1655,
+            1406,
+            1701
+          ],
+          "block_quad": [
+            [
+              1260.1429443359375,
+              1654.638427734375
+            ],
+            [
+              1406.2532958984375,
+              1655.27197265625
+            ],
+            [
+              1406.26708984375,
+              1700.621337890625
+            ],
+            [
+              1260.1239013671875,
+              1700.041259765625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 30,
+          "raw_content": "",
+          "text": "",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 31,
+          "block_label": "text",
+          "block_order": 31,
+          "block_bbox": [
+            125,
+            1706,
+            620,
+            1757
+          ],
+          "block_quad": [
+            [
+              125.38339233398438,
+              1705.9239501953125
+            ],
+            [
+              619.83056640625,
+              1709.3843994140625
+            ],
+            [
+              619.9334716796875,
+              1756.761474609375
+            ],
+            [
+              125.52693176269531,
+              1753.30078125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 31,
+          "raw_content": "EXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B )\n\n+ (C) ON REVERSE SIDE",
+          "text": "EXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B ) + (C) ON REVERSE SIDE",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 32,
+          "block_label": "text",
+          "block_order": 32,
+          "block_bbox": [
+            1209,
+            1027,
+            1293,
+            1057
+          ],
+          "block_quad": [
+            [
+              1209.2591552734375,
+              1026.7818603515625
+            ],
+            [
+              1292.6728515625,
+              1026.8076171875
+            ],
+            [
+              1292.6514892578125,
+              1056.6976318359375
+            ],
+            [
+              1209.205322265625,
+              1056.6290283203125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 32,
+          "raw_content": "CY/CY",
+          "text": "CY/CY",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 33,
+          "block_label": "text",
+          "block_order": 33,
+          "block_bbox": [
+            112,
+            1778,
+            1154,
+            1818
+          ],
+          "block_quad": [
+            [
+              112.2667236328125,
+              1777.571044921875
+            ],
+            [
+              1154.322265625,
+              1787.7501220703125
+            ],
+            [
+              1153.748046875,
+              1818.233154296875
+            ],
+            [
+              111.72509765625,
+              1808.389892578125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 33,
+          "raw_content": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.",
+          "text": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 34,
+          "block_label": "text",
+          "block_order": 34,
+          "block_bbox": [
+            107,
+            1828,
+            1538,
+            1946
+          ],
+          "block_quad": [
+            [
+              107.73468017578125,
+              1828.1866455078125
+            ],
+            [
+              1538.13916015625,
+              1842.2967529296875
+            ],
+            [
+              1537.12353515625,
+              1945.5386962890625
+            ],
+            [
+              106.7763671875,
+              1932.6702880859375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 34,
+          "raw_content": "Take in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above.\n\nOne of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.",
+          "text": "Take in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above. One of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 35,
+          "block_label": "table",
+          "block_order": null,
+          "block_bbox": [
+            100,
+            1958,
+            1534,
+            2339
+          ],
+          "block_quad": [
+            [
+              104.2373046875,
+              1957.9578857421875
+            ],
+            [
+              1534.45361328125,
+              1967.283935546875
+            ],
+            [
+              1531.7515869140625,
+              2341.638671875
+            ],
+            [
+              100.01507568359375,
+              2334.17138671875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 35,
+          "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Freight amount &quot;AS ARRANGED&quot;</td><td style='text-align: center; word-wrap: break-word;'>Freight payable at DESTINATION</td><td style='text-align: center; word-wrap: break-word;'>Place and date of issue FEB.19.2026</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy</td><td style='text-align: center; word-wrap: break-word;'>Number of Original THREE/3</td><td rowspan=\"2\">Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER</td></tr><tr><td colspan=\"2\">For delivery of goods please apply to : S S CARGO&amp;LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775</td></tr></table>",
+          "text": "Freight amount \"AS ARRANGED\" Freight payable at DESTINATION Place and date of issue FEB.19.2026 Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy Number of Original THREE/3 Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+          "tables": [
+            {
+              "page": 1,
+              "table_index": 0,
+              "rows": [
+                [
+                  {
+                    "text": "Freight amount \"AS ARRANGED\"",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Freight payable at DESTINATION",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Place and date of issue FEB.19.2026",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Number of Original THREE/3",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                    "attributes": {
+                      "rowspan": "2"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                    "attributes": {
+                      "colspan": "2"
+                    }
+                  }
+                ]
+              ],
+              "grid": [
+                [
+                  {
+                    "text": "Freight amount \"AS ARRANGED\"",
+                    "source_row": 0,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "Freight payable at DESTINATION",
+                    "source_row": 0,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "Place and date of issue FEB.19.2026",
+                    "source_row": 0,
+                    "source_column": 2,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                    "source_row": 1,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "Number of Original THREE/3",
+                    "source_row": 1,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                    "source_row": 1,
+                    "source_column": 2,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                    "source_row": 2,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                    "source_row": 2,
+                    "source_column": 0,
+                    "merged": true
+                  },
+                  {
+                    "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                    "source_row": 1,
+                    "source_column": 2,
+                    "merged": true
+                  }
+                ]
+              ],
+              "header_row": null,
+              "column_mapping": {},
+              "item_rows": [],
+              "parse_status": "rows_only",
+              "block_id": 35,
+              "block_label": "table",
+              "result_index": 0
+            }
+          ],
+          "image_refs": []
+        }
+      ],
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 0,
+          "rows": [
+            [
+              {
+                "text": "Freight amount \"AS ARRANGED\"",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Freight payable at DESTINATION",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Place and date of issue FEB.19.2026",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Number of Original THREE/3",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              }
+            ],
+            [
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "attributes": {
+                  "colspan": "2"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "Freight amount \"AS ARRANGED\"",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Freight payable at DESTINATION",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Place and date of issue FEB.19.2026",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Number of Original THREE/3",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": true
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": true
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 35,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "images": [],
+      "complete_text": "Multimodal Transport Bill of Landing\nConsignor TOYOTA TSUSHO (SHANGHAI) CO.,LTD.\nTOYOTA TSUSHO (SHANGHAI) CO.,LTD. 2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI 200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA PACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE 068809 PHONE +65 6222 3711 FAX +65 6222 5674 B/L No. SHAMUN26020044\nTOYOTA TSUSHO INDIA PVT. LTD.\nUNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN & ABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454\nNotify address SAME AS CONSIGNEE\nPlace of receipt\nSHANGHAI, CHINA\nCELSIUS NAPLES V.916W SHANGHAI, CHINA Port of discharge Place of delivery AOF CARGO\nMUNDRA, INDIA MUNDRA, INDIA\nMarks and numbers Number and kind of packages LOGISTICS SHANGHAI CO., LTD.\nOCEAN BILL OF LADING\n(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE) NOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"\nTHE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER\nDo not release D/O without original FBL unless telex released.\nFailure to comply shall be held responsible for damage and loss.\nDescription of goods\nGross weight\nMeasurement\nSHIPPER'S LOAD & COUNT S.T.C\n1,630.40 KGS 10.400 CBM\nN/M\n8 PALLETS\nHOSE DISCHARG ROLL (SHP) HOSE DISCHARG SUMITOMO RIKO (LWP) HS CODE: 40093100 INVOICE NO. CNIN00260\n\"FREIGHT COLLECT\" ON BOARD FEB.19.2026 SAY TOTAL: ONE (1) 20' CONTAINER ONLY. CONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM\n\"OCEAN FREIGHT\"\n**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE** according to the declaration of the consignor COPY\nEXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B ) + (C) ON REVERSE SIDE\nCY/CY\nThe goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.\nTake in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above. One of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.\nFreight amount \"AS ARRANGED\" Freight payable at DESTINATION Place and date of issue FEB.19.2026 Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy Number of Original THREE/3 Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+      "error": "",
+      "source_json": "page_001.json"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": 0,
+      "block_label": "header",
+      "block_order": null,
+      "block_bbox": [
+        843,
+        68,
+        1538,
+        114
+      ],
+      "block_quad": [
+        [
+          843.332763671875,
+          67.83340454101562
+        ],
+        [
+          1537.9024658203125,
+          67.84978485107422
+        ],
+        [
+          1537.97705078125,
+          114.26231384277344
+        ],
+        [
+          843.370361328125,
+          114.24850463867188
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 0,
+      "raw_content": "Multimodal Transport Bill of Landing",
+      "text": "Multimodal Transport Bill of Landing",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 1,
+      "block_label": "text",
+      "block_order": 1,
+      "block_bbox": [
+        109,
+        139,
+        556,
+        174
+      ],
+      "block_quad": [
+        [
+          109.01084899902344,
+          138.7365264892578
+        ],
+        [
+          555.7442626953125,
+          140.63551330566406
+        ],
+        [
+          555.693115234375,
+          174.3328094482422
+        ],
+        [
+          108.99458312988281,
+          172.45558166503906
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 1,
+      "raw_content": "Consignor\n\nTOYOTA TSUSHO (SHANGHAI) CO.,LTD.",
+      "text": "Consignor TOYOTA TSUSHO (SHANGHAI) CO.,LTD.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 2,
+      "block_label": "text",
+      "block_order": 2,
+      "block_bbox": [
+        108,
+        157,
+        942,
+        284
+      ],
+      "block_quad": [
+        [
+          107.7005615234375,
+          157.25936889648438
+        ],
+        [
+          941.4119262695312,
+          158.26043701171875
+        ],
+        [
+          941.534912109375,
+          284.0938720703125
+        ],
+        [
+          107.65277099609375,
+          283.044921875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 2,
+      "raw_content": "TOYOTA TSUSHO (SHANGHAI) CO.,LTD.\n\n2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI\n\n200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA\n\nPACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE\n\n068809 PHONE +65 6222 3711 FAX +65 6222 5674\n\nB/L No. SHAMUN26020044",
+      "text": "TOYOTA TSUSHO (SHANGHAI) CO.,LTD. 2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI 200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA PACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE 068809 PHONE +65 6222 3711 FAX +65 6222 5674 B/L No. SHAMUN26020044",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 3,
+      "block_label": "text",
+      "block_order": 3,
+      "block_bbox": [
+        1022,
+        145,
+        1383,
+        187
+      ],
+      "block_quad": [
+        [
+          1021.97509765625,
+          145.23614501953125
+        ],
+        [
+          1382.779541015625,
+          144.9207763671875
+        ],
+        [
+          1382.9300537109375,
+          186.69830322265625
+        ],
+        [
+          1022.1503295898438,
+          186.8308868408203
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 3,
+      "raw_content": "",
+      "text": "",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 4,
+      "block_label": "text",
+      "block_order": 4,
+      "block_bbox": [
+        105,
+        297,
+        481,
+        330
+      ],
+      "block_quad": [
+        [
+          105.38902282714844,
+          297.3790588378906
+        ],
+        [
+          481.1704406738281,
+          297.36749267578125
+        ],
+        [
+          481.24761962890625,
+          329.48724365234375
+        ],
+        [
+          105.49446105957031,
+          329.5223693847656
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 4,
+      "raw_content": "TOYOTA TSUSHO INDIA PVT. LTD.",
+      "text": "TOYOTA TSUSHO INDIA PVT. LTD.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 5,
+      "block_label": "text",
+      "block_order": 5,
+      "block_bbox": [
+        102,
+        320,
+        808,
+        470
+      ],
+      "block_quad": [
+        [
+          101.60073852539062,
+          320.4521179199219
+        ],
+        [
+          807.3473510742188,
+          320.21832275390625
+        ],
+        [
+          807.5806274414062,
+          469.6306457519531
+        ],
+        [
+          101.666015625,
+          469.8804626464844
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 5,
+      "raw_content": "UNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN &\n\nABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454",
+      "text": "UNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN & ABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 6,
+      "block_label": "text",
+      "block_order": 6,
+      "block_bbox": [
+        109,
+        486,
+        358,
+        543
+      ],
+      "block_quad": [
+        [
+          108.5386734008789,
+          486.0422058105469
+        ],
+        [
+          357.94659423828125,
+          486.6933288574219
+        ],
+        [
+          358.04388427734375,
+          543.2565307617188
+        ],
+        [
+          108.54488372802734,
+          542.3449096679688
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 6,
+      "raw_content": "Notify address\n\nSAME AS CONSIGNEE",
+      "text": "Notify address SAME AS CONSIGNEE",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 7,
+      "block_label": "text",
+      "block_order": 7,
+      "block_bbox": [
+        479,
+        684,
+        640,
+        711
+      ],
+      "block_quad": [
+        [
+          478.9595031738281,
+          684.4439697265625
+        ],
+        [
+          640.4403076171875,
+          684.4224243164062
+        ],
+        [
+          640.479248046875,
+          711.2251586914062
+        ],
+        [
+          478.9410400390625,
+          711.2034912109375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 7,
+      "raw_content": "Place of receipt",
+      "text": "Place of receipt",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 8,
+      "block_label": "text",
+      "block_order": 8,
+      "block_bbox": [
+        493,
+        718,
+        706,
+        750
+      ],
+      "block_quad": [
+        [
+          493.281005859375,
+          718.6278686523438
+        ],
+        [
+          705.1554565429688,
+          718.4986572265625
+        ],
+        [
+          705.95068359375,
+          750.2840576171875
+        ],
+        [
+          494.0119323730469,
+          750.2996215820312
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 8,
+      "raw_content": "SHANGHAI, CHINA",
+      "text": "SHANGHAI, CHINA",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 9,
+      "block_label": "text",
+      "block_order": 9,
+      "block_bbox": [
+        110,
+        788,
+        820,
+        848
+      ],
+      "block_quad": [
+        [
+          110.27066040039062,
+          788.0516357421875
+        ],
+        [
+          820.2530517578125,
+          787.6945190429688
+        ],
+        [
+          820.245361328125,
+          847.3005981445312
+        ],
+        [
+          110.100341796875,
+          848.0770263671875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 9,
+      "raw_content": "CELSIUS NAPLES V.916W SHANGHAI, CHINA\n\nPort of discharge Place of delivery\n\nAOF CARGO",
+      "text": "CELSIUS NAPLES V.916W SHANGHAI, CHINA Port of discharge Place of delivery AOF CARGO",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 10,
+      "block_label": "text",
+      "block_order": 10,
+      "block_bbox": [
+        997,
+        359,
+        1399,
+        425
+      ],
+      "block_quad": [
+        [
+          997.0209350585938,
+          358.75372314453125
+        ],
+        [
+          1399.30126953125,
+          359.0528259277344
+        ],
+        [
+          1399.4990234375,
+          424.7201232910156
+        ],
+        [
+          997.1793212890625,
+          424.4962158203125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 10,
+      "raw_content": "",
+      "text": "",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 11,
+      "block_label": "text",
+      "block_order": 11,
+      "block_bbox": [
+        110,
+        863,
+        681,
+        892
+      ],
+      "block_quad": [
+        [
+          110.05630493164062,
+          862.9888916015625
+        ],
+        [
+          680.5325317382812,
+          862.534423828125
+        ],
+        [
+          680.7886962890625,
+          891.0509033203125
+        ],
+        [
+          110.15240478515625,
+          891.6898193359375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 11,
+      "raw_content": "MUNDRA, INDIA MUNDRA, INDIA",
+      "text": "MUNDRA, INDIA MUNDRA, INDIA",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 12,
+      "block_label": "text",
+      "block_order": 12,
+      "block_bbox": [
+        114,
+        892,
+        725,
+        922
+      ],
+      "block_quad": [
+        [
+          113.63784790039062,
+          892.0455322265625
+        ],
+        [
+          724.9201049804688,
+          892.240966796875
+        ],
+        [
+          724.9927978515625,
+          921.73681640625
+        ],
+        [
+          113.64959716796875,
+          921.616455078125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 12,
+      "raw_content": "Marks and numbers\n\nNumber and kind of packages\n\nLOGISTICS SHANGHAI CO., LTD.",
+      "text": "Marks and numbers Number and kind of packages LOGISTICS SHANGHAI CO., LTD.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 13,
+      "block_label": "text",
+      "block_order": 13,
+      "block_bbox": [
+        865,
+        455,
+        1539,
+        507
+      ],
+      "block_quad": [
+        [
+          865.42529296875,
+          455.18609619140625
+        ],
+        [
+          1538.3780517578125,
+          455.7519836425781
+        ],
+        [
+          1538.5152587890625,
+          507.0735168457031
+        ],
+        [
+          865.5194091796875,
+          506.51641845703125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 13,
+      "raw_content": "",
+      "text": "",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 14,
+      "block_label": "text",
+      "block_order": 14,
+      "block_bbox": [
+        878,
+        526,
+        1523,
+        577
+      ],
+      "block_quad": [
+        [
+          878.4669799804688,
+          526.3380737304688
+        ],
+        [
+          1523.280029296875,
+          526.8670654296875
+        ],
+        [
+          1523.42626953125,
+          576.851806640625
+        ],
+        [
+          878.58349609375,
+          576.3107299804688
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 14,
+      "raw_content": "OCEAN BILL OF LADING",
+      "text": "OCEAN BILL OF LADING",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 15,
+      "block_label": "text",
+      "block_order": 15,
+      "block_bbox": [
+        910,
+        598,
+        1473,
+        646
+      ],
+      "block_quad": [
+        [
+          910.4903564453125,
+          598.2261352539062
+        ],
+        [
+          1472.5433349609375,
+          598.5966186523438
+        ],
+        [
+          1472.76416015625,
+          646.2914428710938
+        ],
+        [
+          910.6737670898438,
+          645.880615234375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 15,
+      "raw_content": "(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE)\n\nNOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"",
+      "text": "(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE) NOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 16,
+      "block_label": "text",
+      "block_order": 16,
+      "block_bbox": [
+        875,
+        661,
+        1524,
+        691
+      ],
+      "block_quad": [
+        [
+          874.9383544921875,
+          661.0226440429688
+        ],
+        [
+          1523.99560546875,
+          661.3623657226562
+        ],
+        [
+          1524.2073974609375,
+          691.2888793945312
+        ],
+        [
+          875.0240478515625,
+          690.9105224609375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 16,
+      "raw_content": "THE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER",
+      "text": "THE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 17,
+      "block_label": "text",
+      "block_order": 17,
+      "block_bbox": [
+        895,
+        719,
+        1511,
+        791
+      ],
+      "block_quad": [
+        [
+          894.84326171875,
+          718.7584838867188
+        ],
+        [
+          1510.2176513671875,
+          718.870849609375
+        ],
+        [
+          1510.5166015625,
+          791.083251953125
+        ],
+        [
+          894.9574584960938,
+          790.5810546875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 17,
+      "raw_content": "Do not release D/O without original FBL unless telex released.",
+      "text": "Do not release D/O without original FBL unless telex released.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 18,
+      "block_label": "text",
+      "block_order": 18,
+      "block_bbox": [
+        895,
+        787,
+        1512,
+        855
+      ],
+      "block_quad": [
+        [
+          895.2220458984375,
+          787.2523803710938
+        ],
+        [
+          1512.218017578125,
+          787.8511962890625
+        ],
+        [
+          1512.45458984375,
+          854.7319946289062
+        ],
+        [
+          895.386962890625,
+          854.1153564453125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 18,
+      "raw_content": "Failure to comply shall be held responsible for damage and loss.",
+      "text": "Failure to comply shall be held responsible for damage and loss.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 19,
+      "block_label": "text",
+      "block_order": 19,
+      "block_bbox": [
+        847,
+        894,
+        1048,
+        923
+      ],
+      "block_quad": [
+        [
+          847.439208984375,
+          894.363525390625
+        ],
+        [
+          1048.1068115234375,
+          894.3923950195312
+        ],
+        [
+          1048.1080322265625,
+          922.9176025390625
+        ],
+        [
+          847.4328002929688,
+          922.8770141601562
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 19,
+      "raw_content": "Description of goods",
+      "text": "Description of goods",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 20,
+      "block_label": "text",
+      "block_order": 20,
+      "block_bbox": [
+        1174,
+        895,
+        1313,
+        925
+      ],
+      "block_quad": [
+        [
+          1174.005126953125,
+          895.0789794921875
+        ],
+        [
+          1313.046630859375,
+          895.1426391601562
+        ],
+        [
+          1313.0322265625,
+          925.141357421875
+        ],
+        [
+          1174.00048828125,
+          925.0843505859375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 20,
+      "raw_content": "Gross weight",
+      "text": "Gross weight",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 21,
+      "block_label": "text",
+      "block_order": 21,
+      "block_bbox": [
+        1397,
+        896,
+        1540,
+        925
+      ],
+      "block_quad": [
+        [
+          1396.8802490234375,
+          896.2465209960938
+        ],
+        [
+          1540.1385498046875,
+          896.2572021484375
+        ],
+        [
+          1540.492431640625,
+          924.5030517578125
+        ],
+        [
+          1397.2808837890625,
+          924.5194091796875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 21,
+      "raw_content": "Measurement",
+      "text": "Measurement",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 22,
+      "block_label": "text",
+      "block_order": 22,
+      "block_bbox": [
+        109,
+        948,
+        477,
+        979
+      ],
+      "block_quad": [
+        [
+          109.11801147460938,
+          947.6602783203125
+        ],
+        [
+          477.4171142578125,
+          947.661865234375
+        ],
+        [
+          477.45953369140625,
+          978.8399658203125
+        ],
+        [
+          109.14344787597656,
+          978.854736328125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 22,
+      "raw_content": "SHIPPER'S LOAD & COUNT S.T.C",
+      "text": "SHIPPER'S LOAD & COUNT S.T.C",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 23,
+      "block_label": "text",
+      "block_order": 23,
+      "block_bbox": [
+        1154,
+        953,
+        1555,
+        986
+      ],
+      "block_quad": [
+        [
+          1154.291015625,
+          952.8184204101562
+        ],
+        [
+          1555.0604248046875,
+          952.71435546875
+        ],
+        [
+          1555.077392578125,
+          985.6903686523438
+        ],
+        [
+          1154.4190673828125,
+          985.7041625976562
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 23,
+      "raw_content": "1,630.40 KGS 10.400 CBM",
+      "text": "1,630.40 KGS 10.400 CBM",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 24,
+      "block_label": "text",
+      "block_order": 24,
+      "block_bbox": [
+        108,
+        1025,
+        159,
+        1054
+      ],
+      "block_quad": [
+        [
+          108.31310272216797,
+          1024.8775634765625
+        ],
+        [
+          158.66131591796875,
+          1024.8753662109375
+        ],
+        [
+          158.67393493652344,
+          1054.3687744140625
+        ],
+        [
+          108.39502716064453,
+          1054.3785400390625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 24,
+      "raw_content": "N/M",
+      "text": "N/M",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 25,
+      "block_label": "text",
+      "block_order": 25,
+      "block_bbox": [
+        647,
+        956,
+        773,
+        985
+      ],
+      "block_quad": [
+        [
+          647.2171630859375,
+          955.8145141601562
+        ],
+        [
+          773.208251953125,
+          955.85546875
+        ],
+        [
+          773.2202758789062,
+          985.431884765625
+        ],
+        [
+          647.1890869140625,
+          985.4146118164062
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 25,
+      "raw_content": "8 PALLETS",
+      "text": "8 PALLETS",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 26,
+      "block_label": "text",
+      "block_order": 26,
+      "block_bbox": [
+        547,
+        1023,
+        1008,
+        1134
+      ],
+      "block_quad": [
+        [
+          547.3680419921875,
+          1022.6095581054688
+        ],
+        [
+          1008.2207641601562,
+          1022.7177124023438
+        ],
+        [
+          1008.4190063476562,
+          1134.38623046875
+        ],
+        [
+          547.7730102539062,
+          1134.173583984375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 26,
+      "raw_content": "HOSE DISCHARG ROLL (SHP)\n\nHOSE DISCHARG SUMITOMO RIKO (LWP)\n\nHS CODE: 40093100\n\nINVOICE NO. CNIN00260",
+      "text": "HOSE DISCHARG ROLL (SHP) HOSE DISCHARG SUMITOMO RIKO (LWP) HS CODE: 40093100 INVOICE NO. CNIN00260",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 27,
+      "block_label": "text",
+      "block_order": 27,
+      "block_bbox": [
+        507,
+        1424,
+        1324,
+        1571
+      ],
+      "block_quad": [
+        [
+          506.90643310546875,
+          1423.5001220703125
+        ],
+        [
+          1323.1485595703125,
+          1425.7353515625
+        ],
+        [
+          1323.9263916015625,
+          1570.9637451171875
+        ],
+        [
+          507.2527160644531,
+          1568.8369140625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 27,
+      "raw_content": "\"FREIGHT COLLECT\"\n\nON BOARD FEB.19.2026\n\nSAY TOTAL: ONE (1) 20' CONTAINER ONLY.\n\nCONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM",
+      "text": "\"FREIGHT COLLECT\" ON BOARD FEB.19.2026 SAY TOTAL: ONE (1) 20' CONTAINER ONLY. CONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 28,
+      "block_label": "text",
+      "block_order": 28,
+      "block_bbox": [
+        109,
+        1529,
+        321,
+        1559
+      ],
+      "block_quad": [
+        [
+          108.82456970214844,
+          1529.427734375
+        ],
+        [
+          320.8092956542969,
+          1529.5906982421875
+        ],
+        [
+          320.7823791503906,
+          1558.6407470703125
+        ],
+        [
+          108.80159759521484,
+          1558.3858642578125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 28,
+      "raw_content": "\"OCEAN FREIGHT\"",
+      "text": "\"OCEAN FREIGHT\"",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 29,
+      "block_label": "text",
+      "block_order": 29,
+      "block_bbox": [
+        115,
+        1604,
+        1080,
+        1684
+      ],
+      "block_quad": [
+        [
+          115.37603759765625,
+          1603.874267578125
+        ],
+        [
+          1080.1448974609375,
+          1610.43359375
+        ],
+        [
+          1080.087158203125,
+          1683.5892333984375
+        ],
+        [
+          115.5423583984375,
+          1676.24658203125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 29,
+      "raw_content": "**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE**\n\naccording to the declaration of the consignor\n\nCOPY",
+      "text": "**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE** according to the declaration of the consignor COPY",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 30,
+      "block_label": "text",
+      "block_order": 30,
+      "block_bbox": [
+        1260,
+        1655,
+        1406,
+        1701
+      ],
+      "block_quad": [
+        [
+          1260.1429443359375,
+          1654.638427734375
+        ],
+        [
+          1406.2532958984375,
+          1655.27197265625
+        ],
+        [
+          1406.26708984375,
+          1700.621337890625
+        ],
+        [
+          1260.1239013671875,
+          1700.041259765625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 30,
+      "raw_content": "",
+      "text": "",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 31,
+      "block_label": "text",
+      "block_order": 31,
+      "block_bbox": [
+        125,
+        1706,
+        620,
+        1757
+      ],
+      "block_quad": [
+        [
+          125.38339233398438,
+          1705.9239501953125
+        ],
+        [
+          619.83056640625,
+          1709.3843994140625
+        ],
+        [
+          619.9334716796875,
+          1756.761474609375
+        ],
+        [
+          125.52693176269531,
+          1753.30078125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 31,
+      "raw_content": "EXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B )\n\n+ (C) ON REVERSE SIDE",
+      "text": "EXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B ) + (C) ON REVERSE SIDE",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 32,
+      "block_label": "text",
+      "block_order": 32,
+      "block_bbox": [
+        1209,
+        1027,
+        1293,
+        1057
+      ],
+      "block_quad": [
+        [
+          1209.2591552734375,
+          1026.7818603515625
+        ],
+        [
+          1292.6728515625,
+          1026.8076171875
+        ],
+        [
+          1292.6514892578125,
+          1056.6976318359375
+        ],
+        [
+          1209.205322265625,
+          1056.6290283203125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 32,
+      "raw_content": "CY/CY",
+      "text": "CY/CY",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 33,
+      "block_label": "text",
+      "block_order": 33,
+      "block_bbox": [
+        112,
+        1778,
+        1154,
+        1818
+      ],
+      "block_quad": [
+        [
+          112.2667236328125,
+          1777.571044921875
+        ],
+        [
+          1154.322265625,
+          1787.7501220703125
+        ],
+        [
+          1153.748046875,
+          1818.233154296875
+        ],
+        [
+          111.72509765625,
+          1808.389892578125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 33,
+      "raw_content": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.",
+      "text": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 34,
+      "block_label": "text",
+      "block_order": 34,
+      "block_bbox": [
+        107,
+        1828,
+        1538,
+        1946
+      ],
+      "block_quad": [
+        [
+          107.73468017578125,
+          1828.1866455078125
+        ],
+        [
+          1538.13916015625,
+          1842.2967529296875
+        ],
+        [
+          1537.12353515625,
+          1945.5386962890625
+        ],
+        [
+          106.7763671875,
+          1932.6702880859375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 34,
+      "raw_content": "Take in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above.\n\nOne of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.",
+      "text": "Take in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above. One of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 35,
+      "block_label": "table",
+      "block_order": null,
+      "block_bbox": [
+        100,
+        1958,
+        1534,
+        2339
+      ],
+      "block_quad": [
+        [
+          104.2373046875,
+          1957.9578857421875
+        ],
+        [
+          1534.45361328125,
+          1967.283935546875
+        ],
+        [
+          1531.7515869140625,
+          2341.638671875
+        ],
+        [
+          100.01507568359375,
+          2334.17138671875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 35,
+      "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Freight amount &quot;AS ARRANGED&quot;</td><td style='text-align: center; word-wrap: break-word;'>Freight payable at DESTINATION</td><td style='text-align: center; word-wrap: break-word;'>Place and date of issue FEB.19.2026</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy</td><td style='text-align: center; word-wrap: break-word;'>Number of Original THREE/3</td><td rowspan=\"2\">Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER</td></tr><tr><td colspan=\"2\">For delivery of goods please apply to : S S CARGO&amp;LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775</td></tr></table>",
+      "text": "Freight amount \"AS ARRANGED\" Freight payable at DESTINATION Place and date of issue FEB.19.2026 Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy Number of Original THREE/3 Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 0,
+          "rows": [
+            [
+              {
+                "text": "Freight amount \"AS ARRANGED\"",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Freight payable at DESTINATION",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Place and date of issue FEB.19.2026",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Number of Original THREE/3",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              }
+            ],
+            [
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "attributes": {
+                  "colspan": "2"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "Freight amount \"AS ARRANGED\"",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Freight payable at DESTINATION",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Place and date of issue FEB.19.2026",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Number of Original THREE/3",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": true
+              },
+              {
+                "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": true
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 35,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "image_refs": []
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "table_index": 0,
+      "rows": [
+        [
+          {
+            "text": "Freight amount \"AS ARRANGED\"",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Freight payable at DESTINATION",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Place and date of issue FEB.19.2026",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Number of Original THREE/3",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+            "attributes": {
+              "rowspan": "2"
+            }
+          }
+        ],
+        [
+          {
+            "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+            "attributes": {
+              "colspan": "2"
+            }
+          }
+        ]
+      ],
+      "grid": [
+        [
+          {
+            "text": "Freight amount \"AS ARRANGED\"",
+            "source_row": 0,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "Freight payable at DESTINATION",
+            "source_row": 0,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "Place and date of issue FEB.19.2026",
+            "source_row": 0,
+            "source_column": 2,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy",
+            "source_row": 1,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "Number of Original THREE/3",
+            "source_row": 1,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+            "source_row": 1,
+            "source_column": 2,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+            "source_row": 2,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775",
+            "source_row": 2,
+            "source_column": 0,
+            "merged": true
+          },
+          {
+            "text": "Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER",
+            "source_row": 1,
+            "source_column": 2,
+            "merged": true
+          }
+        ]
+      ],
+      "header_row": null,
+      "column_mapping": {},
+      "item_rows": [],
+      "parse_status": "rows_only",
+      "block_id": 35,
+      "block_label": "table",
+      "result_index": 0
+    }
+  ],
+  "items": [],
+  "image_refs": [],
+  "complete_text": "Multimodal Transport Bill of Landing\nConsignor TOYOTA TSUSHO (SHANGHAI) CO.,LTD.\nTOYOTA TSUSHO (SHANGHAI) CO.,LTD. 2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI 200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA PACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE 068809 PHONE +65 6222 3711 FAX +65 6222 5674 B/L No. SHAMUN26020044\nTOYOTA TSUSHO INDIA PVT. LTD.\nUNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN & ABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454\nNotify address SAME AS CONSIGNEE\nPlace of receipt\nSHANGHAI, CHINA\nCELSIUS NAPLES V.916W SHANGHAI, CHINA Port of discharge Place of delivery AOF CARGO\nMUNDRA, INDIA MUNDRA, INDIA\nMarks and numbers Number and kind of packages LOGISTICS SHANGHAI CO., LTD.\nOCEAN BILL OF LADING\n(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE) NOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"\nTHE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER\nDo not release D/O without original FBL unless telex released.\nFailure to comply shall be held responsible for damage and loss.\nDescription of goods\nGross weight\nMeasurement\nSHIPPER'S LOAD & COUNT S.T.C\n1,630.40 KGS 10.400 CBM\nN/M\n8 PALLETS\nHOSE DISCHARG ROLL (SHP) HOSE DISCHARG SUMITOMO RIKO (LWP) HS CODE: 40093100 INVOICE NO. CNIN00260\n\"FREIGHT COLLECT\" ON BOARD FEB.19.2026 SAY TOTAL: ONE (1) 20' CONTAINER ONLY. CONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM\n\"OCEAN FREIGHT\"\n**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE** according to the declaration of the consignor COPY\nEXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B ) + (C) ON REVERSE SIDE\nCY/CY\nThe goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.\nTake in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above. One of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.\nFreight amount \"AS ARRANGED\" Freight payable at DESTINATION Place and date of issue FEB.19.2026 Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy Number of Original THREE/3 Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER For delivery of goods please apply to : S S CARGO&LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775"
+}

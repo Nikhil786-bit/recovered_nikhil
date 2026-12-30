@@ -16,9 +16,9 @@ router = APIRouter(tags=["system"])
 
 EDITABLE_SETTINGS = {
     "default_country": "China",
-    "ocr_dpi": "150",
-    "ocr_pipeline_version": "v1.6",
-    "ocr_device": "",
+    "ocr_dpi": str(config.OCR_DPI),
+    "ocr_pipeline_version": config.OCR_PIPELINE_VERSION,
+    "ocr_device": config.OCR_DEVICE,
     "auto_seed_existing": "true",
     "customer_label": config.APP_NAME,
     "company_name": config.COMPANY_NAME,
@@ -32,6 +32,11 @@ def get_settings(db: Session = Depends(get_db)):
     for k in EDITABLE_SETTINGS:
         if k in stored:
             values[k] = stored[k]
+    values.update({
+        "ocr_dpi": str(config.OCR_DPI),
+        "ocr_pipeline_version": config.OCR_PIPELINE_VERSION,
+        "ocr_device": config.OCR_DEVICE,
+    })
     return {
         "settings": values,
         "profile": config.STATIC_USER,

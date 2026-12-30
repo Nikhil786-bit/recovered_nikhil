@@ -11,12 +11,21 @@ from pathlib import Path
 
 from .. import config
 from . import extraction_service as es
+from .verification.verification_report import add_verification_sheets
 
 # Reuse existing workbook/formatting helpers
 ef = es.ef
 
 
-def generate_report(records, comparison_rows, batch_id=None, batch_name="", output_path=None):
+def generate_report(
+    records,
+    comparison_rows,
+    batch_id=None,
+    batch_name="",
+    output_path=None,
+    item_comparisons=None,
+    summary=None,
+):
     """Generate an Excel workbook for a batch.
 
     records: list of extract_fields-compatible record dicts (with raw_text).
@@ -124,13 +133,26 @@ def generate_report(records, comparison_rows, batch_id=None, batch_name="", outp
         ],
     )
 
+    add_verification_sheets(
+        wb,
+        safe_records,
+        comparison_rows,
+        item_comparisons=item_comparisons,
+        summary=summary,
+    )
+
     if output_path is None:
-        stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        fname = f"verification_report_batch_{batch_id or 'x'}_{stamp}.xlsx"
-        output_path = Path(config.REPORTS_DIR) / fname
+        stamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+        base = Path(config.REPORTS_DIR) / f"verification_report_batch_{batch_id or 'x'}_{stamp}"
+        output_path = base.with_suffix(".xlsx")
+        suffix = 1
+        while output_path.exists():
+            output_path = base.with_name(f"{base.name}_{suffix}").with_suffix(".xlsx")
+            suffix += 1
     else:
         output_path = Path(output_path)
         output_path.parent.mkdir(parents=True, exist_ok=True)
 
+    output_path.parent.mkdir(parents=True, exist_ok=True)
     wb.save(output_path)
     return str(output_path)

@@ -63,7 +63,7 @@ export default function Dashboard() {
     <div className="content-inner">
       <div className="page-head">
         <div>
-          <div className="page-eyebrow">TOYOTA TSUSHO</div>
+          <div className="page-eyebrow">ARGUS</div>
           <h1>AI-Based Document Verification</h1>
           <p>Intelligent Document Extraction, Cross-Verification &amp; Automation</p>
         </div>
@@ -122,7 +122,6 @@ export default function Dashboard() {
           <div className="card">
             <div className="card-title">
               Comparison Overview
-              <Link to="/discrepancies" className="btn-link">View discrepancies →</Link>
             </div>
             <div className="chip-row">
               <span className="chip">Total checks <strong>{comparisons.total ?? 0}</strong></span>
@@ -156,11 +155,13 @@ export default function Dashboard() {
                   ) : data.recent_batches.map((b) => (
                     <tr key={b.id}>
                       <td className="cell-strong">
-                        <Link to={`/comparison?batch=${b.id}`}>{b.name}</Link>
+                        <Link to={`/extraction?batch=${b.id}`}>{b.name}</Link>
                       </td>
                       <td>{b.country}</td>
                       <td><span className={statusClass(b.status)}>{statusLabel(b.status)}</span></td>
-                      <td>{b.processed_documents || 0} / {b.total_documents || 0}</td>
+                      <td>
+                        {b.processing_progress?.pages_processed || 0}/{b.processing_progress?.total_pages || 0} pages · {b.processing_progress?.percentage || 0}%
+                      </td>
                       <td className="muted">{formatDate(b.created_at)}</td>
                     </tr>
                   ))}

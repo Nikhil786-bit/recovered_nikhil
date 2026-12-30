@@ -22,6 +22,13 @@ from . import comparison_service as cs
 from . import excel_service
 from . import extraction_service as es
 from . import ocr_service
+from .verification.complete_content import (
+    extract_document_content,
+    read_document_content,
+    write_document_content,
+)
+from .verification.document_comparator import compare_item_rows
+from .verification.image_content_extractor import write_image_manifest
 
 _sync_lock = threading.Lock()
 
@@ -77,6 +84,7 @@ def process_batch(batch_id):
         db.commit()
 
         records_by_doc = {}
+        page_progress_by_doc = {}
 
         for doc in docs:
             doc.status = "processing"
@@ -90,14 +98,18 @@ def process_batch(batch_id):
                     / f"doc_{doc.id}_{Path(doc.original_filename or 'doc').stem}"
                 )
                 ocr_folder = Path(doc.ocr_folder) if doc.ocr_folder else default_folder
-
-                has_ocr = ocr_service.existing_success_pages(ocr_folder) > 0
                 has_pdf = bool(doc.stored_path) and Path(doc.stored_path).exists()
-
-                if not has_ocr and not has_pdf:
+                page_progress = ocr_service.inspect_ocr_progress(
+                    doc.stored_path if has_pdf else None,
+                    ocr_folder,
+                    expected_page_count=doc.page_count,
+                )
+                if page_progress["total_pages"] == 0 and not has_pdf:
                     raise RuntimeError("No OCR output and no uploaded PDF available")
 
-                if not has_ocr:
+                if has_pdf and (
+                    page_progress["pending_pages"] or page_progress["failed_pages"]
+                ):
                     add_log(
                         db, "INFO", "ocr_start",
                         f"OCR started for {doc.original_filename} ({doc.role})",
@@ -112,14 +124,37 @@ def process_batch(batch_id):
                         db, "INFO", "ocr_done",
                         f"OCR done for {doc.original_filename}: "
                         f"{stats['success']} ok, {stats['failed']} failed, {stats['skipped']} skipped",
-                        json.dumps(stats["errors"][:3], default=str),
+                        json.dumps(
+                            {
+                                "errors": stats["errors"][:3],
+                                "timings": stats.get("timings", {}),
+                                "gpu_memory_before_mib": stats.get("gpu_memory_before_mib"),
+                                "gpu_memory_after_mib": stats.get("gpu_memory_after_mib"),
+                            },
+                            default=str,
+                        ),
                     )
-                    if stats["success"] == 0:
-                        raise RuntimeError(
-                            f"OCR failed for all pages: {stats['errors'][:1]}"
-                        )
+                    page_progress = ocr_service.inspect_ocr_progress(
+                        doc.stored_path,
+                        ocr_folder,
+                        expected_page_count=stats["page_count"],
+                    )
 
                 doc.ocr_folder = str(ocr_folder)
+                doc.page_count = page_progress["total_pages"]
+                page_progress_by_doc[doc.id] = page_progress
+
+                content = read_document_content(ocr_folder)
+                if content is None:
+                    content = extract_document_content(
+                        ocr_folder,
+                        pdf_path=doc.stored_path if has_pdf else None,
+                        expected_page_count=page_progress["total_pages"],
+                    )
+                if has_pdf:
+                    write_document_content(ocr_folder, content)
+                    if not (Path(ocr_folder) / "image_manifest.json").is_file():
+                        write_image_manifest(ocr_folder, content["pages"])
 
                 record = es.extract_record(
                     ocr_folder,
@@ -127,25 +162,55 @@ def process_batch(batch_id):
                     filename=doc.original_filename,
                     role=doc.role,
                 )
+                if not record and content["successful_pages"] == 0:
+                    raise RuntimeError("OCR extraction returned no pages")
+                if record:
+                    record["page_count"] = page_progress["total_pages"]
+                    record["pages"] = content["pages"]
+                    record["tables"] = content["tables"]
+                    record["items"] = content["items"]
+                    record["image_refs"] = content["image_refs"]
+                    record["ocr_model"] = page_progress["ocr_model"]
+                    record["processing_time_seconds"] = page_progress["processing_time_seconds"]
+                    record["status"] = "failed" if (
+                        page_progress["failed_pages"] or page_progress["pending_pages"]
+                    ) else "extraction_completed"
+                    doc.document_type = record.get("document_type", "")
+                    doc.invoice_number = record.get("invoice_number", "")
+                    doc.source_pages = record.get("source_pages", "")
+                    _store_fields(db, doc, record)
+                    records_by_doc[doc.id] = record
+
+                if page_progress["failed_pages"] or page_progress["pending_pages"]:
+                    failure_details = [
+                        f"page {entry['page']}: {entry['error']}"
+                        for entry in page_progress["failed_page_details"]
+                    ]
+                    if page_progress["pending_pages"]:
+                        failure_details.append(
+                            f"pending pages {page_progress['pending_pages']}"
+                        )
+                    doc.status = "failed"
+                    doc.error_message = (
+                        f"OCR incomplete ({page_progress['successful_pages']}/"
+                        f"{page_progress['total_pages']} successful pages): "
+                        + "; ".join(failure_details)
+                    )
+                    db.commit()
+                    add_log(
+                        db, "ERROR", "doc_pages_incomplete",
+                        f"{doc.original_filename}: {doc.error_message}",
+                    )
+                    continue
+
                 if not record:
                     raise RuntimeError("OCR extraction returned no pages")
-
-                doc.document_type = record.get("document_type", "")
-                doc.invoice_number = record.get("invoice_number", "")
-                doc.page_count = record.get("page_count", 0)
-                doc.source_pages = record.get("source_pages", "")
                 doc.status = (
                     "needs_review"
                     if "Needs Review" in (doc.document_type or "")
                     else "processed"
                 )
-                _store_fields(db, doc, record)
-                db.commit()
-
-                records_by_doc[doc.id] = record
-                batch.processed_documents = sum(
-                    1 for d in docs if d.status not in ("uploaded", "processing", "failed")
-                )
+                doc.error_message = ""
                 db.commit()
                 add_log(
                     db, "INFO", "extraction_done",
@@ -201,42 +266,186 @@ def process_batch(batch_id):
                 doc.status = statuses[doc.id]
         db.commit()
 
-        # Excel report
+        # Build a report record for every uploaded document, including failures.
         records = []
         for doc in docs:
-            if doc.status == "failed":
-                continue
             record = records_by_doc.get(doc.id)
             if record:
-                records.append(record)
+                report_record = dict(record)
+                report_record["document_id"] = doc.id
+                report_record["status"] = doc.status
+                report_record["error_message"] = doc.error_message or ""
+                records.append(report_record)
             elif doc.fields:
-                records.append(es.record_from_doc(doc))
-
-        if records:
-            try:
-                path = excel_service.generate_report(
-                    records,
-                    rows,
-                    batch_id=batch.id,
-                    batch_name=batch.name or invoice_number or f"Batch {batch.id}",
+                report_record = es.record_from_doc(doc)
+                report_record.update({
+                    "role": doc.role,
+                    "status": doc.status,
+                    "error_message": doc.error_message or "",
+                })
+                records.append(report_record)
+            else:
+                progress = page_progress_by_doc.get(doc.id, {})
+                fallback_folder = Path(doc.ocr_folder) if doc.ocr_folder else (
+                    config.OCR_OUTPUT_DIR
+                    / f"batch_{batch.id}"
+                    / f"doc_{doc.id}_{Path(doc.original_filename or 'doc').stem}"
                 )
-                db.add(
-                    Report(
-                        batch_id=batch.id,
-                        file_name=Path(path).name,
-                        file_path=path,
+                content = read_document_content(fallback_folder)
+                if content is None and fallback_folder.is_dir():
+                    content = extract_document_content(
+                        fallback_folder,
+                        pdf_path=(
+                            doc.stored_path
+                            if doc.stored_path and Path(doc.stored_path).is_file()
+                            else None
+                        ),
+                        expected_page_count=progress.get("total_pages", doc.page_count),
                     )
-                )
-                db.commit()
-                batch.excel_path = path
-            except Exception as exc:
-                add_log(
-                    db, "ERROR", "report_failed",
-                    f"Excel generation failed: {exc}", traceback.format_exc(),
-                )
+                content = content or {}
+                records.append({
+                    "document_id": doc.id,
+                    "country": doc.country or batch.country,
+                    "document_name": doc.original_filename,
+                    "document_type": doc.document_type,
+                    "role": doc.role,
+                    "status": doc.status,
+                    "error_message": doc.error_message or "",
+                    "invoice_number": "",
+                    "invoice_date": "",
+                    "invoice_value": "",
+                    "currency": "",
+                    "assessment_value": "",
+                    "duty_amount": "",
+                    "item_name": "",
+                    "item_description": "",
+                    "item_quantity": "",
+                    "source_pages": "",
+                    "page_count": progress.get("total_pages", doc.page_count or content.get("page_count", 0)),
+                    "pages": content.get("pages", []),
+                    "items": content.get("items", []),
+                    "raw_text": content.get("complete_text", ""),
+                    "ocr_model": progress.get(
+                        "ocr_model",
+                        f"PaddleOCR-VL {str(config.OCR_PIPELINE_VERSION).removeprefix('v')}",
+                    ),
+                })
 
-        any_ok = any(d.status != "failed" for d in docs)
-        batch.status = "completed" if any_ok else "failed"
+        completed_docs = [d for d in docs if d.status in processed_statuses]
+        item_comparisons = compare_item_rows([
+            {
+                "id": record.get("document_id", record.get("document_name", "")),
+                "name": record.get("document_name", ""),
+                "role": record.get("role", ""),
+                "status": record.get("status", ""),
+                "items": record.get("items", []),
+            }
+            for record in records
+        ])
+        missing_fields = sum(
+            1 for doc in docs for field in doc.fields if field.status == "MISSING"
+        )
+        missing_fields += sum(
+            len(item.get("missing_fields", []))
+            for record in records
+            for item in record.get("items", [])
+            if item.get("row_type") == "item"
+        )
+        all_progress = []
+        for doc in docs:
+            progress = page_progress_by_doc.get(doc.id)
+            if progress is None:
+                folder = Path(doc.ocr_folder) if doc.ocr_folder else (
+                    config.OCR_OUTPUT_DIR
+                    / f"batch_{batch.id}"
+                    / f"doc_{doc.id}_{Path(doc.original_filename or 'doc').stem}"
+                )
+                progress = ocr_service.inspect_ocr_progress(
+                    doc.stored_path
+                    if doc.stored_path and Path(doc.stored_path).is_file()
+                    else None,
+                    folder,
+                    expected_page_count=doc.page_count,
+                )
+            all_progress.append(progress)
+        all_pages_complete = all(
+            progress["total_pages"] > 0
+            and progress["failed_pages"] == 0
+            and not progress["pending_pages"]
+            for progress in all_progress
+        )
+        item_statuses = {
+            row["status"] for row in item_comparisons["comparisons"]
+        }
+        scalar_statuses = {row["status"] for row in rows}
+        summary = {
+            "shipment_id": batch.name or invoice_number or f"Batch {batch.id}",
+            "processing_status": (
+                "Verification Completed"
+                if docs and all_pages_complete and len(completed_docs) == len(docs)
+                else "Failed"
+            ),
+            "verification_status": (
+                "MISMATCH" if "MISMATCH" in scalar_statuses | item_statuses
+                else "MANUAL REVIEW" if any(
+                    status in {"MISSING", "NEEDS_REVIEW", "MANUAL_REVIEW", "NOT_AVAILABLE"}
+                    for status in scalar_statuses | item_statuses
+                )
+                else "MATCH" if rows or item_comparisons["comparisons"] else "NOT AVAILABLE"
+            ),
+            "total_pages": sum(progress["total_pages"] for progress in all_progress),
+            "successful_pages": sum(progress["successful_pages"] for progress in all_progress),
+            "failed_pages": sum(progress["failed_pages"] for progress in all_progress),
+            "processing_time_seconds": round(
+                sum(progress["processing_time_seconds"] for progress in all_progress), 2
+            ),
+            "total_mismatches": (
+                sum(row["status"] == "MISMATCH" for row in rows)
+                + sum(row["status"] == "MISMATCH" for row in item_comparisons["comparisons"])
+            ),
+            "missing_fields": missing_fields,
+        }
+
+        report_error = ""
+        report_path = ""
+        try:
+            report_path = excel_service.generate_report(
+                records,
+                rows,
+                batch_id=batch.id,
+                batch_name=batch.name or invoice_number or f"Batch {batch.id}",
+                item_comparisons=item_comparisons,
+                summary=summary,
+            )
+            db.add(
+                Report(
+                    batch_id=batch.id,
+                    file_name=Path(report_path).name,
+                    file_path=report_path,
+                )
+            )
+            batch.excel_path = report_path
+            db.commit()
+        except Exception as exc:
+            report_error = f"Excel report generation failed: {exc}"
+            add_log(
+                db, "ERROR", "report_failed",
+                report_error, traceback.format_exc(),
+            )
+
+        failures = [
+            f"{doc.original_filename}: {doc.error_message or 'processing failed'}"
+            for doc in docs if doc.status == "failed"
+        ]
+        if report_error:
+            failures.append(report_error)
+        report_exists = bool(report_path and Path(report_path).is_file())
+        batch.status = (
+            "completed"
+            if docs and not failures and all_pages_complete and report_exists
+            else "failed"
+        )
+        batch.error_message = "; ".join(failures)
         batch.completed_at = datetime.now()
         db.commit()
         add_log(

@@ -1,0 +1,927 @@
+{
+  "status": "success",
+  "source_pdf": "1749fdf0f02340f18031ff14cc53ae2b_6689053 BE.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_6/1749fdf0f02340f18031ff14cc53ae2b_6689053 BE.pdf",
+  "country": "China",
+  "page": 3,
+  "dpi": 200,
+  "processing_time_seconds": 43.21,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [
+        "imgs/img_in_image_box_1484_2_1675_193.jpg",
+        "imgs/img_in_image_box_153_14_268_100.jpg",
+        "imgs/img_in_image_box_513_13_847_102.jpg"
+      ],
+      "preserved": [
+        "imgs/img_in_image_box_1484_2_1675_193.jpg",
+        "imgs/img_in_image_box_153_14_268_100.jpg",
+        "imgs/img_in_image_box_513_13_847_102.jpg"
+      ],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_6/doc_6_6689053 BE/_tmp_images/page_003.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1700,
+        "height": 2200,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_153_14_268_100.jpg\" alt=\"Image\" width=\"6%\" />\n\nSENIOR TRADES AND CO-COURTESY\nCO-COURTESY OF\nDECEMBER 19\n\n</div>\n",
+            "block_bbox": [
+              153,
+              14,
+              268,
+              100
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+              [
+                155.73187255859375,
+                14.36434555053711
+              ],
+              [
+                268.104248046875,
+                14.853397369384766
+              ],
+              [
+                265.0303649902344,
+                100.36393737792969
+              ],
+              [
+                152.6796112060547,
+                99.84912109375
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_513_13_847_102.jpg\" alt=\"Image\" width=\"19%\" />\n\nस्वच्छ भारत\nएक कदम स्वच्छता की ओर\n\n</div>\n",
+            "block_bbox": [
+              513,
+              13,
+              847,
+              102
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_quad": [
+              [
+                512.662109375,
+                13.305774688720703
+              ],
+              [
+                847.281982421875,
+                13.212604522705078
+              ],
+              [
+                847.2467651367188,
+                101.61378479003906
+              ],
+              [
+                512.6393432617188,
+                101.5638198852539
+              ]
+            ]
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "<div style=\"text-align: center;\">INDIAN CUSTOMS</div>\n",
+            "block_bbox": [
+              223,
+              113,
+              630,
+              149
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_quad": [
+              [
+                222.656005859375,
+                113.63861083984375
+              ],
+              [
+                630.017578125,
+                113.4327392578125
+              ],
+              [
+                630.171630859375,
+                148.9803009033203
+              ],
+              [
+                222.77197265625,
+                149.15025329589844
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "PORT : NEW CUSTOM HOUSE, IGI AIRPORT, NEW DELHI - 110037\n\nBILL OF ENTRY FOR HOME CONSUMPTION",
+            "block_bbox": [
+              18,
+              159,
+              842,
+              218
+            ],
+            "block_id": 3,
+            "block_order": 1,
+            "group_id": 3,
+            "block_quad": [
+              [
+                18.24468994140625,
+                159.42584228515625
+              ],
+              [
+                841.8853149414062,
+                159.46597290039062
+              ],
+              [
+                842.087158203125,
+                218.46217346191406
+              ],
+              [
+                18.39361572265625,
+                218.46466064453125
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Port Code</td><td style='text-align: center; word-wrap: break-word;'>BE No</td><td style='text-align: center; word-wrap: break-word;'>BE Date</td><td style='text-align: center; word-wrap: break-word;'>BE Type</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>INDEL4</td><td style='text-align: center; word-wrap: break-word;'>6689053</td><td style='text-align: center; word-wrap: break-word;'>03/01/2026</td><td style='text-align: center; word-wrap: break-word;'>H</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>IEC/Br</td><td style='text-align: center; word-wrap: break-word;'>0799000973/18</td><td colspan=\"2\">FIRST COPY</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GSTIN/TYPE</td><td colspan=\"3\">06AADCS6230N1Z6/G</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CB CODE</td><td colspan=\"3\">AADCN0289NCH001</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TYPE</td><td style='text-align: center; word-wrap: break-word;'>INV</td><td style='text-align: center; word-wrap: break-word;'>ITEM</td><td style='text-align: center; word-wrap: break-word;'>CONT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Nos</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PKG</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>G.WT (KGS)</td><td style='text-align: center; word-wrap: break-word;'>326</td></tr></table>",
+            "block_bbox": [
+              874,
+              0,
+              1473,
+              224
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_quad": [
+              [
+                874.782470703125,
+                1.4299545288085938
+              ],
+              [
+                1473.064453125,
+                0.19366455078125
+              ],
+              [
+                1471.830322265625,
+                224.358154296875
+              ],
+              [
+                873.5479736328125,
+                223.48704528808594
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1484_2_1675_193.jpg\" alt=\"Image\" width=\"11%\" />\n\n\n\n</div>\n",
+            "block_bbox": [
+              1484,
+              2,
+              1675,
+              193
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_quad": [
+              [
+                1485.0023193359375,
+                2.4962692260742188
+              ],
+              [
+                1674.9459228515625,
+                2.1821517944335938
+              ],
+              [
+                1673.5572509765625,
+                193.29925537109375
+              ],
+              [
+                1483.72509765625,
+                193.29244995117188
+              ]
+            ]
+          },
+          {
+            "block_label": "vision_footnote",
+            "block_content": "BE0030120261516",
+            "block_bbox": [
+              1459,
+              196,
+              1658,
+              220
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_quad": [
+              [
+                1459.107421875,
+                195.6962890625
+              ],
+              [
+                1657.80078125,
+                195.59190368652344
+              ],
+              [
+                1657.736328125,
+                220.32180786132812
+              ],
+              [
+                1459.1768798828125,
+                220.45936584472656
+              ]
+            ]
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "<div style=\"text-align: center;\">PART - III - DUTIES</div>\n",
+            "block_bbox": [
+              691,
+              232,
+              981,
+              265
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_quad": [
+              [
+                691.1314697265625,
+                231.57772827148438
+              ],
+              [
+                980.9923706054688,
+                231.59097290039062
+              ],
+              [
+                980.9782104492188,
+                265.09564208984375
+              ],
+              [
+                691.1219482421875,
+                265.07073974609375
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>1.INVSNO</td><td style='text-align: center; word-wrap: break-word;'>2.ITEMSN</td><td style='text-align: center; word-wrap: break-word;'>3.CTH</td><td style='text-align: center; word-wrap: break-word;'>4.CETH</td><td colspan=\"5\">5.ITEM DESCRIPTION</td><td style='text-align: center; word-wrap: break-word;'>6.FS</td><td style='text-align: center; word-wrap: break-word;'>7.PQ</td><td style='text-align: center; word-wrap: break-word;'>8.DC</td><td style='text-align: center; word-wrap: break-word;'>9.WC</td><td style='text-align: center; word-wrap: break-word;'>10.AC</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>85051900</td><td style='text-align: center; word-wrap: break-word;'>NOEXCISE</td><td colspan=\"5\">M01C21P1C10 Magnet (FOR INDUSTRIAL USE)</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11.UPI</td><td style='text-align: center; word-wrap: break-word;'>12.COO</td><td style='text-align: center; word-wrap: break-word;'>13.C.QTY</td><td style='text-align: center; word-wrap: break-word;'>14.C.UQC</td><td style='text-align: center; word-wrap: break-word;'>15.S.QTY</td><td style='text-align: center; word-wrap: break-word;'>16.S.UQC</td><td style='text-align: center; word-wrap: break-word;'>17.SCH</td><td style='text-align: center; word-wrap: break-word;'>18.STND/PR</td><td style='text-align: center; word-wrap: break-word;'>19.RSP</td><td style='text-align: center; word-wrap: break-word;'>20.REIMP</td><td style='text-align: center; word-wrap: break-word;'>21.PROV</td><td colspan=\"3\">22.END USE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>.312</td><td style='text-align: center; word-wrap: break-word;'>CN</td><td style='text-align: center; word-wrap: break-word;'>40128</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>240.768</td><td style='text-align: center; word-wrap: break-word;'>KGS</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>S</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">GNX100</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>23.PRODN</td><td style='text-align: center; word-wrap: break-word;'>24.CNTRL</td><td style='text-align: center; word-wrap: break-word;'>25.QUALFR</td><td style='text-align: center; word-wrap: break-word;'>26.CONTNT</td><td style='text-align: center; word-wrap: break-word;'>27.STMNT</td><td colspan=\"2\">28.SUP DOCS</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">29.ASSESS VALUE</td><td colspan=\"4\">30. TOTAL DUTY</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>Y</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td colspan=\"2\">N</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">1216105.99</td><td colspan=\"4\">337287</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1. BCD</td><td style='text-align: center; word-wrap: break-word;'>2.CVD_05</td><td style='text-align: center; word-wrap: break-word;'>3.SWS</td><td style='text-align: center; word-wrap: break-word;'>4.SAD</td><td colspan=\"2\">5.IGST</td><td style='text-align: center; word-wrap: break-word;'>6.G. CESS</td><td style='text-align: center; word-wrap: break-word;'>7.ADD</td><td style='text-align: center; word-wrap: break-word;'>8.CVD</td><td style='text-align: center; word-wrap: break-word;'>9.SG</td><td colspan=\"3\">10.T. VALUE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">009/2025</td><td style='text-align: center; word-wrap: break-word;'>001/2017</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">II478</td><td style='text-align: center; word-wrap: break-word;'>56</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'>7.5</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">18</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'>91207.9</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>9120.8</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">236958.3</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1.SP EXD</td><td style='text-align: center; word-wrap: break-word;'>2.CHCESS</td><td style='text-align: center; word-wrap: break-word;'>3.TTA</td><td style='text-align: center; word-wrap: break-word;'>4.CESS</td><td colspan=\"2\">5.CAIDC</td><td style='text-align: center; word-wrap: break-word;'>6.EAIDC</td><td style='text-align: center; word-wrap: break-word;'>7.CUS EDC</td><td style='text-align: center; word-wrap: break-word;'>8.CUS HEC</td><td style='text-align: center; word-wrap: break-word;'>9.NCD</td><td colspan=\"3\">10.AGGR</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">011/2021</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">17</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">91207.95</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1.OTHCUS</td><td style='text-align: center; word-wrap: break-word;'>2.OTHCVD</td><td style='text-align: center; word-wrap: break-word;'>3.PETR CUS</td><td style='text-align: center; word-wrap: break-word;'>4.INFRA CES</td><td colspan=\"2\">5. CUS CVD</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>",
+            "block_bbox": [
+              76,
+              263,
+              1676,
+              931
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_quad": [
+              [
+                77.63336181640625,
+                262.8316345214844
+              ],
+              [
+                1675.7215576171875,
+                268.66192626953125
+              ],
+              [
+                1674.6571044921875,
+                931.378173828125
+              ],
+              [
+                76.03179931640625,
+                931.1959228515625
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>85051900</td><td style='text-align: center; word-wrap: break-word;'>NOEXCISE</td><td colspan=\"6\">M01C21P1C10 Magnet (FOR INDUSTRIAL USE)</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11.UPI</td><td style='text-align: center; word-wrap: break-word;'>12.COO</td><td style='text-align: center; word-wrap: break-word;'>13.C.QTY</td><td style='text-align: center; word-wrap: break-word;'>14.C.UQC</td><td style='text-align: center; word-wrap: break-word;'>15.S.QTY</td><td style='text-align: center; word-wrap: break-word;'>16.S.UQC</td><td style='text-align: center; word-wrap: break-word;'>17.SCH</td><td style='text-align: center; word-wrap: break-word;'>18.STND/PR</td><td style='text-align: center; word-wrap: break-word;'>19.RSP</td><td style='text-align: center; word-wrap: break-word;'>20.REIMP</td><td style='text-align: center; word-wrap: break-word;'>21.PROV</td><td colspan=\"4\">22.END USE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>.285</td><td style='text-align: center; word-wrap: break-word;'>CN</td><td style='text-align: center; word-wrap: break-word;'>5472</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>32.832</td><td style='text-align: center; word-wrap: break-word;'>KGS</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>S</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\">GNX100</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>23.PRODN</td><td style='text-align: center; word-wrap: break-word;'>24.CNTRL</td><td style='text-align: center; word-wrap: break-word;'>25.QUALFR</td><td style='text-align: center; word-wrap: break-word;'>26.CONTNT</td><td style='text-align: center; word-wrap: break-word;'>27.STMNT</td><td colspan=\"3\">28.SUP DOCS</td><td colspan=\"3\">29.ASSESS VALUE</td><td colspan=\"4\">30. TOTAL DUTY</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>Y</td><td style='text-align: center; word-wrap: break-word;'>N</td><td style='text-align: center; word-wrap: break-word;'>N</td><td colspan=\"3\">N</td><td colspan=\"3\">151481.73</td><td colspan=\"4\">42013.4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1. BCD</td><td style='text-align: center; word-wrap: break-word;'>2.CVD_05</td><td style='text-align: center; word-wrap: break-word;'>3.SWS</td><td style='text-align: center; word-wrap: break-word;'>4.SAD</td><td colspan=\"2\">5.IGST</td><td style='text-align: center; word-wrap: break-word;'>6.G. CESS</td><td style='text-align: center; word-wrap: break-word;'>7.ADD</td><td colspan=\"2\">8.CVD</td><td style='text-align: center; word-wrap: break-word;'>9.SG</td><td colspan=\"3\">10.T. VALUE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">009/2025</td><td style='text-align: center; word-wrap: break-word;'>001/2017</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">II478</td><td style='text-align: center; word-wrap: break-word;'>56</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'>7.5</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">18</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'>11361.1</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>1136.1</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">29516.2</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1.SP EXD</td><td style='text-align: center; word-wrap: break-word;'>2.CHCESS</td><td style='text-align: center; word-wrap: break-word;'>3.TTA</td><td style='text-align: center; word-wrap: break-word;'>4.CESS</td><td colspan=\"2\">5.CAIDC</td><td style='text-align: center; word-wrap: break-word;'>6.EAIDC</td><td style='text-align: center; word-wrap: break-word;'>7.CUS EDC</td><td colspan=\"2\">8.CUS HEC</td><td style='text-align: center; word-wrap: break-word;'>9.NCD</td><td colspan=\"3\">10.AGGR</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">011/2021</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">17</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0</td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0</td><td colspan=\"2\">0</td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">11361.13</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\">0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DUTY</td><td style='text-align: center; word-wrap: break-word;'>1.OTHCUS</td><td style='text-align: center; word-wrap: break-word;'>2.OTHCVD</td><td style='text-align: center; word-wrap: break-word;'>3.PETR CUS</td><td style='text-align: center; word-wrap: break-word;'>4.INFRA CES</td><td colspan=\"2\">5. CUS CVD</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn No.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Notn SNo.</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rate</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Amount</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duty Fg</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"3\"></td></tr></table>",
+            "block_bbox": [
+              75,
+              942,
+              1662,
+              1560
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_quad": [
+              [
+                74.90771484375,
+                941.5830078125
+              ],
+              [
+                1657.731689453125,
+                943.440673828125
+              ],
+              [
+                1662.0498046875,
+                1559.99560546875
+              ],
+              [
+                78.6881103515625,
+                1556.7193603515625
+              ]
+            ]
+          },
+          {
+            "block_label": "footer",
+            "block_content": "GLOSSARY",
+            "block_bbox": [
+              757,
+              2043,
+              902,
+              2067
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_quad": [
+              [
+                757.0003051757812,
+                2042.598388671875
+              ],
+              [
+                901.863037109375,
+                2042.60888671875
+              ],
+              [
+                901.92333984375,
+                2066.694580078125
+              ],
+              [
+                757.0402221679688,
+                2066.65771484375
+              ]
+            ]
+          },
+          {
+            "block_label": "vision_footnote",
+            "block_content": "A : INVSNO - Invoice Sr. No., UPI - Unit Price Invoiced, C.Qty - Commercial Quantity, S.Qty - Standard Quantity, FS - Food Safety and Standards Authority of India, PQ - Plant Quarantine, DC - Central Drugs Standard Control Organisation, WC - Wildlife Crime Control Bureau, AQ - Animal Quarantine and Certification Services, SCH - Scheme Code",
+            "block_bbox": [
+              0,
+              2071,
+              1619,
+              2155
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_quad": [
+              [
+                -0.09967041015625,
+                2072.14404296875
+              ],
+              [
+                1619.3046875,
+                2071.3955078125
+              ],
+              [
+                1619.3748779296875,
+                2154.0986328125
+              ],
+              [
+                -0.2957763671875,
+                2154.927734375
+              ]
+            ]
+          },
+          {
+            "block_label": "footer",
+            "block_content": "Page 3 Of 6",
+            "block_bbox": [
+              670,
+              2176,
+              925,
+              2199
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_quad": [
+              [
+                670.06396484375,
+                2176.639404296875
+              ],
+              [
+                924.6280517578125,
+                2176.2490234375
+              ],
+              [
+                924.742431640625,
+                2197.943115234375
+              ],
+              [
+                669.7608642578125,
+                2198.773193359375
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.9117038249969482,
+              "coordinate": [
+                153,
+                14,
+                268,
+                100
+              ],
+              "order": null,
+              "quad": [
+                [
+                  155.73187255859375,
+                  14.36434555053711
+                ],
+                [
+                  268.104248046875,
+                  14.853397369384766
+                ],
+                [
+                  265.0303649902344,
+                  100.36393737792969
+                ],
+                [
+                  152.6796112060547,
+                  99.84912109375
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.9210696816444397,
+              "coordinate": [
+                513,
+                13,
+                847,
+                102
+              ],
+              "order": null,
+              "quad": [
+                [
+                  512.662109375,
+                  13.305774688720703
+                ],
+                [
+                  847.281982421875,
+                  13.212604522705078
+                ],
+                [
+                  847.2467651367188,
+                  101.61378479003906
+                ],
+                [
+                  512.6393432617188,
+                  101.5638198852539
+                ]
+              ]
+            },
+            {
+              "cls_id": 7,
+              "label": "figure_title",
+              "score": 0.6037673354148865,
+              "coordinate": [
+                223,
+                113,
+                630,
+                149
+              ],
+              "order": null,
+              "quad": [
+                [
+                  222.656005859375,
+                  113.63861083984375
+                ],
+                [
+                  630.017578125,
+                  113.4327392578125
+                ],
+                [
+                  630.171630859375,
+                  148.9803009033203
+                ],
+                [
+                  222.77197265625,
+                  149.15025329589844
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7144677639007568,
+              "coordinate": [
+                18,
+                159,
+                842,
+                218
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  18.24468994140625,
+                  159.42584228515625
+                ],
+                [
+                  841.8853149414062,
+                  159.46597290039062
+                ],
+                [
+                  842.087158203125,
+                  218.46217346191406
+                ],
+                [
+                  18.39361572265625,
+                  218.46466064453125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3016740381717682,
+              "coordinate": [
+                168,
+                190,
+                712,
+                219
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  167.75628662109375,
+                  190.34300231933594
+                ],
+                [
+                  711.6900024414062,
+                  189.71298217773438
+                ],
+                [
+                  711.634765625,
+                  218.8903045654297
+                ],
+                [
+                  168.17807006835938,
+                  219.34388732910156
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.9721698760986328,
+              "coordinate": [
+                874,
+                0,
+                1473,
+                224
+              ],
+              "order": null,
+              "quad": [
+                [
+                  874.782470703125,
+                  1.4299545288085938
+                ],
+                [
+                  1473.064453125,
+                  0.19366455078125
+                ],
+                [
+                  1471.830322265625,
+                  224.358154296875
+                ],
+                [
+                  873.5479736328125,
+                  223.48704528808594
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.9512449502944946,
+              "coordinate": [
+                1484,
+                2,
+                1675,
+                193
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1485.0023193359375,
+                  2.4962692260742188
+                ],
+                [
+                  1674.9459228515625,
+                  2.1821517944335938
+                ],
+                [
+                  1673.5572509765625,
+                  193.29925537109375
+                ],
+                [
+                  1483.72509765625,
+                  193.29244995117188
+                ]
+              ]
+            },
+            {
+              "cls_id": 24,
+              "label": "vision_footnote",
+              "score": 0.3446684181690216,
+              "coordinate": [
+                1459,
+                196,
+                1658,
+                220
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1459.107421875,
+                  195.6962890625
+                ],
+                [
+                  1657.80078125,
+                  195.59190368652344
+                ],
+                [
+                  1657.736328125,
+                  220.32180786132812
+                ],
+                [
+                  1459.1768798828125,
+                  220.45936584472656
+                ]
+              ]
+            },
+            {
+              "cls_id": 7,
+              "label": "figure_title",
+              "score": 0.9028902649879456,
+              "coordinate": [
+                691,
+                232,
+                981,
+                265
+              ],
+              "order": null,
+              "quad": [
+                [
+                  691.1314697265625,
+                  231.57772827148438
+                ],
+                [
+                  980.9923706054688,
+                  231.59097290039062
+                ],
+                [
+                  980.9782104492188,
+                  265.09564208984375
+                ],
+                [
+                  691.1219482421875,
+                  265.07073974609375
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.8784415125846863,
+              "coordinate": [
+                76,
+                263,
+                1676,
+                931
+              ],
+              "order": null,
+              "quad": [
+                [
+                  77.63336181640625,
+                  262.8316345214844
+                ],
+                [
+                  1675.7215576171875,
+                  268.66192626953125
+                ],
+                [
+                  1674.6571044921875,
+                  931.378173828125
+                ],
+                [
+                  76.03179931640625,
+                  931.1959228515625
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.9465456008911133,
+              "coordinate": [
+                75,
+                942,
+                1662,
+                1560
+              ],
+              "order": null,
+              "quad": [
+                [
+                  74.90771484375,
+                  941.5830078125
+                ],
+                [
+                  1657.731689453125,
+                  943.440673828125
+                ],
+                [
+                  1662.0498046875,
+                  1559.99560546875
+                ],
+                [
+                  78.6881103515625,
+                  1556.7193603515625
+                ]
+              ]
+            },
+            {
+              "cls_id": 8,
+              "label": "footer",
+              "score": 0.4103124737739563,
+              "coordinate": [
+                757,
+                2043,
+                902,
+                2067
+              ],
+              "order": null,
+              "quad": [
+                [
+                  757.0003051757812,
+                  2042.598388671875
+                ],
+                [
+                  901.863037109375,
+                  2042.60888671875
+                ],
+                [
+                  901.92333984375,
+                  2066.694580078125
+                ],
+                [
+                  757.0402221679688,
+                  2066.65771484375
+                ]
+              ]
+            },
+            {
+              "cls_id": 24,
+              "label": "vision_footnote",
+              "score": 0.6030986905097961,
+              "coordinate": [
+                0,
+                2071,
+                1619,
+                2155
+              ],
+              "order": null,
+              "quad": [
+                [
+                  -0.09967041015625,
+                  2072.14404296875
+                ],
+                [
+                  1619.3046875,
+                  2071.3955078125
+                ],
+                [
+                  1619.3748779296875,
+                  2154.0986328125
+                ],
+                [
+                  -0.2957763671875,
+                  2154.927734375
+                ]
+              ]
+            },
+            {
+              "cls_id": 8,
+              "label": "footer",
+              "score": 0.3064451515674591,
+              "coordinate": [
+                670,
+                2176,
+                736,
+                2199
+              ],
+              "order": null,
+              "quad": [
+                [
+                  671.2989501953125,
+                  2175.838134765625
+                ],
+                [
+                  735.9232788085938,
+                  2177.80029296875
+                ],
+                [
+                  734.4923095703125,
+                  2199.25048828125
+                ],
+                [
+                  669.7364501953125,
+                  2198.6416015625
+                ]
+              ]
+            },
+            {
+              "cls_id": 8,
+              "label": "footer",
+              "score": 0.3956409692764282,
+              "coordinate": [
+                670,
+                2176,
+                925,
+                2199
+              ],
+              "order": null,
+              "quad": [
+                [
+                  670.06396484375,
+                  2176.639404296875
+                ],
+                [
+                  924.6280517578125,
+                  2176.2490234375
+                ],
+                [
+                  924.742431640625,
+                  2197.943115234375
+                ],
+                [
+                  669.7608642578125,
+                  2198.773193359375
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.179168701171875,
+            0.9986516833305359,
+            0.4931236207485199,
+            0.0003227033303119242,
+            -0.001116417464800179
+          ]
+        }
+      }
+    }
+  ]
+}

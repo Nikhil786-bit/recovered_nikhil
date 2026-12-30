@@ -1,0 +1,38 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_46/doc_46_SGIN00048",
+  "reference_count": 3,
+  "preserved_count": 3,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_header_image_box_44_0_498_100.jpg",
+      "filename": "img_in_header_image_box_44_0_498_100.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_header_image_box_44_0_498_100.jpg",
+      "width": 454,
+      "height": 100,
+      "file_size_bytes": 14204
+    },
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_image_box_1156_2153_1277_2220.jpg",
+      "filename": "img_in_image_box_1156_2153_1277_2220.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_image_box_1156_2153_1277_2220.jpg",
+      "width": 121,
+      "height": 67,
+      "file_size_bytes": 3633
+    },
+    {
+      "source_page": 3,
+      "source_reference": "imgs/img_in_image_box_1174_2177_1300_2246.jpg",
+      "filename": "img_in_image_box_1174_2177_1300_2246.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_003/result_00/imgs/img_in_image_box_1174_2177_1300_2246.jpg",
+      "width": 126,
+      "height": 69,
+      "file_size_bytes": 3740
+    }
+  ]
+}

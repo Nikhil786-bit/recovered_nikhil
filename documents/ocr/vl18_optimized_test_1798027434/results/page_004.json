@@ -1,0 +1,299 @@
+{
+  "status": "success",
+  "source_pdf": "CNIN00298A.pdf",
+  "page": 4,
+  "dpi": 200,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "batch_size": 2,
+  "layout_deform": false,
+  "result": {
+    "res": {
+      "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/vl18_optimized_test_1798027434/input_pages/page_004.png",
+      "page_index": null,
+      "page_count": null,
+      "width": 1653,
+      "height": 2339,
+      "model_settings": {
+        "use_doc_preprocessor": true,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": true,
+        "use_ocr_for_image_block": true,
+        "format_block_content": true,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [],
+        "return_layout_polygon_points": true
+      },
+      "parsing_res_list": [
+        {
+          "block_label": "paragraph_title",
+          "block_content": "### PACKING ATTACHED SHEETS Invoice No. CNIN00298A",
+          "block_bbox": [
+            0,
+            0,
+            1265,
+            50
+          ],
+          "block_id": 0,
+          "block_order": 1,
+          "group_id": 0,
+          "block_quad": [
+            [
+              -3.3585205078125,
+              -0.19019508361816406
+            ],
+            [
+              1264.3765869140625,
+              1.9364471435546875
+            ],
+            [
+              1264.81689453125,
+              48.474586486816406
+            ],
+            [
+              -3.1998291015625,
+              49.99895477294922
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "Container No.",
+          "block_bbox": [
+            0,
+            66,
+            206,
+            102
+          ],
+          "block_id": 1,
+          "block_order": 2,
+          "group_id": 1,
+          "block_quad": [
+            [
+              -0.9413375854492188,
+              66.14388275146484
+            ],
+            [
+              206.21072387695312,
+              66.08560943603516
+            ],
+            [
+              206.25466918945312,
+              101.56965637207031
+            ],
+            [
+              -0.9317779541015625,
+              101.54762268066406
+            ]
+          ]
+        },
+        {
+          "block_label": "table",
+          "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"2\">Case No.</td><td rowspan=\"2\">1-1</td><td style='text-align: center; word-wrap: break-word;'>Case Net WT.</td><td style='text-align: center; word-wrap: break-word;'>552.960 KGS</td><td style='text-align: center; word-wrap: break-word;'>Case Type</td><td style='text-align: center; word-wrap: break-word;'>Pallet</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Case Gross WT.</td><td style='text-align: center; word-wrap: break-word;'>613.000 KGS</td><td style='text-align: center; word-wrap: break-word;'>Case M&#x27;MENT</td><td style='text-align: center; word-wrap: break-word;'>0.619 M3</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>NO.</td><td style='text-align: center; word-wrap: break-word;'>ORDER NO. (CUSTOMER ORDER REF NO.)</td><td style='text-align: center; word-wrap: break-word;'>PART NO.</td><td style='text-align: center; word-wrap: break-word;'>DESCRIPTION</td><td style='text-align: center; word-wrap: break-word;'>QTY</td><td style='text-align: center; word-wrap: break-word;'>UOM</td><td style='text-align: center; word-wrap: break-word;'>NO OF BOXES</td><td style='text-align: center; word-wrap: break-word;'>NET WT.(KGS)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>USG02379 (FCC FIRM ORDER MAR26)</td><td style='text-align: center; word-wrap: break-word;'>M01C21P1C10</td><td style='text-align: center; word-wrap: break-word;'>MAGNET</td><td style='text-align: center; word-wrap: break-word;'>92,160</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TOTAL</td><td style='text-align: center; word-wrap: break-word;'>92,160, PC</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>",
+          "block_bbox": [
+            0,
+            112,
+            1652,
+            375
+          ],
+          "block_id": 2,
+          "block_order": null,
+          "group_id": 2,
+          "block_quad": [
+            [
+              -0.7958984375,
+              114.19692993164062
+            ],
+            [
+              1651.9658203125,
+              111.65371704101562
+            ],
+            [
+              1651.966796875,
+              371.46673583984375
+            ],
+            [
+              -0.78790283203125,
+              374.9114074707031
+            ]
+          ]
+        },
+        {
+          "block_label": "vision_footnote",
+          "block_content": "TOTAL 92,160 PC",
+          "block_bbox": [
+            1,
+            356,
+            251,
+            389
+          ],
+          "block_id": 3,
+          "block_order": null,
+          "group_id": 3,
+          "block_quad": [
+            [
+              1.0720443725585938,
+              356.59356689453125
+            ],
+            [
+              250.571533203125,
+              356.4352722167969
+            ],
+            [
+              251.03323364257812,
+              389.17364501953125
+            ],
+            [
+              1.5907363891601562,
+              389.1571960449219
+            ]
+          ]
+        }
+      ],
+      "doc_preprocessor_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+          "use_doc_orientation_classify": true,
+          "use_doc_unwarping": true
+        },
+        "angle": 0
+      },
+      "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+          {
+            "cls_id": 17,
+            "label": "paragraph_title",
+            "score": 0.4169483780860901,
+            "coordinate": [
+              0,
+              0,
+              1265,
+              50
+            ],
+            "order": 1,
+            "quad": [
+              [
+                -3.3585205078125,
+                -0.19019508361816406
+              ],
+              [
+                1264.3765869140625,
+                1.9364471435546875
+              ],
+              [
+                1264.81689453125,
+                48.474586486816406
+              ],
+              [
+                -3.1998291015625,
+                49.99895477294922
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.5703539848327637,
+            "coordinate": [
+              0,
+              66,
+              206,
+              102
+            ],
+            "order": 2,
+            "quad": [
+              [
+                -0.9413375854492188,
+                66.14388275146484
+              ],
+              [
+                206.21072387695312,
+                66.08560943603516
+              ],
+              [
+                206.25466918945312,
+                101.56965637207031
+              ],
+              [
+                -0.9317779541015625,
+                101.54762268066406
+              ]
+            ]
+          },
+          {
+            "cls_id": 21,
+            "label": "table",
+            "score": 0.9053485989570618,
+            "coordinate": [
+              0,
+              112,
+              1652,
+              375
+            ],
+            "order": null,
+            "quad": [
+              [
+                -0.7958984375,
+                114.19692993164062
+              ],
+              [
+                1651.9658203125,
+                111.65371704101562
+              ],
+              [
+                1651.966796875,
+                371.46673583984375
+              ],
+              [
+                -0.78790283203125,
+                374.9114074707031
+              ]
+            ]
+          },
+          {
+            "cls_id": 24,
+            "label": "vision_footnote",
+            "score": 0.3500550389289856,
+            "coordinate": [
+              1,
+              356,
+              251,
+              389
+            ],
+            "order": null,
+            "quad": [
+              [
+                1.0720443725585938,
+                356.59356689453125
+              ],
+              [
+                250.571533203125,
+                356.4352722167969
+              ],
+              [
+                251.03323364257812,
+                389.17364501953125
+              ],
+              [
+                1.5907363891601562,
+                389.1571960449219
+              ]
+            ]
+          }
+        ],
+        "warp_params": [
+          -0.000213623046875,
+          0.9999986886978149,
+          -1.4390839338302612,
+          -0.0001297883572988212,
+          0.009784757159650326
+        ]
+      }
+    }
+  }
+}

@@ -85,13 +85,16 @@ export default function DocumentHistory() {
                   <td>{b.country || '—'}</td>
                   <td><span className="badge badge-grey">{b.source}</span></td>
                   <td><span className={statusClass(b.status)}>{statusLabel(b.status)}</span></td>
-                  <td>{b.processed_documents}/{b.total_documents}</td>
+                  <td>
+                    <div>{b.processing_progress?.pages_processed || 0}/{b.processing_progress?.total_pages || 0} pages · {b.processing_progress?.percentage || 0}%</div>
+                    <div className="card-sub">{b.processed_documents}/{b.total_documents} documents</div>
+                  </td>
                   <td className="muted">{formatDate(b.created_at)}</td>
                   <td className="muted">{formatDate(b.completed_at)}</td>
                   <td>
                     <div className="page-actions">
-                      <Link to={`/comparison?batch=${b.id}`} className="btn btn-sm">
-                        <Icon name="comparison" size={14} /> Compare
+                      <Link to={`/extraction?batch=${b.id}`} className="btn btn-sm">
+                        <Icon name="extraction" size={14} /> Results
                       </Link>
                       {b.report_id && (
                         <a className="btn btn-sm btn-green" href={`/api/reports/${b.report_id}/download`}>

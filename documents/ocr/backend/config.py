@@ -1,12 +1,12 @@
-"""Application configuration for Toyota Tsusho – AI-Based Document Verification backend."""
+"""Application configuration for ARGUS – AI-Based Document Verification backend."""
 
 import os
 from pathlib import Path
 
 # Official project branding
-COMPANY_NAME = "Toyota Tsusho"
+COMPANY_NAME = "ARGUS"
 APP_NAME = "AI-Based Document Verification"
-APP_TITLE = "Toyota Tsusho – AI-Based Document Verification"
+APP_TITLE = "ARGUS – AI-Based Document Verification"
 TAGLINE = "Intelligent Document Extraction, Cross-Verification & Automation"
 
 # Directory layout
@@ -32,9 +32,29 @@ OCR_JSON_ROOT = Path(
 OCR_JSON_ROOT_ALT = OCR_ROOT / "output_pagewise_json" / "output_pagewise"
 
 # OCR settings
-OCR_PIPELINE_VERSION = os.getenv("OCR_PIPELINE_VERSION", "v1.6")
-OCR_DPI = int(os.getenv("OCR_DPI", "150"))
-OCR_DEVICE = os.getenv("OCR_DEVICE", "")  # e.g. "gpu:0" or "cpu"; empty = default
+OCR_PIPELINE_VERSION = os.getenv("OCR_PIPELINE_VERSION", "v1.8")
+OCR_DPI = int(os.getenv("OCR_DPI", "200"))
+OCR_DEVICE = os.getenv("OCR_DEVICE", "gpu:0")
+
+# Optional preprocessing stages. All enabled by default for maximum accuracy;
+# set the env var to "0" to disable any of them for speed.
+OCR_USE_ORIENTATION = os.getenv("OCR_USE_ORIENTATION", "1") == "1"
+OCR_USE_UNWARPING = os.getenv("OCR_USE_UNWARPING", "1") == "1"
+OCR_USE_SEAL = os.getenv("OCR_USE_SEAL", "1") == "1"
+
+
+def _ocr_int_env(name):
+    value = os.getenv(name)
+    try:
+        return int(value) if value else None
+    except ValueError:
+        return None
+
+
+# Optional VL generation caps (None = model default). Lower OCR_MAX_PIXELS
+# speeds up vision encoding; OCR_MAX_NEW_TOKENS bounds the output length.
+OCR_MAX_NEW_TOKENS = _ocr_int_env("OCR_MAX_NEW_TOKENS")
+OCR_MAX_PIXELS = _ocr_int_env("OCR_MAX_PIXELS")
 
 # Import existing output_pagewise documents into the database on first start
 SEED_EXISTING = os.getenv("SEED_EXISTING", "1") == "1"

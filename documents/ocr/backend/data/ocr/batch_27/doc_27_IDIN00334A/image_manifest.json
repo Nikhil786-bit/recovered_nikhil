@@ -1,0 +1,18 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_27/doc_27_IDIN00334A",
+  "reference_count": 1,
+  "preserved_count": 1,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_header_image_box_44_1_498_105.jpg",
+      "filename": "img_in_header_image_box_44_1_498_105.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_header_image_box_44_1_498_105.jpg",
+      "width": 454,
+      "height": 104,
+      "file_size_bytes": 14223
+    }
+  ]
+}

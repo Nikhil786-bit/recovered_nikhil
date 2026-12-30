@@ -13,6 +13,7 @@ Rules:
 import json
 import re
 from datetime import datetime
+from decimal import Decimal, InvalidOperation
 
 from .. import config
 from . import extraction_service as es
@@ -89,9 +90,8 @@ def normalize_value(field, value):
         m = re.search(r"-?\d+(?:\.\d+)?", cleaned)
         if m:
             try:
-                num = f"{float(m.group(0)):.4f}".rstrip("0").rstrip(".")
-                return num or "0"
-            except ValueError:
+                return format(Decimal(m.group(0)).normalize(), "f")
+            except InvalidOperation:
                 pass
         return v.upper()
     if field in DATE_FIELDS:
@@ -110,8 +110,7 @@ def values_equal(field, a, b):
         cb = re.sub(r"[^A-Z0-9 ]", " ", nb)
         ca = re.sub(r"\s+", " ", ca).strip()
         cb = re.sub(r"\s+", " ", cb).strip()
-        if ca and cb and (ca in cb or cb in ca):
-            return True
+        return bool(ca) and ca == cb
     return False
 
 

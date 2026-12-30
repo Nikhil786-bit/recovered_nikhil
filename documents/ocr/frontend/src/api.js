@@ -53,6 +53,23 @@ export async function apiUploadForm(path, formData) {
   return res.json()
 }
 
+export async function apiDownload(path, method, body) {
+  const res = await doFetch(API + path, {
+    method,
+    headers: body !== undefined ? { 'Content-Type': 'application/json' } : undefined,
+    body: body !== undefined ? JSON.stringify(body) : undefined,
+  })
+  if (!res.ok) {
+    let detail = `Download failed (${res.status})`
+    try {
+      const data = await res.json()
+      if (data.detail) detail = typeof data.detail === 'string' ? data.detail : JSON.stringify(data.detail)
+    } catch (e) { /* ignore */ }
+    throw new Error(detail)
+  }
+  return res.blob()
+}
+
 export function formatDate(iso) {
   if (!iso) return '—'
   const d = new Date(iso)
@@ -65,11 +82,11 @@ export function formatDate(iso) {
 
 export function statusClass(status) {
   const s = String(status || '').toUpperCase()
-  if (['MATCH', 'VERIFIED', 'FOUND', 'COMPLETED', 'SUCCESS'].includes(s)) return 'badge badge-green'
+  if (['MATCH', 'VERIFIED', 'FOUND', 'COMPLETED', 'SUCCESS', 'VERIFICATION COMPLETED'].includes(s)) return 'badge badge-green'
   if (['MISMATCH', 'FAILED', 'ERROR'].includes(s)) return 'badge badge-red'
   if (['MISSING'].includes(s)) return 'badge badge-orange'
-  if (['NEEDS_REVIEW', 'PENDING', 'UPLOADED', 'PROCESSING', 'DISCREPANCY'].includes(s)) return 'badge badge-amber'
-  if (['NOT_APPLICABLE', 'NOT COMPARABLE'].includes(s)) return 'badge badge-grey'
+  if (['NEEDS_REVIEW', 'MANUAL_REVIEW', 'PENDING', 'UPLOADED', 'QUEUED', 'PROCESSING', 'DISCREPANCY', 'EXTRACTION COMPLETED'].includes(s)) return 'badge badge-amber'
+  if (['NOT_APPLICABLE', 'NOT_AVAILABLE', 'NOT COMPARABLE'].includes(s)) return 'badge badge-grey'
   if (['PROCESSED'].includes(s)) return 'badge badge-blue'
   return 'badge badge-grey'
 }

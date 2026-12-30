@@ -15,6 +15,8 @@ from fastapi.staticfiles import StaticFiles
 from . import config
 from .database import SessionLocal, init_db
 from .routers import comparison, dashboard, documents, reports, system
+from .routers import accuracy
+from .routers import extraction
 from .services import workflow_service
 
 
@@ -59,6 +61,8 @@ app.include_router(comparison.router, prefix="/api")
 app.include_router(comparison.discrepancies_router, prefix="/api")
 app.include_router(reports.router, prefix="/api")
 app.include_router(system.router, prefix="/api")
+app.include_router(accuracy.router, prefix="/api")
+app.include_router(extraction.router, prefix="/api")
 
 # Optional: serve built frontend (frontend/dist) from the same server
 FRONTEND_DIST = config.OCR_ROOT / "frontend" / "dist"

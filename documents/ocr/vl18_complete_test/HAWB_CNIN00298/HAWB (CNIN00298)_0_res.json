@@ -1,0 +1,292 @@
+{
+    "input_path": "./1. Manesar/27.07.2026/China/HAWB (CNIN00298).pdf",
+    "page_index": 0,
+    "page_count": 1,
+    "width": 1191,
+    "height": 1684,
+    "model_settings": {
+        "use_doc_preprocessor": true,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": true,
+        "use_ocr_for_image_block": true,
+        "format_block_content": true,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"4\">Consignee&#x27;s Name and Address TOYOTA TSUSHO INDIA PVT. LTD. ADANI LOGISTICS PARK, BABRA BAKIPUR AND JADULA REVENUE ESTATE OF PATLI, GURGAON, HARYANA -122506. GST NO : 06AADCS6230N1Z6 Issuing Carrier&#x27;s Agent Name and City</td></tr></table>",
+            "block_bbox": [
+                0,
+                0,
+                1190,
+                1672
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+                [
+                    -1.0294189453125,
+                    -8.46881103515625
+                ],
+                [
+                    1189.94677734375,
+                    -7.8304443359375
+                ],
+                [
+                    1189.94677734375,
+                    1671.140380859375
+                ],
+                [
+                    -1.0294189453125,
+                    1672.158203125
+                ]
+            ]
+        }
+    ],
+    "doc_preprocessor_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+        },
+        "angle": 0
+    },
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.35444027185440063,
+                "coordinate": [
+                    0,
+                    0,
+                    1191,
+                    153
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        0.25640869140625,
+                        -2.1678085327148438
+                    ],
+                    [
+                        1191.232666015625,
+                        -2.12359619140625
+                    ],
+                    [
+                        1191.232666015625,
+                        151.664306640625
+                    ],
+                    [
+                        0.25640869140625,
+                        152.87693786621094
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.3455440402030945,
+                "coordinate": [
+                    0,
+                    0,
+                    1190,
+                    645
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        -1.083984375,
+                        -6.24615478515625
+                    ],
+                    [
+                        1189.8922119140625,
+                        -8.4222412109375
+                    ],
+                    [
+                        1189.8922119140625,
+                        641.2960815429688
+                    ],
+                    [
+                        -1.083984375,
+                        645.0013427734375
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.7335426211357117,
+                "coordinate": [
+                    0,
+                    0,
+                    1190,
+                    1672
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        -1.0294189453125,
+                        -8.46881103515625
+                    ],
+                    [
+                        1189.94677734375,
+                        -7.8304443359375
+                    ],
+                    [
+                        1189.94677734375,
+                        1671.140380859375
+                    ],
+                    [
+                        -1.0294189453125,
+                        1672.158203125
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.4717104434967041,
+                "coordinate": [
+                    0,
+                    533,
+                    1191,
+                    651
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        -0.02166748046875,
+                        533.220703125
+                    ],
+                    [
+                        1190.94873046875,
+                        533.3501586914062
+                    ],
+                    [
+                        1190.948486328125,
+                        650.1141967773438
+                    ],
+                    [
+                        -0.0218505859375,
+                        651.4666748046875
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.47011247277259827,
+                "coordinate": [
+                    0,
+                    745,
+                    1190,
+                    1203
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        -0.5601806640625,
+                        746.385498046875
+                    ],
+                    [
+                        1190.416015625,
+                        745.3493041992188
+                    ],
+                    [
+                        1190.416015625,
+                        1200.959716796875
+                    ],
+                    [
+                        -0.5601806640625,
+                        1202.863525390625
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.35664957761764526,
+                "coordinate": [
+                    0,
+                    1351,
+                    1190,
+                    1661
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        -0.6292724609375,
+                        1351.28955078125
+                    ],
+                    [
+                        1190.3466796875,
+                        1353.6900634765625
+                    ],
+                    [
+                        1190.345947265625,
+                        1661.262451171875
+                    ],
+                    [
+                        -0.62957763671875,
+                        1660.94775390625
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.3137899339199066,
+                "coordinate": [
+                    1,
+                    1548,
+                    1191,
+                    1669
+                ],
+                "order": null,
+                "quad": [
+                    [
+                        0.76055908203125,
+                        1548.2828369140625
+                    ],
+                    [
+                        1191.73681640625,
+                        1552.941650390625
+                    ],
+                    [
+                        1191.73681640625,
+                        1669.1673583984375
+                    ],
+                    [
+                        0.76055908203125,
+                        1664.9931640625
+                    ]
+                ]
+            }
+        ],
+        "warp_params": [
+            0.026123046875,
+            0.9992110729217529,
+            0.1555103063583374,
+            -0.002569093368947506,
+            0.002567957155406475
+        ]
+    }
+}

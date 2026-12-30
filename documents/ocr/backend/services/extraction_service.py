@@ -9,6 +9,10 @@ import sys
 from pathlib import Path
 
 from .. import config
+from .verification.complete_content import (
+    extract_document_content,
+    read_document_content,
+)
 
 # Make the existing extract_fields.py importable
 if str(config.OCR_ROOT) not in sys.path:
@@ -170,6 +174,20 @@ def extract_record(folder, country, filename=None, role=None):
 
     _improve_fields(record, role)
 
+    content = read_document_content(folder)
+    if content is None:
+        content = extract_document_content(folder)
+    record["raw_text"] = content.get("complete_text", record.get("raw_text", ""))
+    record["pages"] = content.get("pages", [])
+    record["tables"] = content.get("tables", [])
+    record["items"] = content.get("items", [])
+    record["image_refs"] = content.get("image_refs", [])
+    manifest_path = Path(folder) / "image_manifest.json"
+    if manifest_path.is_file():
+        import json
+
+        record["image_manifest"] = json.loads(manifest_path.read_text(encoding="utf-8"))
+
     if filename:
         record["document_name"] = Path(filename).stem
 
@@ -207,6 +225,27 @@ def record_from_doc(doc):
             raw_text = "\n".join(p.get("text", "") for p in pages)
         except Exception:
             raw_text = ""
+    content = None
+    image_manifest = None
+    if doc.ocr_folder and Path(doc.ocr_folder).exists():
+        content = read_document_content(doc.ocr_folder)
+        if content is None:
+            content = extract_document_content(
+                doc.ocr_folder,
+                pdf_path=(
+                    doc.stored_path
+                    if doc.stored_path and Path(doc.stored_path).is_file()
+                    else None
+                ),
+                expected_page_count=doc.page_count,
+            )
+        if content:
+            raw_text = content.get("complete_text", raw_text)
+        manifest_path = Path(doc.ocr_folder) / "image_manifest.json"
+        if manifest_path.is_file():
+            import json
+
+            image_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     return {
         "country": doc.country,
         "document_name": doc.original_filename or f"document_{doc.id}",
@@ -223,6 +262,11 @@ def record_from_doc(doc):
         "page_count": doc.page_count,
         "source_pages": doc.source_pages,
         "raw_text": raw_text,
+        "pages": content.get("pages", []) if content else [],
+        "tables": content.get("tables", []) if content else [],
+        "items": content.get("items", []) if content else [],
+        "image_refs": content.get("image_refs", []) if content else [],
+        "image_manifest": image_manifest,
         "role": doc.role,
         "document_id": doc.id,
     }

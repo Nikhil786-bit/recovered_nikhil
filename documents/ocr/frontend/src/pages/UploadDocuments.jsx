@@ -41,6 +41,15 @@ export default function UploadDocuments() {
     setError('')
   }
 
+  const clearFiles = () => {
+    setFiles({})
+    // Clear the native file inputs too, otherwise re-selecting the SAME file
+    // does not fire onChange and the second upload silently stays empty.
+    Object.values(inputRefs.current).forEach((el) => {
+      if (el) el.value = ''
+    })
+  }
+
   const submitUpload = async (e) => {
     e.preventDefault()
     const chosen = SLOTS.filter((s) => files[s.key])
@@ -60,7 +69,12 @@ export default function UploadDocuments() {
       setUploaded(res)
       const detail = await apiGet(`/batches/${res.batch_id}`)
       setBatch(detail)
-      setMessage(`Uploaded ${res.documents.length} document(s) successfully. Click "Process Documents" to start OCR & extraction.`)
+      setProcessing(detail.status !== 'completed' && detail.status !== 'failed')
+      setMessage(
+        detail.status === 'failed'
+          ? `Upload succeeded, but processing could not start: ${detail.error_message || 'unknown error'}`
+          : `Uploaded ${res.documents.length} document(s). OCR processing has started automatically.`,
+      )
     } catch (err) {
       setError(err.message)
     } finally {
@@ -68,7 +82,7 @@ export default function UploadDocuments() {
     }
   }
 
-  const startProcessing = async () => {
+  const retryProcessing = async () => {
     if (!uploaded) return
     setProcessing(true)
     setError('')
@@ -77,6 +91,7 @@ export default function UploadDocuments() {
       await apiSend(`/batches/${uploaded.batch_id}/process`, 'POST')
       const detail = await apiGet(`/batches/${uploaded.batch_id}`)
       setBatch(detail)
+      setProcessing(detail.status !== 'completed' && detail.status !== 'failed')
     } catch (err) {
       setError(err.message)
       setProcessing(false)
@@ -111,8 +126,15 @@ export default function UploadDocuments() {
     }
   }, [processing, uploaded])
 
+  useEffect(() => {
+    if (!uploaded || processing) return
+    const shouldPoll = batch?.status === 'processing' || batch?.status === 'uploaded'
+    if (!shouldPoll) return
+    setProcessing(true)
+  }, [batch, processing, uploaded])
+
   const resetForm = () => {
-    setFiles({})
+    clearFiles()
     setBatchName('')
     setUploaded(null)
     setBatch(null)
@@ -121,9 +143,10 @@ export default function UploadDocuments() {
     setError('')
   }
 
-  const total = batch?.total_documents || uploaded?.documents?.length || 0
-  const done = batch?.processed_documents || 0
-  const pct = total ? Math.round((done / total) * 100) : 0
+  const progress = batch?.processing_progress || {}
+  const total = progress.total_pages || 0
+  const done = progress.pages_processed || 0
+  const pct = progress.percentage || 0
 
   return (
     <div className="content-inner">
@@ -206,7 +229,7 @@ export default function UploadDocuments() {
               <button type="submit" className="btn btn-primary" disabled={uploading}>
                 <Icon name="upload" size={16} /> {uploading ? 'Uploading…' : 'Upload Documents'}
               </button>
-              <button type="button" className="btn" onClick={() => setFiles({})} disabled={uploading}>
+              <button type="button" className="btn" onClick={clearFiles} disabled={uploading}>
                 Clear Files
               </button>
             </div>
@@ -230,7 +253,7 @@ export default function UploadDocuments() {
                     <th>Role</th>
                     <th>Detected Type</th>
                     <th>Status</th>
-                    <th>Pages</th>
+                    <th>Pages processed</th>
                     <th>Invoice No</th>
                   </tr>
                 </thead>
@@ -241,7 +264,12 @@ export default function UploadDocuments() {
                       <td>{d.role}</td>
                       <td>{d.document_type}</td>
                       <td><span className={statusClass(d.status)}>{statusLabel(d.status)}</span></td>
-                      <td>{d.page_count ?? '—'}</td>
+                      <td>
+                        {d.processing?.pages_processed ?? 0}/{d.processing?.total_pages ?? d.page_count ?? '—'}
+                        {d.processing?.failed_pages > 0 && (
+                          <span className="badge badge-red" style={{ marginLeft: 6 }}>{d.processing.failed_pages} failed</span>
+                        )}
+                      </td>
                       <td className="cell-mono">{d.invoice_number || '—'}</td>
                     </tr>
                   ))}
@@ -249,32 +277,40 @@ export default function UploadDocuments() {
               </table>
             </div>
 
-            {(processing || batch?.status === 'processing') && (
+            {(processing || batch?.status === 'processing' || batch?.status === 'uploaded') && (
               <div style={{ marginTop: 16 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, marginBottom: 6 }}>
-                  <span>Processing: OCR (PaddleOCR-VL 1.6) → field extraction → comparison → Excel</span>
-                  <strong>{done}/{total} ({pct}%)</strong>
+                  <span>{progress.status || 'Queued'} · {progress.ocr_model || 'PaddleOCR-VL'} · {progress.processing_time_seconds || 0}s</span>
+                  <strong>{done}/{total} pages ({pct}%)</strong>
                 </div>
                 <div className="progress-bar"><div className="progress-fill" style={{ width: `${pct}%` }} /></div>
                 <p className="card-sub" style={{ marginTop: 8 }}>
-                  OCR is GPU based and can take some time per page. This page updates automatically.
+                  {progress.successful_pages || 0} successful · {progress.failed_pages || 0} failed pages. Progress refreshes automatically.
                 </p>
+                {(progress.documents || []).filter((d) => d.error_message || d.errors?.length).map((d) => (
+                  <p key={d.document_id} className="card-sub" style={{ color: 'var(--red)', marginTop: 5 }}>
+                    {d.file_name}: {d.error_message || d.errors.map((e) => `Page ${e.page}: ${e.error}`).join('; ')}
+                  </p>
+                ))}
               </div>
             )}
 
             <div className="page-actions" style={{ marginTop: 16 }}>
-              {!processing && batch?.status !== 'completed' && (
-                <button className="btn btn-green" onClick={startProcessing} disabled={processing}>
-                  <Icon name="play" size={15} /> Process Documents
+              {!processing && batch?.status === 'failed' && (
+                <button className="btn btn-green" onClick={retryProcessing} disabled={processing}>
+                  <Icon name="refresh" size={15} /> Retry Processing
                 </button>
               )}
-              {batch?.status === 'completed' && (
+              {batch?.processing_progress?.report_ready && (
                 <>
-                  <Link to={`/comparison?batch=${uploaded.batch_id}`} className="btn btn-primary">
-                    <Icon name="comparison" size={15} /> View Comparison
+                  <Link to={`/extraction?batch=${uploaded.batch_id}`} className="btn btn-primary">
+                    <Icon name="extraction" size={15} /> View Results
                   </Link>
                   <Link to={`/extraction?batch=${uploaded.batch_id}`} className="btn">
                     <Icon name="extraction" size={15} /> Extraction Results
+                  </Link>
+                  <Link to={`/dynamic-extraction?batch=${uploaded.batch_id}`} className="btn">
+                    <Icon name="extraction" size={15} /> Dynamic Extraction
                   </Link>
                   {batch?.report_id && (
                     <a className="btn btn-green" href={`/api/reports/${batch.report_id}/download`}>

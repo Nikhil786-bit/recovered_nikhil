@@ -1,0 +1,2837 @@
+{
+  "status": "success",
+  "source_pdf": "a957787f35874a4982dd8849bb3ace3c_BL.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_47/a957787f35874a4982dd8849bb3ace3c_BL.pdf",
+  "country": "China",
+  "page": 1,
+  "dpi": 200,
+  "processing_time_seconds": 27.1,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.164,
+    "inference_seconds": 26.921,
+    "parse_seconds": 0.01
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [],
+      "preserved": [],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_47/doc_48_BL/_tmp_images/page_001.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1654,
+        "height": 2339,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "header",
+            "block_content": "Multimodal Transport Bill of Landing",
+            "block_bbox": [
+              843,
+              68,
+              1538,
+              114
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+              [
+                843.332763671875,
+                67.83340454101562
+              ],
+              [
+                1537.9024658203125,
+                67.84978485107422
+              ],
+              [
+                1537.97705078125,
+                114.26231384277344
+              ],
+              [
+                843.370361328125,
+                114.24850463867188
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Consignor\n\nTOYOTA TSUSHO (SHANGHAI) CO.,LTD.",
+            "block_bbox": [
+              109,
+              139,
+              556,
+              174
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_quad": [
+              [
+                109.01084899902344,
+                138.7365264892578
+              ],
+              [
+                555.7442626953125,
+                140.63551330566406
+              ],
+              [
+                555.693115234375,
+                174.3328094482422
+              ],
+              [
+                108.99458312988281,
+                172.45558166503906
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "TOYOTA TSUSHO (SHANGHAI) CO.,LTD.\n\n2ND FLOOR WHEELOCK SQUARE, 1717 WEST NANJING ROAD SHANGHAI\n\n200040, CHINA TEL: 86 21 5404-2222 ON BEHALF OF:TOYOTA TSUSHO ASIA\n\nPACIFIC PTE LTD 6SHENTON WAY, OUE DOWNTOWN 2, #11-08 SINGAPORE\n\n068809 PHONE +65 6222 3711 FAX +65 6222 5674\n\nB/L No. SHAMUN26020044",
+            "block_bbox": [
+              108,
+              157,
+              942,
+              284
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_quad": [
+              [
+                107.7005615234375,
+                157.25936889648438
+              ],
+              [
+                941.4119262695312,
+                158.26043701171875
+              ],
+              [
+                941.534912109375,
+                284.0938720703125
+              ],
+              [
+                107.65277099609375,
+                283.044921875
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+              1022,
+              145,
+              1383,
+              187
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 2,
+            "block_quad": [
+              [
+                1021.97509765625,
+                145.23614501953125
+              ],
+              [
+                1382.779541015625,
+                144.9207763671875
+              ],
+              [
+                1382.9300537109375,
+                186.69830322265625
+              ],
+              [
+                1022.1503295898438,
+                186.8308868408203
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "TOYOTA TSUSHO INDIA PVT. LTD.",
+            "block_bbox": [
+              105,
+              297,
+              481,
+              330
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_quad": [
+              [
+                105.38902282714844,
+                297.3790588378906
+              ],
+              [
+                481.1704406738281,
+                297.36749267578125
+              ],
+              [
+                481.24761962890625,
+                329.48724365234375
+              ],
+              [
+                105.49446105957031,
+                329.5223693847656
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "UNIT NO 4A,PLOT NO 28 TO 45,ESTATE JAPENESE INDUSTRIAL ZONE,VITHALAPUR VILLAGE MANDAL TALUKA, AHMEDABAD, GWARAT, INDIA 382120 IEC:0799000973 PAN NO:AADCS6230N GST NO:24AADCS6230N1Z8 EMAIL:VICKY@TTIPL.CO.IN &\n\nABHISHEK_SHUKLA@TTIPL.CO.IN TEL:(91) 7982850454",
+            "block_bbox": [
+              102,
+              320,
+              808,
+              470
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_quad": [
+              [
+                101.60073852539062,
+                320.4521179199219
+              ],
+              [
+                807.3473510742188,
+                320.21832275390625
+              ],
+              [
+                807.5806274414062,
+                469.6306457519531
+              ],
+              [
+                101.666015625,
+                469.8804626464844
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Notify address\n\nSAME AS CONSIGNEE",
+            "block_bbox": [
+              109,
+              486,
+              358,
+              543
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_quad": [
+              [
+                108.5386734008789,
+                486.0422058105469
+              ],
+              [
+                357.94659423828125,
+                486.6933288574219
+              ],
+              [
+                358.04388427734375,
+                543.2565307617188
+              ],
+              [
+                108.54488372802734,
+                542.3449096679688
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Place of receipt",
+            "block_bbox": [
+              479,
+              684,
+              640,
+              711
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_quad": [
+              [
+                478.9595031738281,
+                684.4439697265625
+              ],
+              [
+                640.4403076171875,
+                684.4224243164062
+              ],
+              [
+                640.479248046875,
+                711.2251586914062
+              ],
+              [
+                478.9410400390625,
+                711.2034912109375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "SHANGHAI, CHINA",
+            "block_bbox": [
+              493,
+              718,
+              706,
+              750
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_quad": [
+              [
+                493.281005859375,
+                718.6278686523438
+              ],
+              [
+                705.1554565429688,
+                718.4986572265625
+              ],
+              [
+                705.95068359375,
+                750.2840576171875
+              ],
+              [
+                494.0119323730469,
+                750.2996215820312
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "CELSIUS NAPLES V.916W SHANGHAI, CHINA\n\nPort of discharge Place of delivery\n\nAOF CARGO",
+            "block_bbox": [
+              110,
+              788,
+              820,
+              848
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_quad": [
+              [
+                110.27066040039062,
+                788.0516357421875
+              ],
+              [
+                820.2530517578125,
+                787.6945190429688
+              ],
+              [
+                820.245361328125,
+                847.3005981445312
+              ],
+              [
+                110.100341796875,
+                848.0770263671875
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+              997,
+              359,
+              1399,
+              425
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 9,
+            "block_quad": [
+              [
+                997.0209350585938,
+                358.75372314453125
+              ],
+              [
+                1399.30126953125,
+                359.0528259277344
+              ],
+              [
+                1399.4990234375,
+                424.7201232910156
+              ],
+              [
+                997.1793212890625,
+                424.4962158203125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "MUNDRA, INDIA MUNDRA, INDIA",
+            "block_bbox": [
+              110,
+              863,
+              681,
+              892
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_quad": [
+              [
+                110.05630493164062,
+                862.9888916015625
+              ],
+              [
+                680.5325317382812,
+                862.534423828125
+              ],
+              [
+                680.7886962890625,
+                891.0509033203125
+              ],
+              [
+                110.15240478515625,
+                891.6898193359375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Marks and numbers\n\nNumber and kind of packages\n\nLOGISTICS SHANGHAI CO., LTD.",
+            "block_bbox": [
+              114,
+              892,
+              725,
+              922
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_quad": [
+              [
+                113.63784790039062,
+                892.0455322265625
+              ],
+              [
+                724.9201049804688,
+                892.240966796875
+              ],
+              [
+                724.9927978515625,
+                921.73681640625
+              ],
+              [
+                113.64959716796875,
+                921.616455078125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+              865,
+              455,
+              1539,
+              507
+            ],
+            "block_id": 13,
+            "block_order": 13,
+            "group_id": 12,
+            "block_quad": [
+              [
+                865.42529296875,
+                455.18609619140625
+              ],
+              [
+                1538.3780517578125,
+                455.7519836425781
+              ],
+              [
+                1538.5152587890625,
+                507.0735168457031
+              ],
+              [
+                865.5194091796875,
+                506.51641845703125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "OCEAN BILL OF LADING",
+            "block_bbox": [
+              878,
+              526,
+              1523,
+              577
+            ],
+            "block_id": 14,
+            "block_order": 14,
+            "group_id": 14,
+            "block_quad": [
+              [
+                878.4669799804688,
+                526.3380737304688
+              ],
+              [
+                1523.280029296875,
+                526.8670654296875
+              ],
+              [
+                1523.42626953125,
+                576.851806640625
+              ],
+              [
+                878.58349609375,
+                576.3107299804688
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "(FOR PORT TO PORT OR MULTIMODAL TRANSPORT SERVICE)\n\nNOT NEGOTIABLE UNLESS CONSIGNED \"TO ORDER\"",
+            "block_bbox": [
+              910,
+              598,
+              1473,
+              646
+            ],
+            "block_id": 15,
+            "block_order": 15,
+            "group_id": 15,
+            "block_quad": [
+              [
+                910.4903564453125,
+                598.2261352539062
+              ],
+              [
+                1472.5433349609375,
+                598.5966186523438
+              ],
+              [
+                1472.76416015625,
+                646.2914428710938
+              ],
+              [
+                910.6737670898438,
+                645.880615234375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "THE INTERNATIONAL MULTIMODAL TRANSPORT OPERATOR & CARRIER",
+            "block_bbox": [
+              875,
+              661,
+              1524,
+              691
+            ],
+            "block_id": 16,
+            "block_order": 16,
+            "group_id": 16,
+            "block_quad": [
+              [
+                874.9383544921875,
+                661.0226440429688
+              ],
+              [
+                1523.99560546875,
+                661.3623657226562
+              ],
+              [
+                1524.2073974609375,
+                691.2888793945312
+              ],
+              [
+                875.0240478515625,
+                690.9105224609375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Do not release D/O without original FBL unless telex released.",
+            "block_bbox": [
+              895,
+              719,
+              1511,
+              791
+            ],
+            "block_id": 17,
+            "block_order": 17,
+            "group_id": 17,
+            "block_quad": [
+              [
+                894.84326171875,
+                718.7584838867188
+              ],
+              [
+                1510.2176513671875,
+                718.870849609375
+              ],
+              [
+                1510.5166015625,
+                791.083251953125
+              ],
+              [
+                894.9574584960938,
+                790.5810546875
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Failure to comply shall be held responsible for damage and loss.",
+            "block_bbox": [
+              895,
+              787,
+              1512,
+              855
+            ],
+            "block_id": 18,
+            "block_order": 18,
+            "group_id": 18,
+            "block_quad": [
+              [
+                895.2220458984375,
+                787.2523803710938
+              ],
+              [
+                1512.218017578125,
+                787.8511962890625
+              ],
+              [
+                1512.45458984375,
+                854.7319946289062
+              ],
+              [
+                895.386962890625,
+                854.1153564453125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Description of goods",
+            "block_bbox": [
+              847,
+              894,
+              1048,
+              923
+            ],
+            "block_id": 19,
+            "block_order": 19,
+            "group_id": 19,
+            "block_quad": [
+              [
+                847.439208984375,
+                894.363525390625
+              ],
+              [
+                1048.1068115234375,
+                894.3923950195312
+              ],
+              [
+                1048.1080322265625,
+                922.9176025390625
+              ],
+              [
+                847.4328002929688,
+                922.8770141601562
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Gross weight",
+            "block_bbox": [
+              1174,
+              895,
+              1313,
+              925
+            ],
+            "block_id": 20,
+            "block_order": 20,
+            "group_id": 20,
+            "block_quad": [
+              [
+                1174.005126953125,
+                895.0789794921875
+              ],
+              [
+                1313.046630859375,
+                895.1426391601562
+              ],
+              [
+                1313.0322265625,
+                925.141357421875
+              ],
+              [
+                1174.00048828125,
+                925.0843505859375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Measurement",
+            "block_bbox": [
+              1397,
+              896,
+              1540,
+              925
+            ],
+            "block_id": 21,
+            "block_order": 21,
+            "group_id": 21,
+            "block_quad": [
+              [
+                1396.8802490234375,
+                896.2465209960938
+              ],
+              [
+                1540.1385498046875,
+                896.2572021484375
+              ],
+              [
+                1540.492431640625,
+                924.5030517578125
+              ],
+              [
+                1397.2808837890625,
+                924.5194091796875
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "SHIPPER'S LOAD & COUNT S.T.C",
+            "block_bbox": [
+              109,
+              948,
+              477,
+              979
+            ],
+            "block_id": 22,
+            "block_order": 22,
+            "group_id": 22,
+            "block_quad": [
+              [
+                109.11801147460938,
+                947.6602783203125
+              ],
+              [
+                477.4171142578125,
+                947.661865234375
+              ],
+              [
+                477.45953369140625,
+                978.8399658203125
+              ],
+              [
+                109.14344787597656,
+                978.854736328125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "1,630.40 KGS 10.400 CBM",
+            "block_bbox": [
+              1154,
+              953,
+              1555,
+              986
+            ],
+            "block_id": 23,
+            "block_order": 23,
+            "group_id": 23,
+            "block_quad": [
+              [
+                1154.291015625,
+                952.8184204101562
+              ],
+              [
+                1555.0604248046875,
+                952.71435546875
+              ],
+              [
+                1555.077392578125,
+                985.6903686523438
+              ],
+              [
+                1154.4190673828125,
+                985.7041625976562
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "N/M",
+            "block_bbox": [
+              108,
+              1025,
+              159,
+              1054
+            ],
+            "block_id": 24,
+            "block_order": 24,
+            "group_id": 24,
+            "block_quad": [
+              [
+                108.31310272216797,
+                1024.8775634765625
+              ],
+              [
+                158.66131591796875,
+                1024.8753662109375
+              ],
+              [
+                158.67393493652344,
+                1054.3687744140625
+              ],
+              [
+                108.39502716064453,
+                1054.3785400390625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "8 PALLETS",
+            "block_bbox": [
+              647,
+              956,
+              773,
+              985
+            ],
+            "block_id": 25,
+            "block_order": 25,
+            "group_id": 25,
+            "block_quad": [
+              [
+                647.2171630859375,
+                955.8145141601562
+              ],
+              [
+                773.208251953125,
+                955.85546875
+              ],
+              [
+                773.2202758789062,
+                985.431884765625
+              ],
+              [
+                647.1890869140625,
+                985.4146118164062
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "HOSE DISCHARG ROLL (SHP)\n\nHOSE DISCHARG SUMITOMO RIKO (LWP)\n\nHS CODE: 40093100\n\nINVOICE NO. CNIN00260",
+            "block_bbox": [
+              547,
+              1023,
+              1008,
+              1134
+            ],
+            "block_id": 26,
+            "block_order": 26,
+            "group_id": 26,
+            "block_quad": [
+              [
+                547.3680419921875,
+                1022.6095581054688
+              ],
+              [
+                1008.2207641601562,
+                1022.7177124023438
+              ],
+              [
+                1008.4190063476562,
+                1134.38623046875
+              ],
+              [
+                547.7730102539062,
+                1134.173583984375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "\"FREIGHT COLLECT\"\n\nON BOARD FEB.19.2026\n\nSAY TOTAL: ONE (1) 20' CONTAINER ONLY.\n\nCONT:SEKU1903268/20'/UFL588300/CY/CY/8PALLETS/1630.4KGS/10.4CBM",
+            "block_bbox": [
+              507,
+              1424,
+              1324,
+              1571
+            ],
+            "block_id": 27,
+            "block_order": 27,
+            "group_id": 27,
+            "block_quad": [
+              [
+                506.90643310546875,
+                1423.5001220703125
+              ],
+              [
+                1323.1485595703125,
+                1425.7353515625
+              ],
+              [
+                1323.9263916015625,
+                1570.9637451171875
+              ],
+              [
+                507.2527160644531,
+                1568.8369140625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "\"OCEAN FREIGHT\"",
+            "block_bbox": [
+              109,
+              1529,
+              321,
+              1559
+            ],
+            "block_id": 28,
+            "block_order": 28,
+            "group_id": 28,
+            "block_quad": [
+              [
+                108.82456970214844,
+                1529.427734375
+              ],
+              [
+                320.8092956542969,
+                1529.5906982421875
+              ],
+              [
+                320.7823791503906,
+                1558.6407470703125
+              ],
+              [
+                108.80159759521484,
+                1558.3858642578125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "**THE B/L WAS INSURED FROM ORIGIN SELLER 'S PREMISE TO RECEIVER'S PREMISE**\n\naccording to the declaration of the consignor\n\nCOPY",
+            "block_bbox": [
+              115,
+              1604,
+              1080,
+              1684
+            ],
+            "block_id": 29,
+            "block_order": 29,
+            "group_id": 29,
+            "block_quad": [
+              [
+                115.37603759765625,
+                1603.874267578125
+              ],
+              [
+                1080.1448974609375,
+                1610.43359375
+              ],
+              [
+                1080.087158203125,
+                1683.5892333984375
+              ],
+              [
+                115.5423583984375,
+                1676.24658203125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+              1260,
+              1655,
+              1406,
+              1701
+            ],
+            "block_id": 30,
+            "block_order": 30,
+            "group_id": 29,
+            "block_quad": [
+              [
+                1260.1429443359375,
+                1654.638427734375
+              ],
+              [
+                1406.2532958984375,
+                1655.27197265625
+              ],
+              [
+                1406.26708984375,
+                1700.621337890625
+              ],
+              [
+                1260.1239013671875,
+                1700.041259765625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "EXCESS VALUE DECLARATION REFER TO CLAUSE 6(4)(B )\n\n+ (C) ON REVERSE SIDE",
+            "block_bbox": [
+              125,
+              1706,
+              620,
+              1757
+            ],
+            "block_id": 31,
+            "block_order": 31,
+            "group_id": 31,
+            "block_quad": [
+              [
+                125.38339233398438,
+                1705.9239501953125
+              ],
+              [
+                619.83056640625,
+                1709.3843994140625
+              ],
+              [
+                619.9334716796875,
+                1756.761474609375
+              ],
+              [
+                125.52693176269531,
+                1753.30078125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "CY/CY",
+            "block_bbox": [
+              1209,
+              1027,
+              1293,
+              1057
+            ],
+            "block_id": 32,
+            "block_order": 32,
+            "group_id": 32,
+            "block_quad": [
+              [
+                1209.2591552734375,
+                1026.7818603515625
+              ],
+              [
+                1292.6728515625,
+                1026.8076171875
+              ],
+              [
+                1292.6514892578125,
+                1056.6976318359375
+              ],
+              [
+                1209.205322265625,
+                1056.6290283203125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "The goods and instructions are accepted and dealt with subject to the Standard Conditions printed overleaf.",
+            "block_bbox": [
+              112,
+              1778,
+              1154,
+              1818
+            ],
+            "block_id": 33,
+            "block_order": 33,
+            "group_id": 33,
+            "block_quad": [
+              [
+                112.2667236328125,
+                1777.571044921875
+              ],
+              [
+                1154.322265625,
+                1787.7501220703125
+              ],
+              [
+                1153.748046875,
+                1818.233154296875
+              ],
+              [
+                111.72509765625,
+                1808.389892578125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Take in charge in apparent good order and condition, unless otherwise noted herein, at the place of receipt for transport and delivery as mentioned above.\n\nOne of these Multimodal Transport Bills of Lading must be.surrendered duly endorsed in exchange for the goods. In Witness whereof the original Multimodal Transport Bills of Lading all of this tenor and date have been signed in the number stated below,one of which being accomplished the other(s) to be void.",
+            "block_bbox": [
+              107,
+              1828,
+              1538,
+              1946
+            ],
+            "block_id": 34,
+            "block_order": 34,
+            "group_id": 34,
+            "block_quad": [
+              [
+                107.73468017578125,
+                1828.1866455078125
+              ],
+              [
+                1538.13916015625,
+                1842.2967529296875
+              ],
+              [
+                1537.12353515625,
+                1945.5386962890625
+              ],
+              [
+                106.7763671875,
+                1932.6702880859375
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Freight amount &quot;AS ARRANGED&quot;</td><td style='text-align: center; word-wrap: break-word;'>Freight payable at DESTINATION</td><td style='text-align: center; word-wrap: break-word;'>Place and date of issue FEB.19.2026</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Cargo Insurance through the undersigned ☐not covered ☐ Covered according to attached Policy</td><td style='text-align: center; word-wrap: break-word;'>Number of Original THREE/3</td><td rowspan=\"2\">Stamp and signature AOF CARGO LOGISTICS SHANGHAI CO., LTD. AS CARRIER</td></tr><tr><td colspan=\"2\">For delivery of goods please apply to : S S CARGO&amp;LOGISTICS PVT. LTD PLOT NO. 619, RANGPURI, MAHIPALPUR, NEW DELHI-110037, INDIA TEL:91 9711613775</td></tr></table>",
+            "block_bbox": [
+              100,
+              1958,
+              1534,
+              2339
+            ],
+            "block_id": 35,
+            "block_order": null,
+            "group_id": 35,
+            "block_quad": [
+              [
+                104.2373046875,
+                1957.9578857421875
+              ],
+              [
+                1534.45361328125,
+                1967.283935546875
+              ],
+              [
+                1531.7515869140625,
+                2341.638671875
+              ],
+              [
+                100.01507568359375,
+                2334.17138671875
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.6681239604949951,
+              "coordinate": [
+                843,
+                68,
+                1538,
+                114
+              ],
+              "order": null,
+              "quad": [
+                [
+                  843.332763671875,
+                  67.83340454101562
+                ],
+                [
+                  1537.9024658203125,
+                  67.84978485107422
+                ],
+                [
+                  1537.97705078125,
+                  114.26231384277344
+                ],
+                [
+                  843.370361328125,
+                  114.24850463867188
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.47716474533081055,
+              "coordinate": [
+                109,
+                139,
+                556,
+                174
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  109.01084899902344,
+                  138.7365264892578
+                ],
+                [
+                  555.7442626953125,
+                  140.63551330566406
+                ],
+                [
+                  555.693115234375,
+                  174.3328094482422
+                ],
+                [
+                  108.99458312988281,
+                  172.45558166503906
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.6664366722106934,
+              "coordinate": [
+                108,
+                157,
+                942,
+                284
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  107.7005615234375,
+                  157.25936889648438
+                ],
+                [
+                  941.4119262695312,
+                  158.26043701171875
+                ],
+                [
+                  941.534912109375,
+                  284.0938720703125
+                ],
+                [
+                  107.65277099609375,
+                  283.044921875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5822070240974426,
+              "coordinate": [
+                1022,
+                145,
+                1148,
+                183
+              ],
+              "order": 3,
+              "quad": [
+                [
+                  1021.7157592773438,
+                  144.52381896972656
+                ],
+                [
+                  1147.59716796875,
+                  144.54466247558594
+                ],
+                [
+                  1147.5751953125,
+                  183.4120330810547
+                ],
+                [
+                  1021.6652221679688,
+                  183.44061279296875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.34341153502464294,
+              "coordinate": [
+                1022,
+                145,
+                1383,
+                187
+              ],
+              "order": 4,
+              "quad": [
+                [
+                  1021.97509765625,
+                  145.23614501953125
+                ],
+                [
+                  1382.779541015625,
+                  144.9207763671875
+                ],
+                [
+                  1382.9300537109375,
+                  186.69830322265625
+                ],
+                [
+                  1022.1503295898438,
+                  186.8308868408203
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.6542892456054688,
+              "coordinate": [
+                1170,
+                150,
+                1378,
+                187
+              ],
+              "order": 5,
+              "quad": [
+                [
+                  1169.97021484375,
+                  149.62066650390625
+                ],
+                [
+                  1378.26708984375,
+                  149.569091796875
+                ],
+                [
+                  1378.327392578125,
+                  186.94723510742188
+                ],
+                [
+                  1169.9698486328125,
+                  186.97259521484375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.33655980229377747,
+              "coordinate": [
+                105,
+                297,
+                481,
+                330
+              ],
+              "order": 6,
+              "quad": [
+                [
+                  105.38902282714844,
+                  297.3790588378906
+                ],
+                [
+                  481.1704406738281,
+                  297.36749267578125
+                ],
+                [
+                  481.24761962890625,
+                  329.48724365234375
+                ],
+                [
+                  105.49446105957031,
+                  329.5223693847656
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5753720998764038,
+              "coordinate": [
+                102,
+                320,
+                808,
+                470
+              ],
+              "order": 7,
+              "quad": [
+                [
+                  101.60073852539062,
+                  320.4521179199219
+                ],
+                [
+                  807.3473510742188,
+                  320.21832275390625
+                ],
+                [
+                  807.5806274414062,
+                  469.6306457519531
+                ],
+                [
+                  101.666015625,
+                  469.8804626464844
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3573712408542633,
+              "coordinate": [
+                114,
+                482,
+                259,
+                508
+              ],
+              "order": 8,
+              "quad": [
+                [
+                  113.94010162353516,
+                  482.3720397949219
+                ],
+                [
+                  259.28643798828125,
+                  482.56951904296875
+                ],
+                [
+                  259.27105712890625,
+                  508.1570129394531
+                ],
+                [
+                  113.95651245117188,
+                  507.85882568359375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5440664291381836,
+              "coordinate": [
+                109,
+                486,
+                358,
+                543
+              ],
+              "order": 9,
+              "quad": [
+                [
+                  108.5386734008789,
+                  486.0422058105469
+                ],
+                [
+                  357.94659423828125,
+                  486.6933288574219
+                ],
+                [
+                  358.04388427734375,
+                  543.2565307617188
+                ],
+                [
+                  108.54488372802734,
+                  542.3449096679688
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3617740869522095,
+              "coordinate": [
+                479,
+                684,
+                640,
+                711
+              ],
+              "order": 10,
+              "quad": [
+                [
+                  478.9595031738281,
+                  684.4439697265625
+                ],
+                [
+                  640.4403076171875,
+                  684.4224243164062
+                ],
+                [
+                  640.479248046875,
+                  711.2251586914062
+                ],
+                [
+                  478.9410400390625,
+                  711.2034912109375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3448984920978546,
+              "coordinate": [
+                493,
+                718,
+                706,
+                750
+              ],
+              "order": 11,
+              "quad": [
+                [
+                  493.281005859375,
+                  718.6278686523438
+                ],
+                [
+                  705.1554565429688,
+                  718.4986572265625
+                ],
+                [
+                  705.95068359375,
+                  750.2840576171875
+                ],
+                [
+                  494.0119323730469,
+                  750.2996215820312
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3110916316509247,
+              "coordinate": [
+                110,
+                788,
+                820,
+                848
+              ],
+              "order": 12,
+              "quad": [
+                [
+                  110.27066040039062,
+                  788.0516357421875
+                ],
+                [
+                  820.2530517578125,
+                  787.6945190429688
+                ],
+                [
+                  820.245361328125,
+                  847.3005981445312
+                ],
+                [
+                  110.100341796875,
+                  848.0770263671875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5198764204978943,
+              "coordinate": [
+                997,
+                359,
+                1399,
+                425
+              ],
+              "order": 13,
+              "quad": [
+                [
+                  997.0209350585938,
+                  358.75372314453125
+                ],
+                [
+                  1399.30126953125,
+                  359.0528259277344
+                ],
+                [
+                  1399.4990234375,
+                  424.7201232910156
+                ],
+                [
+                  997.1793212890625,
+                  424.4962158203125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.43256211280822754,
+              "coordinate": [
+                111,
+                863,
+                285,
+                891
+              ],
+              "order": 14,
+              "quad": [
+                [
+                  110.838134765625,
+                  862.94384765625
+                ],
+                [
+                  285.2095947265625,
+                  862.8868408203125
+                ],
+                [
+                  285.2333679199219,
+                  890.7172241210938
+                ],
+                [
+                  110.86031341552734,
+                  890.62158203125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.33914050459861755,
+              "coordinate": [
+                110,
+                863,
+                681,
+                892
+              ],
+              "order": 15,
+              "quad": [
+                [
+                  110.05630493164062,
+                  862.9888916015625
+                ],
+                [
+                  680.5325317382812,
+                  862.534423828125
+                ],
+                [
+                  680.7886962890625,
+                  891.0509033203125
+                ],
+                [
+                  110.15240478515625,
+                  891.6898193359375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4798310399055481,
+              "coordinate": [
+                498,
+                863,
+                678,
+                890
+              ],
+              "order": 16,
+              "quad": [
+                [
+                  497.65496826171875,
+                  862.6767578125
+                ],
+                [
+                  677.8193359375,
+                  862.70166015625
+                ],
+                [
+                  677.8848266601562,
+                  890.4113159179688
+                ],
+                [
+                  497.6733703613281,
+                  890.2933349609375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5162320137023926,
+              "coordinate": [
+                114,
+                895,
+                314,
+                921
+              ],
+              "order": 17,
+              "quad": [
+                [
+                  114.3608627319336,
+                  895.4276123046875
+                ],
+                [
+                  313.7242126464844,
+                  895.4153442382812
+                ],
+                [
+                  313.76434326171875,
+                  921.3456420898438
+                ],
+                [
+                  114.37535858154297,
+                  921.3053588867188
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3269440829753876,
+              "coordinate": [
+                114,
+                892,
+                725,
+                922
+              ],
+              "order": 18,
+              "quad": [
+                [
+                  113.63784790039062,
+                  892.0455322265625
+                ],
+                [
+                  724.9201049804688,
+                  892.240966796875
+                ],
+                [
+                  724.9927978515625,
+                  921.73681640625
+                ],
+                [
+                  113.64959716796875,
+                  921.616455078125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5010186433792114,
+              "coordinate": [
+                865,
+                455,
+                1539,
+                507
+              ],
+              "order": 19,
+              "quad": [
+                [
+                  865.42529296875,
+                  455.18609619140625
+                ],
+                [
+                  1538.3780517578125,
+                  455.7519836425781
+                ],
+                [
+                  1538.5152587890625,
+                  507.0735168457031
+                ],
+                [
+                  865.5194091796875,
+                  506.51641845703125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.46345940232276917,
+              "coordinate": [
+                878,
+                526,
+                1523,
+                577
+              ],
+              "order": 20,
+              "quad": [
+                [
+                  878.4669799804688,
+                  526.3380737304688
+                ],
+                [
+                  1523.280029296875,
+                  526.8670654296875
+                ],
+                [
+                  1523.42626953125,
+                  576.851806640625
+                ],
+                [
+                  878.58349609375,
+                  576.3107299804688
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4824077785015106,
+              "coordinate": [
+                439,
+                893,
+                723,
+                921
+              ],
+              "order": 21,
+              "quad": [
+                [
+                  439.1958923339844,
+                  893.1068725585938
+                ],
+                [
+                  723.2838134765625,
+                  893.0867309570312
+                ],
+                [
+                  723.3238525390625,
+                  920.5153198242188
+                ],
+                [
+                  439.18804931640625,
+                  920.5128173828125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8308483362197876,
+              "coordinate": [
+                910,
+                598,
+                1473,
+                646
+              ],
+              "order": 22,
+              "quad": [
+                [
+                  910.4903564453125,
+                  598.2261352539062
+                ],
+                [
+                  1472.5433349609375,
+                  598.5966186523438
+                ],
+                [
+                  1472.76416015625,
+                  646.2914428710938
+                ],
+                [
+                  910.6737670898438,
+                  645.880615234375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7962715029716492,
+              "coordinate": [
+                875,
+                661,
+                1524,
+                691
+              ],
+              "order": 23,
+              "quad": [
+                [
+                  874.9383544921875,
+                  661.0226440429688
+                ],
+                [
+                  1523.99560546875,
+                  661.3623657226562
+                ],
+                [
+                  1524.2073974609375,
+                  691.2888793945312
+                ],
+                [
+                  875.0240478515625,
+                  690.9105224609375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4764868915081024,
+              "coordinate": [
+                895,
+                719,
+                1511,
+                791
+              ],
+              "order": 24,
+              "quad": [
+                [
+                  894.84326171875,
+                  718.7584838867188
+                ],
+                [
+                  1510.2176513671875,
+                  718.870849609375
+                ],
+                [
+                  1510.5166015625,
+                  791.083251953125
+                ],
+                [
+                  894.9574584960938,
+                  790.5810546875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.41927358508110046,
+              "coordinate": [
+                895,
+                787,
+                1512,
+                855
+              ],
+              "order": 25,
+              "quad": [
+                [
+                  895.2220458984375,
+                  787.2523803710938
+                ],
+                [
+                  1512.218017578125,
+                  787.8511962890625
+                ],
+                [
+                  1512.45458984375,
+                  854.7319946289062
+                ],
+                [
+                  895.386962890625,
+                  854.1153564453125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5749577879905701,
+              "coordinate": [
+                847,
+                894,
+                1048,
+                923
+              ],
+              "order": 26,
+              "quad": [
+                [
+                  847.439208984375,
+                  894.363525390625
+                ],
+                [
+                  1048.1068115234375,
+                  894.3923950195312
+                ],
+                [
+                  1048.1080322265625,
+                  922.9176025390625
+                ],
+                [
+                  847.4328002929688,
+                  922.8770141601562
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.43454882502555847,
+              "coordinate": [
+                1174,
+                895,
+                1313,
+                925
+              ],
+              "order": 27,
+              "quad": [
+                [
+                  1174.005126953125,
+                  895.0789794921875
+                ],
+                [
+                  1313.046630859375,
+                  895.1426391601562
+                ],
+                [
+                  1313.0322265625,
+                  925.141357421875
+                ],
+                [
+                  1174.00048828125,
+                  925.0843505859375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.49283015727996826,
+              "coordinate": [
+                1397,
+                896,
+                1540,
+                925
+              ],
+              "order": 28,
+              "quad": [
+                [
+                  1396.8802490234375,
+                  896.2465209960938
+                ],
+                [
+                  1540.1385498046875,
+                  896.2572021484375
+                ],
+                [
+                  1540.492431640625,
+                  924.5030517578125
+                ],
+                [
+                  1397.2808837890625,
+                  924.5194091796875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7707384824752808,
+              "coordinate": [
+                109,
+                948,
+                477,
+                979
+              ],
+              "order": 29,
+              "quad": [
+                [
+                  109.11801147460938,
+                  947.6602783203125
+                ],
+                [
+                  477.4171142578125,
+                  947.661865234375
+                ],
+                [
+                  477.45953369140625,
+                  978.8399658203125
+                ],
+                [
+                  109.14344787597656,
+                  978.854736328125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4457191824913025,
+              "coordinate": [
+                1155,
+                953,
+                1317,
+                984
+              ],
+              "order": 30,
+              "quad": [
+                [
+                  1154.9019775390625,
+                  952.9468994140625
+                ],
+                [
+                  1316.5242919921875,
+                  953.0269165039062
+                ],
+                [
+                  1316.5458984375,
+                  984.40625
+                ],
+                [
+                  1154.923583984375,
+                  984.3882446289062
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4549553692340851,
+              "coordinate": [
+                1154,
+                953,
+                1555,
+                986
+              ],
+              "order": 31,
+              "quad": [
+                [
+                  1154.291015625,
+                  952.8184204101562
+                ],
+                [
+                  1555.0604248046875,
+                  952.71435546875
+                ],
+                [
+                  1555.077392578125,
+                  985.6903686523438
+                ],
+                [
+                  1154.4190673828125,
+                  985.7041625976562
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.547505795955658,
+              "coordinate": [
+                1417,
+                954,
+                1555,
+                984
+              ],
+              "order": 32,
+              "quad": [
+                [
+                  1416.5975341796875,
+                  953.8749389648438
+                ],
+                [
+                  1554.956298828125,
+                  953.7881469726562
+                ],
+                [
+                  1555.3834228515625,
+                  984.2655639648438
+                ],
+                [
+                  1417.069580078125,
+                  984.2910766601562
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7705258131027222,
+              "coordinate": [
+                108,
+                1025,
+                159,
+                1054
+              ],
+              "order": 33,
+              "quad": [
+                [
+                  108.31310272216797,
+                  1024.8775634765625
+                ],
+                [
+                  158.66131591796875,
+                  1024.8753662109375
+                ],
+                [
+                  158.67393493652344,
+                  1054.3687744140625
+                ],
+                [
+                  108.39502716064453,
+                  1054.3785400390625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7244102358818054,
+              "coordinate": [
+                647,
+                956,
+                773,
+                985
+              ],
+              "order": 34,
+              "quad": [
+                [
+                  647.2171630859375,
+                  955.8145141601562
+                ],
+                [
+                  773.208251953125,
+                  955.85546875
+                ],
+                [
+                  773.2202758789062,
+                  985.431884765625
+                ],
+                [
+                  647.1890869140625,
+                  985.4146118164062
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3975884020328522,
+              "coordinate": [
+                551,
+                1022,
+                878,
+                1052
+              ],
+              "order": 35,
+              "quad": [
+                [
+                  551.1888427734375,
+                  1021.9752197265625
+                ],
+                [
+                  877.967041015625,
+                  1022.8638305664062
+                ],
+                [
+                  877.6082763671875,
+                  1051.529052734375
+                ],
+                [
+                  550.9329833984375,
+                  1050.8260498046875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3749261498451233,
+              "coordinate": [
+                552,
+                1055,
+                1008,
+                1084
+              ],
+              "order": 36,
+              "quad": [
+                [
+                  551.77392578125,
+                  1054.529541015625
+                ],
+                [
+                  1007.8289184570312,
+                  1055.3895263671875
+                ],
+                [
+                  1007.55908203125,
+                  1083.8858642578125
+                ],
+                [
+                  551.5574340820312,
+                  1083.0234375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4380277395248413,
+              "coordinate": [
+                547,
+                1023,
+                1008,
+                1134
+              ],
+              "order": 37,
+              "quad": [
+                [
+                  547.3680419921875,
+                  1022.6095581054688
+                ],
+                [
+                  1008.2207641601562,
+                  1022.7177124023438
+                ],
+                [
+                  1008.4190063476562,
+                  1134.38623046875
+                ],
+                [
+                  547.7730102539062,
+                  1134.173583984375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4263506829738617,
+              "coordinate": [
+                551,
+                1079,
+                774,
+                1107
+              ],
+              "order": 38,
+              "quad": [
+                [
+                  551.130126953125,
+                  1079.1158447265625
+                ],
+                [
+                  774.205322265625,
+                  1079.44921875
+                ],
+                [
+                  774.2431640625,
+                  1106.7664794921875
+                ],
+                [
+                  551.0824584960938,
+                  1106.3121337890625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.47087860107421875,
+              "coordinate": [
+                550,
+                1106,
+                822,
+                1136
+              ],
+              "order": 39,
+              "quad": [
+                [
+                  550.2899169921875,
+                  1105.580322265625
+                ],
+                [
+                  822.296875,
+                  1105.574951171875
+                ],
+                [
+                  822.26123046875,
+                  1136.46923828125
+                ],
+                [
+                  550.2407836914062,
+                  1136.4598388671875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.30919450521469116,
+              "coordinate": [
+                511,
+                1425,
+                747,
+                1457
+              ],
+              "order": 40,
+              "quad": [
+                [
+                  511.3839111328125,
+                  1425.20751953125
+                ],
+                [
+                  746.9314575195312,
+                  1426.5452880859375
+                ],
+                [
+                  746.626953125,
+                  1456.8787841796875
+                ],
+                [
+                  511.0328674316406,
+                  1455.58935546875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3559492528438568,
+              "coordinate": [
+                510,
+                1461,
+                821,
+                1495
+              ],
+              "order": 41,
+              "quad": [
+                [
+                  510.1949462890625,
+                  1460.9234619140625
+                ],
+                [
+                  821.0047607421875,
+                  1463.2799072265625
+                ],
+                [
+                  820.9769897460938,
+                  1494.9796142578125
+                ],
+                [
+                  510.1087951660156,
+                  1492.3228759765625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3734098970890045,
+              "coordinate": [
+                511,
+                1496,
+                1064,
+                1534
+              ],
+              "order": 42,
+              "quad": [
+                [
+                  511.64947509765625,
+                  1495.666015625
+                ],
+                [
+                  1064.4742431640625,
+                  1501.3399658203125
+                ],
+                [
+                  1064.21240234375,
+                  1533.5255126953125
+                ],
+                [
+                  511.40496826171875,
+                  1527.6190185546875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.6212824583053589,
+              "coordinate": [
+                507,
+                1424,
+                1324,
+                1571
+              ],
+              "order": 43,
+              "quad": [
+                [
+                  506.90643310546875,
+                  1423.5001220703125
+                ],
+                [
+                  1323.1485595703125,
+                  1425.7353515625
+                ],
+                [
+                  1323.9263916015625,
+                  1570.9637451171875
+                ],
+                [
+                  507.2527160644531,
+                  1568.8369140625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8818140625953674,
+              "coordinate": [
+                109,
+                1529,
+                321,
+                1559
+              ],
+              "order": 44,
+              "quad": [
+                [
+                  108.82456970214844,
+                  1529.427734375
+                ],
+                [
+                  320.8092956542969,
+                  1529.5906982421875
+                ],
+                [
+                  320.7823791503906,
+                  1558.6407470703125
+                ],
+                [
+                  108.80159759521484,
+                  1558.3858642578125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.3694344460964203,
+              "coordinate": [
+                513,
+                1534,
+                1324,
+                1571
+              ],
+              "order": 45,
+              "quad": [
+                [
+                  513.2842407226562,
+                  1533.6552734375
+                ],
+                [
+                  1324.0159912109375,
+                  1538.2960205078125
+                ],
+                [
+                  1323.4736328125,
+                  1570.513671875
+                ],
+                [
+                  512.7060546875,
+                  1565.7301025390625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4122888147830963,
+              "coordinate": [
+                116,
+                1604,
+                1084,
+                1645
+              ],
+              "order": 46,
+              "quad": [
+                [
+                  115.61944580078125,
+                  1603.8778076171875
+                ],
+                [
+                  1084.12841796875,
+                  1610.591064453125
+                ],
+                [
+                  1084.4544677734375,
+                  1645.27978515625
+                ],
+                [
+                  116.14013671875,
+                  1637.5111083984375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.45902255177497864,
+              "coordinate": [
+                115,
+                1604,
+                1080,
+                1684
+              ],
+              "order": 47,
+              "quad": [
+                [
+                  115.37603759765625,
+                  1603.874267578125
+                ],
+                [
+                  1080.1448974609375,
+                  1610.43359375
+                ],
+                [
+                  1080.087158203125,
+                  1683.5892333984375
+                ],
+                [
+                  115.5423583984375,
+                  1676.24658203125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.47285225987434387,
+              "coordinate": [
+                518,
+                1649,
+                995,
+                1682
+              ],
+              "order": 48,
+              "quad": [
+                [
+                  518.08251953125,
+                  1649.2264404296875
+                ],
+                [
+                  993.3630981445312,
+                  1653.449951171875
+                ],
+                [
+                  994.599609375,
+                  1682.25244140625
+                ],
+                [
+                  519.210205078125,
+                  1678.08154296875
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8896204829216003,
+              "coordinate": [
+                1260,
+                1655,
+                1406,
+                1701
+              ],
+              "order": 49,
+              "quad": [
+                [
+                  1260.1429443359375,
+                  1654.638427734375
+                ],
+                [
+                  1406.2532958984375,
+                  1655.27197265625
+                ],
+                [
+                  1406.26708984375,
+                  1700.621337890625
+                ],
+                [
+                  1260.1239013671875,
+                  1700.041259765625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8443289995193481,
+              "coordinate": [
+                125,
+                1706,
+                620,
+                1757
+              ],
+              "order": 50,
+              "quad": [
+                [
+                  125.38339233398438,
+                  1705.9239501953125
+                ],
+                [
+                  619.83056640625,
+                  1709.3843994140625
+                ],
+                [
+                  619.9334716796875,
+                  1756.761474609375
+                ],
+                [
+                  125.52693176269531,
+                  1753.30078125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.562754213809967,
+              "coordinate": [
+                1209,
+                1027,
+                1293,
+                1057
+              ],
+              "order": 51,
+              "quad": [
+                [
+                  1209.2591552734375,
+                  1026.7818603515625
+                ],
+                [
+                  1292.6728515625,
+                  1026.8076171875
+                ],
+                [
+                  1292.6514892578125,
+                  1056.6976318359375
+                ],
+                [
+                  1209.205322265625,
+                  1056.6290283203125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8096552491188049,
+              "coordinate": [
+                112,
+                1778,
+                1154,
+                1818
+              ],
+              "order": 52,
+              "quad": [
+                [
+                  112.2667236328125,
+                  1777.571044921875
+                ],
+                [
+                  1154.322265625,
+                  1787.7501220703125
+                ],
+                [
+                  1153.748046875,
+                  1818.233154296875
+                ],
+                [
+                  111.72509765625,
+                  1808.389892578125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.9039519429206848,
+              "coordinate": [
+                107,
+                1828,
+                1538,
+                1946
+              ],
+              "order": 53,
+              "quad": [
+                [
+                  107.73468017578125,
+                  1828.1866455078125
+                ],
+                [
+                  1538.13916015625,
+                  1842.2967529296875
+                ],
+                [
+                  1537.12353515625,
+                  1945.5386962890625
+                ],
+                [
+                  106.7763671875,
+                  1932.6702880859375
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.903252124786377,
+              "coordinate": [
+                100,
+                1958,
+                1534,
+                2339
+              ],
+              "order": null,
+              "quad": [
+                [
+                  104.2373046875,
+                  1957.9578857421875
+                ],
+                [
+                  1534.45361328125,
+                  1967.283935546875
+                ],
+                [
+                  1531.7515869140625,
+                  2341.638671875
+                ],
+                [
+                  100.01507568359375,
+                  2334.17138671875
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.141510009765625,
+            0.99997878074646,
+            -0.23608598113059998,
+            6.80944649502635e-05,
+            -0.001268446329049766
+          ]
+        }
+      }
+    }
+  ]
+}

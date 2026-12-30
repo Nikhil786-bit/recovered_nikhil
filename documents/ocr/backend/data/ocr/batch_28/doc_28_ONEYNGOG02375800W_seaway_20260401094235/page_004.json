@@ -1,0 +1,715 @@
+{
+  "status": "success",
+  "source_pdf": "d07cf7028cee4dafbb9d65fa7bead424_ONEYNGOG02375800W_seaway_20260401094235.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_28/d07cf7028cee4dafbb9d65fa7bead424_ONEYNGOG02375800W_seaway_20260401094235.pdf",
+  "country": "China",
+  "page": 4,
+  "dpi": 200,
+  "processing_time_seconds": 14.93,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.06,
+    "inference_seconds": 14.861,
+    "parse_seconds": 0.005
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [
+        "imgs/img_in_image_box_1063_2157_1331_2245.jpg"
+      ],
+      "preserved": [
+        "imgs/img_in_image_box_1063_2157_1331_2245.jpg"
+      ],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_28/doc_28_ONEYNGOG02375800W_seaway_20260401094235/_tmp_images/page_004.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1654,
+        "height": 2338,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "# COPY NON NEGOTIABLE",
+            "block_bbox": [
+              608,
+              1,
+              1136,
+              45
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_quad": [
+              [
+                608.56884765625,
+                0.6772613525390625
+              ],
+              [
+                1136.0406494140625,
+                0.9976406097412109
+              ],
+              [
+                1136.01416015625,
+                44.70424270629883
+              ],
+              [
+                608.4766235351562,
+                44.59889221191406
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "VESSEL VOYAGE: BRIGHT SAKURA 014S",
+            "block_bbox": [
+              60,
+              63,
+              667,
+              94
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_quad": [
+              [
+                60.256256103515625,
+                62.566959381103516
+              ],
+              [
+                666.5703125,
+                62.55769348144531
+              ],
+              [
+                666.6547241210938,
+                93.6588134765625
+              ],
+              [
+                60.316986083984375,
+                93.73963928222656
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "B/L NO.: ONEYNGOG02375800",
+            "block_bbox": [
+              1165,
+              77,
+              1637,
+              110
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_quad": [
+              [
+                1164.95263671875,
+                77.17991638183594
+              ],
+              [
+                1637.2855224609375,
+                77.12020111083984
+              ],
+              [
+                1637.19287109375,
+                110.03524017333984
+              ],
+              [
+                1164.9320068359375,
+                110.00082397460938
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>CNTR NOS. W/SEAL NOS. MARKS &amp; NUMBERS</td><td style='text-align: center; word-wrap: break-word;'>QUANTITY (FOR CUSTOMS DECLARATION ONLY)</td><td style='text-align: center; word-wrap: break-word;'>H M</td><td style='text-align: center; word-wrap: break-word;'>DESCRIPTION OF GOODS</td><td style='text-align: center; word-wrap: break-word;'>GROSS WEIGHT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TOYOTA BOSHOKU DEVICE IND MJP06484 DELHI MADE IN JP C/NO. B0D8PN B0D9H8 B0D9HD B0DA2H B0DABD B0DABX B0DAHC B0DANL B0DANV B0DAP7 B0DAPS B0DAVL TOYOTA TSUSHO INDIA PVT. TOYOTA BOSHOKU DEVICE IND MJP06484 DELHI MADE IN JP C/NO. B0DB01 B0DB5X B0DD4P B0DD5M B0DD9V B0DDYD B0DE2H B0DE56 B0DE5R B0DE6C B0DE7P B0DE88 TOYOTA TSUSHO INDIA PVT. TOYOTA BOSHOKU DEVICE IND MJP06484 DELHI MADE IN JP C/NO. B0DEBF B0DEE4 B0DEST B0DET3 B0DEVP</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"5\">OCEAN FREIGHT PREPAID AS ARRANGED &quot;SHIPPER&#x27;S PACK, LOAD, COUNT AND SEAL&quot; &quot;SAID TO CONTAIN&quot; CORPORATE NO. T4700150100302 VJP JAPAN C-TAX 10% DESTINATION CHARGES COLLECT PER LINE TARIFF AND OTHER CHARGES TO BE COLLECTED FROM THE PARTY WHO LAWFULLY DEMANDS DELIVERY OF THE CARGO WITHOUT PREJUDICE TO THE CARRIER&#x27;S RIGHTS AGAINST THE MERCHANT (SEE BACK CLAUSE 1) AS SET OUT AT BACK CLAUSE 13(1) OTHER SET(S) OF B/L ARE INVOLVED IN THE CONTAINER(S) COVERED BY THIS B/L. DELIVERY SHALL BE MADE ONLY AGAINST SURRENDER OF EACH ONE ORIGINAL B/L OF ALL OTHER SET(S) TOGETHER WITH THIS B/L.</td></tr></table>",
+            "block_bbox": [
+              3,
+              89,
+              1654,
+              2143
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_quad": [
+              [
+                3.43975830078125,
+                89.39892578125
+              ],
+              [
+                1657.15771484375,
+                123.69647216796875
+              ],
+              [
+                1657.0548095703125,
+                2143.2333984375
+              ],
+              [
+                3.3607177734375,
+                2119.36328125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Corporate No. T4700150100302",
+            "block_bbox": [
+              27,
+              2153,
+              529,
+              2186
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_quad": [
+              [
+                26.621536254882812,
+                2155.248291015625
+              ],
+              [
+                528.5702514648438,
+                2152.673583984375
+              ],
+              [
+                528.5711669921875,
+                2183.967529296875
+              ],
+              [
+                26.717514038085938,
+                2186.460693359375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "VJP JAPAN C-TAX 10%",
+            "block_bbox": [
+              27,
+              2193,
+              373,
+              2227
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_quad": [
+              [
+                26.788101196289062,
+                2194.83251953125
+              ],
+              [
+                372.22332763671875,
+                2193.0341796875
+              ],
+              [
+                372.8785400390625,
+                2225.006591796875
+              ],
+              [
+                27.517135620117188,
+                2226.714111328125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": ", as agent for and on behalf of",
+            "block_bbox": [
+              1405,
+              2128,
+              1621,
+              2154
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_quad": [
+              [
+                1404.6361083984375,
+                2133.003662109375
+              ],
+              [
+                1620.6446533203125,
+                2128.484619140625
+              ],
+              [
+                1620.3564453125,
+                2149.779296875
+              ],
+              [
+                1405.6087646484375,
+                2154.16748046875
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1063_2157_1331_2245.jpg\" alt=\"Image\" width=\"16%\" />\n\nT. Toy\n\n</div>\n",
+            "block_bbox": [
+              1063,
+              2157,
+              1331,
+              2245
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_quad": [
+              [
+                1063.21142578125,
+                2159.817138671875
+              ],
+              [
+                1330.890625,
+                2157.318359375
+              ],
+              [
+                1330.53271484375,
+                2242.753173828125
+              ],
+              [
+                1062.79052734375,
+                2245.184814453125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Ocean Network Express Pte. Ltd.",
+            "block_bbox": [
+              1039,
+              2246,
+              1556,
+              2285
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_quad": [
+              [
+                1039.1624755859375,
+                2255.3515625
+              ],
+              [
+                1554.747314453125,
+                2245.8330078125
+              ],
+              [
+                1555.583251953125,
+                2275.456298828125
+              ],
+              [
+                1040.190673828125,
+                2285.167236328125
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "(ONE), AS CARRIER",
+            "block_bbox": [
+              1044,
+              2287,
+              1333,
+              2327
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_quad": [
+              [
+                1044.3125,
+                2294.773681640625
+              ],
+              [
+                1332.11962890625,
+                2287.375732421875
+              ],
+              [
+                1333.2738037109375,
+                2319.194091796875
+              ],
+              [
+                1045.909423828125,
+                2326.747314453125
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 6,
+              "label": "doc_title",
+              "score": 0.6940897703170776,
+              "coordinate": [
+                608,
+                1,
+                1136,
+                45
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  608.56884765625,
+                  0.6772613525390625
+                ],
+                [
+                  1136.0406494140625,
+                  0.9976406097412109
+                ],
+                [
+                  1136.01416015625,
+                  44.70424270629883
+                ],
+                [
+                  608.4766235351562,
+                  44.59889221191406
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.9352996349334717,
+              "coordinate": [
+                60,
+                63,
+                667,
+                94
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  60.256256103515625,
+                  62.566959381103516
+                ],
+                [
+                  666.5703125,
+                  62.55769348144531
+                ],
+                [
+                  666.6547241210938,
+                  93.6588134765625
+                ],
+                [
+                  60.316986083984375,
+                  93.73963928222656
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.9300883412361145,
+              "coordinate": [
+                1165,
+                77,
+                1637,
+                110
+              ],
+              "order": 3,
+              "quad": [
+                [
+                  1164.95263671875,
+                  77.17991638183594
+                ],
+                [
+                  1637.2855224609375,
+                  77.12020111083984
+                ],
+                [
+                  1637.19287109375,
+                  110.03524017333984
+                ],
+                [
+                  1164.9320068359375,
+                  110.00082397460938
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.97078537940979,
+              "coordinate": [
+                3,
+                89,
+                1654,
+                2143
+              ],
+              "order": null,
+              "quad": [
+                [
+                  3.43975830078125,
+                  89.39892578125
+                ],
+                [
+                  1657.15771484375,
+                  123.69647216796875
+                ],
+                [
+                  1657.0548095703125,
+                  2143.2333984375
+                ],
+                [
+                  3.3607177734375,
+                  2119.36328125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8281369209289551,
+              "coordinate": [
+                27,
+                2153,
+                529,
+                2186
+              ],
+              "order": 4,
+              "quad": [
+                [
+                  26.621536254882812,
+                  2155.248291015625
+                ],
+                [
+                  528.5702514648438,
+                  2152.673583984375
+                ],
+                [
+                  528.5711669921875,
+                  2183.967529296875
+                ],
+                [
+                  26.717514038085938,
+                  2186.460693359375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8135233521461487,
+              "coordinate": [
+                27,
+                2193,
+                373,
+                2227
+              ],
+              "order": 5,
+              "quad": [
+                [
+                  26.788101196289062,
+                  2194.83251953125
+                ],
+                [
+                  372.22332763671875,
+                  2193.0341796875
+                ],
+                [
+                  372.8785400390625,
+                  2225.006591796875
+                ],
+                [
+                  27.517135620117188,
+                  2226.714111328125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.38690945506095886,
+              "coordinate": [
+                969,
+                2097,
+                1545,
+                2129
+              ],
+              "order": 6,
+              "quad": [
+                [
+                  969.1337280273438,
+                  2099.124755859375
+                ],
+                [
+                  1544.387939453125,
+                  2097.362548828125
+                ],
+                [
+                  1544.6317138671875,
+                  2127.650146484375
+                ],
+                [
+                  969.24072265625,
+                  2129.247314453125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5649036765098572,
+              "coordinate": [
+                1405,
+                2128,
+                1621,
+                2154
+              ],
+              "order": 7,
+              "quad": [
+                [
+                  1404.6361083984375,
+                  2133.003662109375
+                ],
+                [
+                  1620.6446533203125,
+                  2128.484619140625
+                ],
+                [
+                  1620.3564453125,
+                  2149.779296875
+                ],
+                [
+                  1405.6087646484375,
+                  2154.16748046875
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.5423823595046997,
+              "coordinate": [
+                1063,
+                2157,
+                1331,
+                2245
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1063.21142578125,
+                  2159.817138671875
+                ],
+                [
+                  1330.890625,
+                  2157.318359375
+                ],
+                [
+                  1330.53271484375,
+                  2242.753173828125
+                ],
+                [
+                  1062.79052734375,
+                  2245.184814453125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7935910224914551,
+              "coordinate": [
+                1039,
+                2246,
+                1556,
+                2285
+              ],
+              "order": 8,
+              "quad": [
+                [
+                  1039.1624755859375,
+                  2255.3515625
+                ],
+                [
+                  1554.747314453125,
+                  2245.8330078125
+                ],
+                [
+                  1555.583251953125,
+                  2275.456298828125
+                ],
+                [
+                  1040.190673828125,
+                  2285.167236328125
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.762451171875,
+              "coordinate": [
+                1044,
+                2287,
+                1333,
+                2327
+              ],
+              "order": 9,
+              "quad": [
+                [
+                  1044.3125,
+                  2294.773681640625
+                ],
+                [
+                  1332.11962890625,
+                  2287.375732421875
+                ],
+                [
+                  1333.2738037109375,
+                  2319.194091796875
+                ],
+                [
+                  1045.909423828125,
+                  2326.747314453125
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.4677276611328125,
+            0.9999827146530151,
+            1.0538846254348755,
+            -0.00013557699276134372,
+            -0.003119193483144045
+          ]
+        }
+      }
+    }
+  ]
+}

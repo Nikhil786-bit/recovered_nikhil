@@ -7,6 +7,8 @@ const LEGEND = [
   ['MATCH', 'All expected documents agree'],
   ['MISMATCH', 'Values differ across documents'],
   ['MISSING', 'Expected field not found'],
+  ['NOT_AVAILABLE', 'Document or value is unavailable'],
+  ['MANUAL_REVIEW', 'A person must verify this field'],
   ['NEEDS_REVIEW', 'Manual verification needed'],
   ['NOT_APPLICABLE', 'Field not expected in that document'],
 ]
@@ -71,6 +73,8 @@ export default function DocumentComparison() {
 
   const docs = data?.documents || []
   const rows = data?.rows || []
+  const itemChecks = data?.item_comparisons?.comparisons || []
+  const unkeyedItems = data?.item_comparisons?.unkeyed_rows || []
   const summary = batchDetail?.comparison_summary || {}
 
   return (
@@ -185,6 +189,73 @@ export default function DocumentComparison() {
             </div>
           </div>
 
+          <div className="card">
+            <div className="card-title">
+              Item Row Comparison
+              <span className="card-sub">{itemChecks.length} field checks · stable part/order numbers only</span>
+            </div>
+            {itemChecks.length === 0 ? (
+              <div className="empty-state">No comparable item rows found. Rows without a stable identifier require manual review.</div>
+            ) : (
+              <div className="table-wrap">
+                <table className="data-table matrix">
+                  <thead>
+                    <tr>
+                      <th>Item key</th>
+                      <th>Field</th>
+                      {docs.map((doc) => (
+                        <th key={doc.id}>{doc.name}<span className="doc-head-role">{doc.role_label}</span></th>
+                      ))}
+                      <th>Difference</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {itemChecks.map((row, index) => (
+                      <tr key={`${row.item_key}-${row.field_name}-${index}`}>
+                        <td className="cell-mono">{row.item_key}</td>
+                        <td className="cell-strong">{row.field_name.replace(/_/g, ' ')}</td>
+                        {docs.map((doc) => {
+                          const value = row.documents?.find((entry) => entry.document_name === doc.name)
+                          return (
+                            <td key={doc.id}>
+                              <span className="cell-val">
+                                {value?.value || (value?.status === 'NOT_AVAILABLE' ? 'Not available' : 'Missing')}
+                              </span>
+                              <span className={statusClass(value?.status)}>{statusLabel(value?.status)}</span>
+                            </td>
+                          )
+                        })}
+                        <td className="cell-mono">{row.difference ?? '—'}</td>
+                        <td><span className={statusClass(row.status)}>{statusLabel(row.status)}</span></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {unkeyedItems.length > 0 && (
+              <div style={{ marginTop: 14 }}>
+                <div className="card-title">Rows requiring manual matching</div>
+                <div className="table-wrap">
+                  <table className="data-table">
+                    <thead><tr><th>Document</th><th>Page</th><th>Extracted row</th><th>Status</th></tr></thead>
+                    <tbody>
+                      {unkeyedItems.map((row, index) => (
+                        <tr key={`${row.document_name}-${row.page}-${index}`}>
+                          <td>{row.document_name}</td>
+                          <td>{row.page ?? '—'}</td>
+                          <td className="cell-wrap">{JSON.stringify(row.values)}</td>
+                          <td><span className={statusClass(row.status)}>{statusLabel(row.status)}</span></td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+          </div>
+
           {docs.length > 0 && (
             <div className="card">
               <div className="card-title">Documents in this Batch</div>
@@ -196,6 +267,7 @@ export default function DocumentComparison() {
                       <th>Role</th>
                       <th>Detected Type</th>
                       <th>Status</th>
+                      <th>Original PDF</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -205,6 +277,7 @@ export default function DocumentComparison() {
                         <td>{d.role_label}</td>
                         <td>{d.document_type}</td>
                         <td><span className={statusClass(d.status)}>{statusLabel(d.status)}</span></td>
+                        <td><a className="btn btn-sm" href={`/api/accuracy/${d.id}/pdf`} target="_blank" rel="noreferrer">View PDF</a></td>
                       </tr>
                     ))}
                   </tbody>

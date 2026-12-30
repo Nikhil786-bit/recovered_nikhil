@@ -1,0 +1,59 @@
+{
+  "source_pdf": "3c57e8d48864498f9a2c120b05c5a276_CNIN00240A_revised ETD.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_2/3c57e8d48864498f9a2c120b05c5a276_CNIN00240A_revised ETD.pdf",
+  "ocr_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_2/doc_2_CNIN00240A_revised ETD",
+  "page_count": 4,
+  "successful_pages": 0,
+  "failed_pages": 4,
+  "pages": [
+    {
+      "page": 1,
+      "status": "failed",
+      "processing_time_seconds": null,
+      "dpi": null,
+      "blocks": [],
+      "tables": [],
+      "images": [],
+      "complete_text": "",
+      "error": "Exception from the 'vlm' worker: int(Tensor) is not supported in static graph mode. Because it's value is not available during the static mode.\nIt's usually triggered by the logging implicitly, for example:\n    >>> logging.info(\"The value of x is: {int(x)}\")\n                                              ^ `x` is Tensor, `int(x)` triggers int(Tensor)\n\n    There are two common workarounds available:\n    If you are logging Tensor values, then consider logging only at dynamic graphs, for example:\n\n        Modify the following code\n        >>> logging.info(\"The value of x is: {int(x)}\")\n        to\n        >>> if paddle.in_dynamic_mode():\n        ...     logging.info(\"The value of x is: {int(x)}\")\n\n    If you need to convert the Tensor type, for example:\n        Modify the following code\n        >>> x = int(x)\n        to\n        >>> x = x.astype(\"int64\")\n"
+    },
+    {
+      "page": 2,
+      "status": "failed",
+      "processing_time_seconds": null,
+      "dpi": null,
+      "blocks": [],
+      "tables": [],
+      "images": [],
+      "complete_text": "",
+      "error": "Exception from the 'vlm' worker: int(Tensor) is not supported in static graph mode. Because it's value is not available during the static mode.\nIt's usually triggered by the logging implicitly, for example:\n    >>> logging.info(\"The value of x is: {int(x)}\")\n                                              ^ `x` is Tensor, `int(x)` triggers int(Tensor)\n\n    There are two common workarounds available:\n    If you are logging Tensor values, then consider logging only at dynamic graphs, for example:\n\n        Modify the following code\n        >>> logging.info(\"The value of x is: {int(x)}\")\n        to\n        >>> if paddle.in_dynamic_mode():\n        ...     logging.info(\"The value of x is: {int(x)}\")\n\n    If you need to convert the Tensor type, for example:\n        Modify the following code\n        >>> x = int(x)\n        to\n        >>> x = x.astype(\"int64\")\n"
+    },
+    {
+      "page": 3,
+      "status": "failed",
+      "processing_time_seconds": null,
+      "dpi": null,
+      "blocks": [],
+      "tables": [],
+      "images": [],
+      "complete_text": "",
+      "error": "Exception from the 'vlm' worker: int(Tensor) is not supported in static graph mode. Because it's value is not available during the static mode.\nIt's usually triggered by the logging implicitly, for example:\n    >>> logging.info(\"The value of x is: {int(x)}\")\n                                              ^ `x` is Tensor, `int(x)` triggers int(Tensor)\n\n    There are two common workarounds available:\n    If you are logging Tensor values, then consider logging only at dynamic graphs, for example:\n\n        Modify the following code\n        >>> logging.info(\"The value of x is: {int(x)}\")\n        to\n        >>> if paddle.in_dynamic_mode():\n        ...     logging.info(\"The value of x is: {int(x)}\")\n\n    If you need to convert the Tensor type, for example:\n        Modify the following code\n        >>> x = int(x)\n        to\n        >>> x = x.astype(\"int64\")\n"
+    },
+    {
+      "page": 4,
+      "status": "failed",
+      "processing_time_seconds": null,
+      "dpi": null,
+      "blocks": [],
+      "tables": [],
+      "images": [],
+      "complete_text": "",
+      "error": "Exception from the 'vlm' worker: int(Tensor) is not supported in static graph mode. Because it's value is not available during the static mode.\nIt's usually triggered by the logging implicitly, for example:\n    >>> logging.info(\"The value of x is: {int(x)}\")\n                                              ^ `x` is Tensor, `int(x)` triggers int(Tensor)\n\n    There are two common workarounds available:\n    If you are logging Tensor values, then consider logging only at dynamic graphs, for example:\n\n        Modify the following code\n        >>> logging.info(\"The value of x is: {int(x)}\")\n        to\n        >>> if paddle.in_dynamic_mode():\n        ...     logging.info(\"The value of x is: {int(x)}\")\n\n    If you need to convert the Tensor type, for example:\n        Modify the following code\n        >>> x = int(x)\n        to\n        >>> x = x.astype(\"int64\")\n"
+    }
+  ],
+  "blocks": [],
+  "tables": [],
+  "items": [],
+  "image_refs": [],
+  "complete_text": ""
+}

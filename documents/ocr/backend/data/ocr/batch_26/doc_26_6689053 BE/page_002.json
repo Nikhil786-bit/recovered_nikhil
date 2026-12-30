@@ -1,0 +1,963 @@
+{
+  "status": "success",
+  "source_pdf": "48072c220fc54ef58c8aa3bb3abcc302_6689053 BE.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_26/48072c220fc54ef58c8aa3bb3abcc302_6689053 BE.pdf",
+  "country": "China",
+  "page": 2,
+  "dpi": 200,
+  "processing_time_seconds": 29.23,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.08,
+    "inference_seconds": 29.146,
+    "parse_seconds": 0.007
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [
+        "imgs/img_in_image_box_1492_3_1685_186.jpg",
+        "imgs/img_in_image_box_154_20_269_101.jpg",
+        "imgs/img_in_image_box_511_15_833_102.jpg"
+      ],
+      "preserved": [
+        "imgs/img_in_image_box_1492_3_1685_186.jpg",
+        "imgs/img_in_image_box_154_20_269_101.jpg",
+        "imgs/img_in_image_box_511_15_833_102.jpg"
+      ],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_26/doc_26_6689053 BE/_tmp_images/page_002.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1700,
+        "height": 2200,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "aside_text",
+            "block_content": "E.\nITEM DETAILS",
+            "block_bbox": [
+              27,
+              1439,
+              78,
+              1615
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+              [
+                27.632919311523438,
+                1439.304931640625
+              ],
+              [
+                78.32620239257812,
+                1439.305908203125
+              ],
+              [
+                77.3544692993164,
+                1614.6610107421875
+              ],
+              [
+                26.901382446289062,
+                1614.6846923828125
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_154_20_269_101.jpg\" alt=\"Image\" width=\"6%\" />\n\nस्वामी जैसा एक संख्या\nस्वामी जैसा एक संख्या\nस्वामी जैसा एक संख्या\nस्वामी जैसा एक संख्या\n\n</div>\n",
+            "block_bbox": [
+              154,
+              20,
+              269,
+              101
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_quad": [
+              [
+                155.26705932617188,
+                19.558059692382812
+              ],
+              [
+                268.6328125,
+                19.665653228759766
+              ],
+              [
+                267.777587890625,
+                101.30181884765625
+              ],
+              [
+                154.44482421875,
+                101.14459228515625
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_511_15_833_102.jpg\" alt=\"Image\" width=\"18%\" />\n\nस्वच्छ भारत\nएक कदम स्वच्छता की ओर\n\n</div>\n",
+            "block_bbox": [
+              511,
+              15,
+              833,
+              102
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_quad": [
+              [
+                511.29876708984375,
+                15.380302429199219
+              ],
+              [
+                832.6153564453125,
+                15.355388641357422
+              ],
+              [
+                832.9366455078125,
+                102.26856231689453
+              ],
+              [
+                511.45550537109375,
+                102.10372924804688
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "INDIAN CUSTOMS",
+            "block_bbox": [
+              224,
+              115,
+              628,
+              151
+            ],
+            "block_id": 3,
+            "block_order": 1,
+            "group_id": 3,
+            "block_quad": [
+              [
+                224.40370178222656,
+                115.35673522949219
+              ],
+              [
+                628.0346069335938,
+                114.57257080078125
+              ],
+              [
+                628.2440185546875,
+                149.82876586914062
+              ],
+              [
+                224.50918579101562,
+                150.5697784423828
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "PORT : NEW CUSTOM HOUSE, IGI AIRPORT, NEW DELHI - 110037\n\nBILL OF ENTRY FOR HOME CONSUMPTION",
+            "block_bbox": [
+              20,
+              160,
+              836,
+              210
+            ],
+            "block_id": 4,
+            "block_order": 2,
+            "group_id": 4,
+            "block_quad": [
+              [
+                19.77874755859375,
+                161.16213989257812
+              ],
+              [
+                836.17724609375,
+                160.37753295898438
+              ],
+              [
+                836.4616088867188,
+                209.80056762695312
+              ],
+              [
+                19.910003662109375,
+                210.34857177734375
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "BILL OF ENTRY FOR HOME CONSUMPTION",
+            "block_bbox": [
+              164,
+              189,
+              708,
+              220
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_quad": [
+              [
+                164.37335205078125,
+                190.33985900878906
+              ],
+              [
+                707.6078491210938,
+                189.45458984375
+              ],
+              [
+                707.462158203125,
+                219.491943359375
+              ],
+              [
+                164.66476440429688,
+                220.193359375
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Port Code</td><td style='text-align: center; word-wrap: break-word;'>BE No</td><td style='text-align: center; word-wrap: break-word;'>BE Date</td><td style='text-align: center; word-wrap: break-word;'>BE Type</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>INDEL4</td><td style='text-align: center; word-wrap: break-word;'>6689053</td><td style='text-align: center; word-wrap: break-word;'>03/01/2026</td><td style='text-align: center; word-wrap: break-word;'>H</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>IEC/Br</td><td style='text-align: center; word-wrap: break-word;'>0799000973/18</td><td colspan=\"2\">FIRST COPY</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GSTIN/TYPE</td><td colspan=\"3\">06AADCS6230N1Z6/G</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CB CODE</td><td colspan=\"3\">AADCN0289NCH001</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TYPE</td><td style='text-align: center; word-wrap: break-word;'>INV</td><td style='text-align: center; word-wrap: break-word;'>ITEM</td><td style='text-align: center; word-wrap: break-word;'>CONT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Nos</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PKG</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>G.WT (KGS)</td><td style='text-align: center; word-wrap: break-word;'>326</td></tr></table>",
+            "block_bbox": [
+              873,
+              0,
+              1482,
+              223
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_quad": [
+              [
+                873.3244018554688,
+                0.37164306640625
+              ],
+              [
+                1482.4952392578125,
+                0.33663177490234375
+              ],
+              [
+                1482.0301513671875,
+                222.84127807617188
+              ],
+              [
+                872.60205078125,
+                223.03350830078125
+              ]
+            ]
+          },
+          {
+            "block_label": "image",
+            "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1492_3_1685_186.jpg\" alt=\"Image\" width=\"11%\" />\n\n\n\n</div>\n",
+            "block_bbox": [
+              1492,
+              3,
+              1685,
+              186
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_quad": [
+              [
+                1494.03076171875,
+                2.6275405883789062
+              ],
+              [
+                1684.80126953125,
+                2.5149002075195312
+              ],
+              [
+                1682.9510498046875,
+                185.97433471679688
+              ],
+              [
+                1492.3387451171875,
+                185.95166015625
+              ]
+            ]
+          },
+          {
+            "block_label": "vision_footnote",
+            "block_content": "BE0030120261516",
+            "block_bbox": [
+              1468,
+              190,
+              1670,
+              215
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_quad": [
+              [
+                1467.9151611328125,
+                190.6974334716797
+              ],
+              [
+                1669.5621337890625,
+                190.3856658935547
+              ],
+              [
+                1669.3594970703125,
+                214.2572021484375
+              ],
+              [
+                1467.92578125,
+                214.56942749023438
+              ]
+            ]
+          },
+          {
+            "block_label": "figure_title",
+            "block_content": "<div style=\"text-align: center;\">PART - II - INVOICE & VALUATION DETAILS (Invoice 1/1)</div>\n",
+            "block_bbox": [
+              361,
+              246,
+              1299,
+              287
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_quad": [
+              [
+                360.5290222167969,
+                245.84913635253906
+              ],
+              [
+                1298.9068603515625,
+                246.45870971679688
+              ],
+              [
+                1299.0216064453125,
+                286.5204162597656
+              ],
+              [
+                360.5301208496094,
+                285.9893493652344
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"3\">A. INVOICE</td><td style='text-align: center; word-wrap: break-word;'>1.S.NO</td><td style='text-align: center; word-wrap: break-word;'>2.INVOICE NO. &amp; DT.</td><td style='text-align: center; word-wrap: break-word;'>3.PURCHASE ORDER NO &amp; DT</td><td style='text-align: center; word-wrap: break-word;'>4.LC NO &amp; DATE</td><td style='text-align: center; word-wrap: break-word;'>5.CONTRACT NO &amp; DATE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>CNIN00240A</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>24-DEC-25</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan=\"12\">B. TRANSACTING PARTIES</td><td colspan=\"3\">1.BUYER&#x27;S NAME &amp; ADDRESS</td><td colspan=\"2\">2.SELLER&#x27;S NAME &amp; ADDRESS</td></tr><tr><td colspan=\"3\">TOYOTA TSUSHO INDIA PRIVATE LIMITED</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">ADANI LOGISTICS PARK, BABRA BAKIPUR</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">&amp;amp; JADULA, REVENUE ESTATE OF PAT</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">GURGAON</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">122506</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">3.SUPPLIER NAME &amp; ADDRESS</td><td colspan=\"2\">4.THIRD PARTY NAME &amp; ADDRESS</td></tr><tr><td colspan=\"3\">TOYOTA TSUSHO ASIA PACIFIC PTE.LTD</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">6 SHENTON WAY OUE DOWNTOWN 2, #11-0</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">8 SINGAPORE 068809</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">Singapore</td><td colspan=\"2\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5.AEO</td><td colspan=\"2\"></td><td colspan=\"2\">6. AD CODE 6770003</td></tr></table>",
+            "block_bbox": [
+              3,
+              308,
+              1689,
+              788
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_quad": [
+              [
+                3.21771240234375,
+                307.548583984375
+              ],
+              [
+                1688.9105224609375,
+                310.2942810058594
+              ],
+              [
+                1688.272705078125,
+                785.1959838867188
+              ],
+              [
+                2.9581298828125,
+                787.875244140625
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"4\">C. VALUATION</td><td colspan=\"2\">1.INV VALUE</td><td style='text-align: center; word-wrap: break-word;'>2.FREIGHT</td><td style='text-align: center; word-wrap: break-word;'>3.INSURANCE</td><td style='text-align: center; word-wrap: break-word;'>4.HSS.</td><td style='text-align: center; word-wrap: break-word;'>5.LOADING</td><td style='text-align: center; word-wrap: break-word;'>6.COMMN</td><td colspan=\"2\">7.PAY TERMS</td><td colspan=\"5\">8.VALUATION METHOD</td></tr><tr><td colspan=\"2\">14079.46</td><td style='text-align: center; word-wrap: break-word;'>978</td><td style='text-align: center; word-wrap: break-word;'>.029%</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">OTH</td><td colspan=\"5\">RULE 4 (TRANSACTION VALUE)</td></tr><tr><td colspan=\"2\">14.Cur USD</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>9.RELTD</td><td style='text-align: center; word-wrap: break-word;'>10.SVB CH</td><td colspan=\"2\">11.SVB NO</td><td style='text-align: center; word-wrap: break-word;'>12.DATE</td><td colspan=\"2\">13.LOA</td></tr><tr><td colspan=\"2\">15.Term FOB</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>Yes</td><td style='text-align: center; word-wrap: break-word;'>INBLR4</td><td colspan=\"2\">01/2020</td><td style='text-align: center; word-wrap: break-word;'>15-APR-20</td><td colspan=\"2\">0</td></tr><tr><td rowspan=\"4\">D. COST &amp; SERVICES</td><td colspan=\"2\">1.C&amp;B</td><td style='text-align: center; word-wrap: break-word;'>2.CoC</td><td style='text-align: center; word-wrap: break-word;'>3.CoP</td><td style='text-align: center; word-wrap: break-word;'>4.HND CHG</td><td style='text-align: center; word-wrap: break-word;'>5.G&amp;S</td><td style='text-align: center; word-wrap: break-word;'>6.DOC. CH</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td colspan=\"3\"></td></tr><tr><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td colspan=\"3\"></td></tr><tr><td colspan=\"2\">7.COO</td><td style='text-align: center; word-wrap: break-word;'>8.R &amp; LF</td><td style='text-align: center; word-wrap: break-word;'>9.OTH COST</td><td style='text-align: center; word-wrap: break-word;'>10.LD / ULD</td><td style='text-align: center; word-wrap: break-word;'>11.WS</td><td style='text-align: center; word-wrap: break-word;'>12.OTC</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\">13.MISC CHARGE</td><td colspan=\"3\">14.ASS. VALUE</td></tr><tr><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td><td colspan=\"3\">1367587.72</td></tr><tr><td rowspan=\"3\"></td><td style='text-align: center; word-wrap: break-word;'>1.S NO.</td><td colspan=\"2\">2.CTH</td><td colspan=\"3\">3.DESCRIPTION</td><td colspan=\"2\">4.UNIT PRICE</td><td colspan=\"2\">5.QUANTITY</td><td colspan=\"2\">6.UQC</td><td colspan=\"2\">7.AMOUNT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td colspan=\"2\">85051900</td><td colspan=\"3\">M01C21P1C10 Magnet (FOR INDUSTRIAL USE)</td><td colspan=\"2\">.312000</td><td colspan=\"2\">40128.000000</td><td colspan=\"2\">PCS</td><td colspan=\"2\">12519.94</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td colspan=\"2\">85051900</td><td colspan=\"3\">M01C21P1C10 Magnet (FOR INDUSTRIAL USE)</td><td colspan=\"2\">.285000</td><td colspan=\"2\">5472.000000</td><td colspan=\"2\">PCS</td><td colspan=\"2\">1559.52</td></tr></table>",
+            "block_bbox": [
+              10,
+              794,
+              1675,
+              1247
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_quad": [
+              [
+                10.2691650390625,
+                794.8548583984375
+              ],
+              [
+                1674.70263671875,
+                793.5572509765625
+              ],
+              [
+                1675.342529296875,
+                1243.4383544921875
+              ],
+              [
+                10.873291015625,
+                1246.9713134765625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "GLOSSARY",
+            "block_bbox": [
+              756,
+              2022,
+              904,
+              2047
+            ],
+            "block_id": 12,
+            "block_order": 4,
+            "group_id": 12,
+            "block_quad": [
+              [
+                756.010498046875,
+                2022.6278076171875
+              ],
+              [
+                904.4319458007812,
+                2022.4962158203125
+              ],
+              [
+                904.4066162109375,
+                2047.0489501953125
+              ],
+              [
+                755.9805908203125,
+                2047.1763916015625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "A : LC - Letter of Credit; B : AD - Authorized Dealer; C : HSS - High Sea Sale; D : C&B Commission & Brokerage, CoC - Cost of Container,CoP - Co of Packing, HND CHG - Handling Charges, G&S - Goods and Service input cost, DOC CH - Document Charges, CoO - Country of Origin Certificate, R&LF - Royalty and Licence Fees, LD/ULD - Loading Unloading Charges, WS - Warranty Services, OTC - Other Costs, CTH - Customs Tariff Head, LIQC - Unit Quantity Code",
+            "block_bbox": [
+              0,
+              2053,
+              1646,
+              2162
+            ],
+            "block_id": 13,
+            "block_order": 5,
+            "group_id": 13,
+            "block_quad": [
+              [
+                -0.19305419921875,
+                2052.826416015625
+              ],
+              [
+                1645.6690673828125,
+                2052.92529296875
+              ],
+              [
+                1644.17041015625,
+                2161.844970703125
+              ],
+              [
+                -0.347412109375,
+                2161.36572265625
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 2,
+              "label": "aside_text",
+              "score": 0.5754766464233398,
+              "coordinate": [
+                27,
+                1439,
+                78,
+                1615
+              ],
+              "order": null,
+              "quad": [
+                [
+                  27.632919311523438,
+                  1439.304931640625
+                ],
+                [
+                  78.32620239257812,
+                  1439.305908203125
+                ],
+                [
+                  77.3544692993164,
+                  1614.6610107421875
+                ],
+                [
+                  26.901382446289062,
+                  1614.6846923828125
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.677198588848114,
+              "coordinate": [
+                154,
+                20,
+                269,
+                101
+              ],
+              "order": null,
+              "quad": [
+                [
+                  155.26705932617188,
+                  19.558059692382812
+                ],
+                [
+                  268.6328125,
+                  19.665653228759766
+                ],
+                [
+                  267.777587890625,
+                  101.30181884765625
+                ],
+                [
+                  154.44482421875,
+                  101.14459228515625
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.7754866480827332,
+              "coordinate": [
+                511,
+                15,
+                833,
+                102
+              ],
+              "order": null,
+              "quad": [
+                [
+                  511.29876708984375,
+                  15.380302429199219
+                ],
+                [
+                  832.6153564453125,
+                  15.355388641357422
+                ],
+                [
+                  832.9366455078125,
+                  102.26856231689453
+                ],
+                [
+                  511.45550537109375,
+                  102.10372924804688
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.7331411242485046,
+              "coordinate": [
+                224,
+                115,
+                628,
+                151
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  224.40370178222656,
+                  115.35673522949219
+                ],
+                [
+                  628.0346069335938,
+                  114.57257080078125
+                ],
+                [
+                  628.2440185546875,
+                  149.82876586914062
+                ],
+                [
+                  224.50918579101562,
+                  150.5697784423828
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.318363755941391,
+              "coordinate": [
+                435,
+                114,
+                625,
+                150
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  434.5624694824219,
+                  114.50738525390625
+                ],
+                [
+                  624.3279418945312,
+                  114.2234878540039
+                ],
+                [
+                  624.5479125976562,
+                  150.0343017578125
+                ],
+                [
+                  434.83331298828125,
+                  150.12818908691406
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.791959285736084,
+              "coordinate": [
+                20,
+                160,
+                836,
+                210
+              ],
+              "order": 3,
+              "quad": [
+                [
+                  19.77874755859375,
+                  161.16213989257812
+                ],
+                [
+                  836.17724609375,
+                  160.37753295898438
+                ],
+                [
+                  836.4616088867188,
+                  209.80056762695312
+                ],
+                [
+                  19.910003662109375,
+                  210.34857177734375
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.5212344527244568,
+              "coordinate": [
+                164,
+                189,
+                708,
+                220
+              ],
+              "order": 4,
+              "quad": [
+                [
+                  164.37335205078125,
+                  190.33985900878906
+                ],
+                [
+                  707.6078491210938,
+                  189.45458984375
+                ],
+                [
+                  707.462158203125,
+                  219.491943359375
+                ],
+                [
+                  164.66476440429688,
+                  220.193359375
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.9697356224060059,
+              "coordinate": [
+                873,
+                0,
+                1482,
+                223
+              ],
+              "order": null,
+              "quad": [
+                [
+                  873.3244018554688,
+                  0.37164306640625
+                ],
+                [
+                  1482.4952392578125,
+                  0.33663177490234375
+                ],
+                [
+                  1482.0301513671875,
+                  222.84127807617188
+                ],
+                [
+                  872.60205078125,
+                  223.03350830078125
+                ]
+              ]
+            },
+            {
+              "cls_id": 14,
+              "label": "image",
+              "score": 0.958964467048645,
+              "coordinate": [
+                1492,
+                3,
+                1685,
+                186
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1494.03076171875,
+                  2.6275405883789062
+                ],
+                [
+                  1684.80126953125,
+                  2.5149002075195312
+                ],
+                [
+                  1682.9510498046875,
+                  185.97433471679688
+                ],
+                [
+                  1492.3387451171875,
+                  185.95166015625
+                ]
+              ]
+            },
+            {
+              "cls_id": 24,
+              "label": "vision_footnote",
+              "score": 0.33350566029548645,
+              "coordinate": [
+                1468,
+                190,
+                1670,
+                215
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1467.9151611328125,
+                  190.6974334716797
+                ],
+                [
+                  1669.5621337890625,
+                  190.3856658935547
+                ],
+                [
+                  1669.3594970703125,
+                  214.2572021484375
+                ],
+                [
+                  1467.92578125,
+                  214.56942749023438
+                ]
+              ]
+            },
+            {
+              "cls_id": 7,
+              "label": "figure_title",
+              "score": 0.7117254734039307,
+              "coordinate": [
+                361,
+                246,
+                1299,
+                287
+              ],
+              "order": null,
+              "quad": [
+                [
+                  360.5290222167969,
+                  245.84913635253906
+                ],
+                [
+                  1298.9068603515625,
+                  246.45870971679688
+                ],
+                [
+                  1299.0216064453125,
+                  286.5204162597656
+                ],
+                [
+                  360.5301208496094,
+                  285.9893493652344
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.663348376750946,
+              "coordinate": [
+                3,
+                308,
+                1689,
+                788
+              ],
+              "order": null,
+              "quad": [
+                [
+                  3.21771240234375,
+                  307.548583984375
+                ],
+                [
+                  1688.9105224609375,
+                  310.2942810058594
+                ],
+                [
+                  1688.272705078125,
+                  785.1959838867188
+                ],
+                [
+                  2.9581298828125,
+                  787.875244140625
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.7910388112068176,
+              "coordinate": [
+                10,
+                794,
+                1675,
+                1247
+              ],
+              "order": null,
+              "quad": [
+                [
+                  10.2691650390625,
+                  794.8548583984375
+                ],
+                [
+                  1674.70263671875,
+                  793.5572509765625
+                ],
+                [
+                  1675.342529296875,
+                  1243.4383544921875
+                ],
+                [
+                  10.873291015625,
+                  1246.9713134765625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.838940441608429,
+              "coordinate": [
+                756,
+                2022,
+                904,
+                2047
+              ],
+              "order": 5,
+              "quad": [
+                [
+                  756.010498046875,
+                  2022.6278076171875
+                ],
+                [
+                  904.4319458007812,
+                  2022.4962158203125
+                ],
+                [
+                  904.4066162109375,
+                  2047.0489501953125
+                ],
+                [
+                  755.9805908203125,
+                  2047.1763916015625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.6882146000862122,
+              "coordinate": [
+                0,
+                2053,
+                1646,
+                2162
+              ],
+              "order": 6,
+              "quad": [
+                [
+                  -0.19305419921875,
+                  2052.826416015625
+                ],
+                [
+                  1645.6690673828125,
+                  2052.92529296875
+                ],
+                [
+                  1644.17041015625,
+                  2161.844970703125
+                ],
+                [
+                  -0.347412109375,
+                  2161.36572265625
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            0.33123779296875,
+            0.9996494054794312,
+            0.4521351456642151,
+            -0.001044552423991263,
+            -0.0042945826426148415
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "status": "success",
+  "source_pdf": "CNIN00298A.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/1. Manesar/27.07.2026/China/CNIN00298A.pdf",
+  "country": "China",
+  "page": 3,
+  "dpi": 200,
+  "processing_time_seconds": 11.9,
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/vl18_backend_test_300dpi/_tmp_images/page_003.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1653,
+        "height": 2339,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "paragraph_title",
+            "block_content": "## PACKING LIST",
+            "block_bbox": [
+              36,
+              0,
+              724,
+              104
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_quad": [
+              [
+                41.03900146484375,
+                -2.7033348083496094
+              ],
+              [
+                723.97021484375,
+                9.629898071289062
+              ],
+              [
+                718.6959228515625,
+                104.11099243164062
+              ],
+              [
+                35.534698486328125,
+                89.62017822265625
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Invoice No. CNIN00298A",
+            "block_bbox": [
+              39,
+              145,
+              438,
+              202
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_quad": [
+              [
+                40.51911926269531,
+                144.78561401367188
+              ],
+              [
+                437.82489013671875,
+                153.67173767089844
+              ],
+              [
+                437.7464599609375,
+                201.69834899902344
+              ],
+              [
+                39.29669189453125,
+                192.86959838867188
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "Date & Place 09 Jun 2026\n\nSG",
+            "block_bbox": [
+              44,
+              205,
+              431,
+              299
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_quad": [
+              [
+                44.45924377441406,
+                204.6704864501953
+              ],
+              [
+                430.678955078125,
+                210.04962158203125
+              ],
+              [
+                430.42584228515625,
+                299.2822265625
+              ],
+              [
+                44.451751708984375,
+                293.69000244140625
+              ]
+            ]
+          },
+          {
+            "block_label": "header",
+            "block_content": "Toyota Tsusho Asia Pacific Pte. Ltd.",
+            "block_bbox": [
+              866,
+              10,
+              1229,
+              48
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_quad": [
+              [
+                867.1311645507812,
+                9.568670272827148
+              ],
+              [
+                1229.1488037109375,
+                16.089262008666992
+              ],
+              [
+                1228.1571044921875,
+                47.78350830078125
+              ],
+              [
+                866.2169799804688,
+                41.4731559753418
+              ]
+            ]
+          },
+          {
+            "block_label": "header",
+            "block_content": "6 SHENTON WAY",
+            "block_bbox": [
+              866,
+              49,
+              1047,
+              83
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_quad": [
+              [
+                867.0078735351562,
+                48.84063720703125
+              ],
+              [
+                1047.397705078125,
+                52.04544448852539
+              ],
+              [
+                1046.3870849609375,
+                82.74907684326172
+              ],
+              [
+                865.9801025390625,
+                79.30970001220703
+              ]
+            ]
+          },
+          {
+            "block_label": "header",
+            "block_content": "OUE DOWNTOWN 2, #11-08",
+            "block_bbox": [
+              867,
+              82,
+              1147,
+              120
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_quad": [
+              [
+                867.4979858398438,
+                82.41021728515625
+              ],
+              [
+                1146.709716796875,
+                87.92179870605469
+              ],
+              [
+                1146.3026123046875,
+                120.48153686523438
+              ],
+              [
+                867.1008911132812,
+                114.70109558105469
+              ]
+            ]
+          },
+          {
+            "block_label": "header",
+            "block_content": "Company Registration Number 197501152G",
+            "block_bbox": [
+              865,
+              116,
+              1279,
+              156
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_quad": [
+              [
+                865.9385986328125,
+                115.5379638671875
+              ],
+              [
+                1279.2626953125,
+                121.70597076416016
+              ],
+              [
+                1278.92529296875,
+                155.90383911132812
+              ],
+              [
+                865.4893188476562,
+                149.4713592529297
+              ]
+            ]
+          },
+          {
+            "block_label": "text",
+            "block_content": "TEL: (65)6222-3711 FAX: (65)6222-5674",
+            "block_bbox": [
+              865,
+              185,
+              1255,
+              223
+            ],
+            "block_id": 7,
+            "block_order": 4,
+            "group_id": 7,
+            "block_quad": [
+              [
+                865.2689819335938,
+                185.42567443847656
+              ],
+              [
+                1254.5887451171875,
+                186.29080200195312
+              ],
+              [
+                1254.66162109375,
+                222.63351440429688
+              ],
+              [
+                865.2830810546875,
+                221.7709503173828
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"3\">Consigned To</td><td style='text-align: center; word-wrap: break-word;'>Shipping Mark</td></tr><tr><td colspan=\"3\">Toyota Tsusho India Pvt. Ltd. Adani Logistics Park, Babra Bakipur and Jadula, Revenue Estate of Patti, India 122506 TEL: (91)1242848213</td><td rowspan=\"16\">( CNIN00298 ) India MADE IN China C/N. 1-1</td></tr><tr><td colspan=\"3\">Order No.</td></tr><tr><td colspan=\"3\">USG02379</td></tr><tr><td colspan=\"3\">Shipped In Good Order And Condition Per</td></tr><tr><td colspan=\"3\"></td></tr><tr><td colspan=\"2\">Sailing On Or About</td><td style='text-align: center; word-wrap: break-word;'>Via</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ETD</td><td style='text-align: center; word-wrap: break-word;'>17 Jun 2026</td><td style='text-align: center; word-wrap: break-word;'>Air</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ETA</td><td style='text-align: center; word-wrap: break-word;'>17 Jun 2026</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>From</td><td style='text-align: center; word-wrap: break-word;'>Shanghai, China</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>To</td><td style='text-align: center; word-wrap: break-word;'>Delhi, India</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"3\">Description</td></tr><tr><td colspan=\"2\">1 Pallet</td><td style='text-align: center; word-wrap: break-word;'>92,160 PC</td></tr><tr><td colspan=\"3\">1 PACKAGES</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TOTAL NET WEIGHT:</td><td colspan=\"2\">552.960 KGS</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TOTAL GROSS WEIGHT:</td><td colspan=\"2\">613.000 KGS</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TOTAL M&#x27;MENT:</td><td colspan=\"2\">0.619 M3</td></tr></table>",
+            "block_bbox": [
+              3,
+              394,
+              1653,
+              1734
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_quad": [
+              [
+                3.28173828125,
+                394.35638427734375
+              ],
+              [
+                1656.216064453125,
+                398.58709716796875
+              ],
+              [
+                1656.19970703125,
+                1734.376953125
+              ],
+              [
+                3.27203369140625,
+                1730.922119140625
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Insurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Manager&#x27;s Signature</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Toyota Tsusho Asia Pacific Pte. Ltd.</td></tr></table>",
+            "block_bbox": [
+              827,
+              1913,
+              1649,
+              2339
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_quad": [
+              [
+                842.4570922851562,
+                1916.687744140625
+              ],
+              [
+                1648.75244140625,
+                1913.4805908203125
+              ],
+              [
+                1647.0279541015625,
+                2336.276123046875
+              ],
+              [
+                827.1815185546875,
+                2340.165771484375
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 17,
+              "label": "paragraph_title",
+              "score": 0.6690570116043091,
+              "coordinate": [
+                36,
+                0,
+                724,
+                104
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  41.03900146484375,
+                  -2.7033348083496094
+                ],
+                [
+                  723.97021484375,
+                  9.629898071289062
+                ],
+                [
+                  718.6959228515625,
+                  104.11099243164062
+                ],
+                [
+                  35.534698486328125,
+                  89.62017822265625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.8710731863975525,
+              "coordinate": [
+                39,
+                145,
+                438,
+                202
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  40.51911926269531,
+                  144.78561401367188
+                ],
+                [
+                  437.82489013671875,
+                  153.67173767089844
+                ],
+                [
+                  437.7464599609375,
+                  201.69834899902344
+                ],
+                [
+                  39.29669189453125,
+                  192.86959838867188
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.6002687811851501,
+              "coordinate": [
+                44,
+                205,
+                431,
+                299
+              ],
+              "order": 3,
+              "quad": [
+                [
+                  44.45924377441406,
+                  204.6704864501953
+                ],
+                [
+                  430.678955078125,
+                  210.04962158203125
+                ],
+                [
+                  430.42584228515625,
+                  299.2822265625
+                ],
+                [
+                  44.451751708984375,
+                  293.69000244140625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.49184849858283997,
+              "coordinate": [
+                267,
+                262,
+                317,
+                299
+              ],
+              "order": 4,
+              "quad": [
+                [
+                  266.8673095703125,
+                  262.3524169921875
+                ],
+                [
+                  316.56353759765625,
+                  263.78875732421875
+                ],
+                [
+                  316.29229736328125,
+                  298.8782653808594
+                ],
+                [
+                  266.5423278808594,
+                  297.2947692871094
+                ]
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.4330946207046509,
+              "coordinate": [
+                866,
+                10,
+                1229,
+                48
+              ],
+              "order": null,
+              "quad": [
+                [
+                  867.1311645507812,
+                  9.568670272827148
+                ],
+                [
+                  1229.1488037109375,
+                  16.089262008666992
+                ],
+                [
+                  1228.1571044921875,
+                  47.78350830078125
+                ],
+                [
+                  866.2169799804688,
+                  41.4731559753418
+                ]
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.3724505305290222,
+              "coordinate": [
+                866,
+                49,
+                1047,
+                83
+              ],
+              "order": null,
+              "quad": [
+                [
+                  867.0078735351562,
+                  48.84063720703125
+                ],
+                [
+                  1047.397705078125,
+                  52.04544448852539
+                ],
+                [
+                  1046.3870849609375,
+                  82.74907684326172
+                ],
+                [
+                  865.9801025390625,
+                  79.30970001220703
+                ]
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.39298784732818604,
+              "coordinate": [
+                867,
+                82,
+                1147,
+                120
+              ],
+              "order": null,
+              "quad": [
+                [
+                  867.4979858398438,
+                  82.41021728515625
+                ],
+                [
+                  1146.709716796875,
+                  87.92179870605469
+                ],
+                [
+                  1146.3026123046875,
+                  120.48153686523438
+                ],
+                [
+                  867.1008911132812,
+                  114.70109558105469
+                ]
+              ]
+            },
+            {
+              "cls_id": 12,
+              "label": "header",
+              "score": 0.3072294592857361,
+              "coordinate": [
+                865,
+                116,
+                1279,
+                156
+              ],
+              "order": null,
+              "quad": [
+                [
+                  865.9385986328125,
+                  115.5379638671875
+                ],
+                [
+                  1279.2626953125,
+                  121.70597076416016
+                ],
+                [
+                  1278.92529296875,
+                  155.90383911132812
+                ],
+                [
+                  865.4893188476562,
+                  149.4713592529297
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.38422033190727234,
+              "coordinate": [
+                865,
+                185,
+                1255,
+                223
+              ],
+              "order": 5,
+              "quad": [
+                [
+                  865.2689819335938,
+                  185.42567443847656
+                ],
+                [
+                  1254.5887451171875,
+                  186.29080200195312
+                ],
+                [
+                  1254.66162109375,
+                  222.63351440429688
+                ],
+                [
+                  865.2830810546875,
+                  221.7709503173828
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.398292601108551,
+              "coordinate": [
+                3,
+                394,
+                1653,
+                1734
+              ],
+              "order": null,
+              "quad": [
+                [
+                  3.28173828125,
+                  394.35638427734375
+                ],
+                [
+                  1656.216064453125,
+                  398.58709716796875
+                ],
+                [
+                  1656.19970703125,
+                  1734.376953125
+                ],
+                [
+                  3.27203369140625,
+                  1730.922119140625
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.8585289120674133,
+              "coordinate": [
+                984,
+                1931,
+                1493,
+                2093
+              ],
+              "order": null,
+              "quad": [
+                [
+                  983.5989990234375,
+                  1930.7841796875
+                ],
+                [
+                  1492.5712890625,
+                  1931.04345703125
+                ],
+                [
+                  1492.65869140625,
+                  2093.20751953125
+                ],
+                [
+                  983.63720703125,
+                  2092.84716796875
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.43340492248535156,
+              "coordinate": [
+                827,
+                1913,
+                1649,
+                2339
+              ],
+              "order": null,
+              "quad": [
+                [
+                  842.4570922851562,
+                  1916.687744140625
+                ],
+                [
+                  1648.75244140625,
+                  1913.4805908203125
+                ],
+                [
+                  1647.0279541015625,
+                  2336.276123046875
+                ],
+                [
+                  827.1815185546875,
+                  2340.165771484375
+                ]
+              ]
+            },
+            {
+              "cls_id": 17,
+              "label": "paragraph_title",
+              "score": 0.3044523000717163,
+              "coordinate": [
+                860,
+                2116,
+                1134,
+                2155
+              ],
+              "order": 6,
+              "quad": [
+                [
+                  860.062255859375,
+                  2116.49267578125
+                ],
+                [
+                  1134.0369873046875,
+                  2116.36376953125
+                ],
+                [
+                  1134.00390625,
+                  2154.695556640625
+                ],
+                [
+                  859.960693359375,
+                  2154.740234375
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.3084236979484558,
+              "coordinate": [
+                830,
+                2105,
+                1652,
+                2331
+              ],
+              "order": null,
+              "quad": [
+                [
+                  831.3154296875,
+                  2105.7177734375
+                ],
+                [
+                  1651.912841796875,
+                  2105.279296875
+                ],
+                [
+                  1649.726318359375,
+                  2330.974365234375
+                ],
+                [
+                  830.218505859375,
+                  2331.16650390625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.4055308401584625,
+              "coordinate": [
+                1040,
+                2295,
+                1408,
+                2327
+              ],
+              "order": 7,
+              "quad": [
+                [
+                  1040.05908203125,
+                  2295.0166015625
+                ],
+                [
+                  1407.390380859375,
+                  2294.52880859375
+                ],
+                [
+                  1407.6533203125,
+                  2326.4296875
+                ],
+                [
+                  1040.205078125,
+                  2326.510498046875
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            0.0704345703125,
+            0.9999836683273315,
+            1.0620378255844116,
+            0.001038809074088931,
+            0.000652866845484823
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4155 @@
+{
+  "source_pdf": "bc0c87188ba84630a4a827293ee74f79_INV 26040126 (K3-64-NINTT-0029) ETD 08-Apr-26_TTAP CIF PATLI ICD.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_33/bc0c87188ba84630a4a827293ee74f79_INV 26040126 (K3-64-NINTT-0029) ETD 08-Apr-26_TTAP CIF PATLI ICD.pdf",
+  "ocr_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_33/doc_33_INV 26040126 (K3-64-NINTT-0029) ETD 08-Apr-26_TTAP CIF PATLI ICD",
+  "page_count": 1,
+  "successful_pages": 1,
+  "failed_pages": 0,
+  "pages": [
+    {
+      "page": 1,
+      "status": "success",
+      "processing_time_seconds": 14.28,
+      "dpi": 200,
+      "blocks": [
+        {
+          "block_id": 0,
+          "block_label": "paragraph_title",
+          "block_order": 1,
+          "block_bbox": [
+            0,
+            1,
+            1344,
+            182
+          ],
+          "block_quad": [
+            [
+              0.5198974609375,
+              4.0162353515625
+            ],
+            [
+              1341.76904296875,
+              0.9135589599609375
+            ],
+            [
+              1343.5379638671875,
+              178.51895141601562
+            ],
+            [
+              -2.8863525390625,
+              181.7894744873047
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 0,
+          "raw_content": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD",
+          "text": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 1,
+          "block_label": "text",
+          "block_order": 2,
+          "block_bbox": [
+            1,
+            273,
+            558,
+            458
+          ],
+          "block_quad": [
+            [
+              0.515716552734375,
+              272.68194580078125
+            ],
+            [
+              558.01708984375,
+              272.986083984375
+            ],
+            [
+              558.2742919921875,
+              457.82232666015625
+            ],
+            [
+              0.669586181640625,
+              457.5718688964844
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 1,
+          "raw_content": "TOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN",
+          "text": "TOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 2,
+          "block_label": "table",
+          "block_order": null,
+          "block_bbox": [
+            1,
+            486,
+            1569,
+            822
+          ],
+          "block_quad": [
+            [
+              2.03594970703125,
+              486.24761962890625
+            ],
+            [
+              1569.40869140625,
+              485.76617431640625
+            ],
+            [
+              1569.450439453125,
+              822.3497924804688
+            ],
+            [
+              0.5113525390625,
+              821.9976806640625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 2,
+          "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>From</td><td style='text-align: center; word-wrap: break-word;'>: LAEM CHABANG, THAILAND</td><td colspan=\"2\">INVOICE &amp; PACKING LIST</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>To</td><td style='text-align: center; word-wrap: break-word;'>: GURUGRAM - PATLIICD - INDIA</td><td style='text-align: center; word-wrap: break-word;'>Date</td><td style='text-align: center; word-wrap: break-word;'>: 02-Apr-26</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Vessel</td><td style='text-align: center; word-wrap: break-word;'>: DELPHINUS C 0110W</td><td style='text-align: center; word-wrap: break-word;'>Invoice</td><td style='text-align: center; word-wrap: break-word;'>: 26040126</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ETD</td><td style='text-align: center; word-wrap: break-word;'>: 08-Apr-26</td><td style='text-align: center; word-wrap: break-word;'>BL No.</td><td style='text-align: center; word-wrap: break-word;'>: ONEYBKKG83552600</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Payment</td><td style='text-align: center; word-wrap: break-word;'>: NON COMMERCIAL VALUE</td><td style='text-align: center; word-wrap: break-word;'>EXP Ref no.</td><td style='text-align: center; word-wrap: break-word;'>: K3-64-NINTT-0029</td></tr></table>",
+          "text": "From : LAEM CHABANG, THAILAND INVOICE & PACKING LIST To : GURUGRAM - PATLIICD - INDIA Date : 02-Apr-26 Vessel : DELPHINUS C 0110W Invoice : 26040126 ETD : 08-Apr-26 BL No. : ONEYBKKG83552600 Payment : NON COMMERCIAL VALUE EXP Ref no. : K3-64-NINTT-0029",
+          "tables": [
+            {
+              "page": 1,
+              "table_index": 0,
+              "rows": [
+                [
+                  {
+                    "text": "From",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": LAEM CHABANG, THAILAND",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "INVOICE & PACKING LIST",
+                    "attributes": {
+                      "colspan": "2"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "To",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": GURUGRAM - PATLIICD - INDIA",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Date",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 02-Apr-26",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Vessel",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": DELPHINUS C 0110W",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Invoice",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 26040126",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "ETD",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 08-Apr-26",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "BL No.",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": ONEYBKKG83552600",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Payment",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": NON COMMERCIAL VALUE",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "EXP Ref no.",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": K3-64-NINTT-0029",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ]
+              ],
+              "grid": [
+                [
+                  {
+                    "text": "From",
+                    "source_row": 0,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": LAEM CHABANG, THAILAND",
+                    "source_row": 0,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "INVOICE & PACKING LIST",
+                    "source_row": 0,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": "INVOICE & PACKING LIST",
+                    "source_row": 0,
+                    "source_column": 2,
+                    "merged": true
+                  }
+                ],
+                [
+                  {
+                    "text": "To",
+                    "source_row": 1,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": GURUGRAM - PATLIICD - INDIA",
+                    "source_row": 1,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "Date",
+                    "source_row": 1,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 02-Apr-26",
+                    "source_row": 1,
+                    "source_column": 3,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Vessel",
+                    "source_row": 2,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": DELPHINUS C 0110W",
+                    "source_row": 2,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "Invoice",
+                    "source_row": 2,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 26040126",
+                    "source_row": 2,
+                    "source_column": 3,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "ETD",
+                    "source_row": 3,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 08-Apr-26",
+                    "source_row": 3,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "BL No.",
+                    "source_row": 3,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": ": ONEYBKKG83552600",
+                    "source_row": 3,
+                    "source_column": 3,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Payment",
+                    "source_row": 4,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": NON COMMERCIAL VALUE",
+                    "source_row": 4,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "EXP Ref no.",
+                    "source_row": 4,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": ": K3-64-NINTT-0029",
+                    "source_row": 4,
+                    "source_column": 3,
+                    "merged": false
+                  }
+                ]
+              ],
+              "header_row": null,
+              "column_mapping": {},
+              "item_rows": [],
+              "parse_status": "rows_only",
+              "block_id": 2,
+              "block_label": "table",
+              "result_index": 0
+            }
+          ],
+          "image_refs": []
+        },
+        {
+          "block_id": 3,
+          "block_label": "table",
+          "block_order": null,
+          "block_bbox": [
+            1,
+            856,
+            1570,
+            1112
+          ],
+          "block_quad": [
+            [
+              1.69866943359375,
+              857.576171875
+            ],
+            [
+              1570.322021484375,
+              855.849609375
+            ],
+            [
+              1570.38720703125,
+              1109.6812744140625
+            ],
+            [
+              1.43536376953125,
+              1111.837158203125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 3,
+          "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>TTC P/N</td><td style='text-align: center; word-wrap: break-word;'>Description</td><td style='text-align: center; word-wrap: break-word;'>Quantity</td><td style='text-align: center; word-wrap: break-word;'>UOM</td><td style='text-align: center; word-wrap: break-word;'>Currency</td><td style='text-align: center; word-wrap: break-word;'>Unit Price (USD)</td><td style='text-align: center; word-wrap: break-word;'>Amount (USD)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>CIF</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TG2241002950</td><td style='text-align: center; word-wrap: break-word;'>COOLER ASSY OIL</td><td style='text-align: center; word-wrap: break-word;'>36</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'>8.415</td><td style='text-align: center; word-wrap: break-word;'>302.94</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GRAND TOTAL</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>36</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>302.94</td></tr></table>",
+          "text": "TTC P/N Description Quantity UOM Currency Unit Price (USD) Amount (USD) CIF TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94 GRAND TOTAL 36 PCS USD 302.94",
+          "tables": [
+            {
+              "page": 1,
+              "table_index": 1,
+              "rows": [
+                [
+                  {
+                    "text": "TTC P/N",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Description",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Quantity",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "UOM",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Currency",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Unit Price (USD)",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "Amount (USD)",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "CIF",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "TG2241002950",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "COOLER ASSY OIL",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "36",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "PCS",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "USD",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "8.415",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "302.94",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "GRAND TOTAL",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "36",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "PCS",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "USD",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "302.94",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ]
+              ],
+              "grid": [
+                [
+                  {
+                    "text": "TTC P/N",
+                    "source_row": 0,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "Description",
+                    "source_row": 0,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "Quantity",
+                    "source_row": 0,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": "UOM",
+                    "source_row": 0,
+                    "source_column": 3,
+                    "merged": false
+                  },
+                  {
+                    "text": "Currency",
+                    "source_row": 0,
+                    "source_column": 4,
+                    "merged": false
+                  },
+                  {
+                    "text": "Unit Price (USD)",
+                    "source_row": 0,
+                    "source_column": 5,
+                    "merged": false
+                  },
+                  {
+                    "text": "Amount (USD)",
+                    "source_row": 0,
+                    "source_column": 6,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 3,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 4,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 1,
+                    "source_column": 5,
+                    "merged": false
+                  },
+                  {
+                    "text": "CIF",
+                    "source_row": 1,
+                    "source_column": 6,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "TG2241002950",
+                    "source_row": 2,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "COOLER ASSY OIL",
+                    "source_row": 2,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "36",
+                    "source_row": 2,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": "PCS",
+                    "source_row": 2,
+                    "source_column": 3,
+                    "merged": false
+                  },
+                  {
+                    "text": "USD",
+                    "source_row": 2,
+                    "source_column": 4,
+                    "merged": false
+                  },
+                  {
+                    "text": "8.415",
+                    "source_row": 2,
+                    "source_column": 5,
+                    "merged": false
+                  },
+                  {
+                    "text": "302.94",
+                    "source_row": 2,
+                    "source_column": 6,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "GRAND TOTAL",
+                    "source_row": 3,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 3,
+                    "source_column": 1,
+                    "merged": false
+                  },
+                  {
+                    "text": "36",
+                    "source_row": 3,
+                    "source_column": 2,
+                    "merged": false
+                  },
+                  {
+                    "text": "PCS",
+                    "source_row": 3,
+                    "source_column": 3,
+                    "merged": false
+                  },
+                  {
+                    "text": "USD",
+                    "source_row": 3,
+                    "source_column": 4,
+                    "merged": false
+                  },
+                  {
+                    "text": "",
+                    "source_row": 3,
+                    "source_column": 5,
+                    "merged": false
+                  },
+                  {
+                    "text": "302.94",
+                    "source_row": 3,
+                    "source_column": 6,
+                    "merged": false
+                  }
+                ]
+              ],
+              "header_row": 0,
+              "column_mapping": {
+                "description": 1,
+                "quantity": 2,
+                "uom": 3,
+                "unit_price": 5,
+                "amount": 6,
+                "currency": 4
+              },
+              "item_rows": [
+                {
+                  "page": 1,
+                  "table_index": 1,
+                  "row_index": 1,
+                  "row_type": "other",
+                  "values": {
+                    "description": "",
+                    "quantity": "",
+                    "uom": "",
+                    "unit_price": "",
+                    "amount": "CIF",
+                    "currency": ""
+                  },
+                  "missing_fields": [
+                    "description",
+                    "quantity",
+                    "uom",
+                    "unit_price",
+                    "currency"
+                  ],
+                  "source_text": "CIF"
+                },
+                {
+                  "page": 1,
+                  "table_index": 1,
+                  "row_index": 2,
+                  "row_type": "item",
+                  "values": {
+                    "description": "COOLER ASSY OIL",
+                    "quantity": "36",
+                    "uom": "PCS",
+                    "unit_price": "8.415",
+                    "amount": "302.94",
+                    "currency": "USD"
+                  },
+                  "missing_fields": [],
+                  "source_text": "TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94"
+                },
+                {
+                  "page": 1,
+                  "table_index": 1,
+                  "row_index": 3,
+                  "row_type": "total",
+                  "values": {
+                    "description": "",
+                    "quantity": "36",
+                    "uom": "PCS",
+                    "unit_price": "",
+                    "amount": "302.94",
+                    "currency": "USD"
+                  },
+                  "missing_fields": [
+                    "description",
+                    "unit_price"
+                  ],
+                  "source_text": "GRAND TOTAL  36 PCS USD  302.94"
+                }
+              ],
+              "parse_status": "structured",
+              "block_id": 3,
+              "block_label": "table",
+              "result_index": 0
+            }
+          ],
+          "image_refs": []
+        },
+        {
+          "block_id": 4,
+          "block_label": "table",
+          "block_order": null,
+          "block_bbox": [
+            1,
+            1224,
+            539,
+            1343
+          ],
+          "block_quad": [
+            [
+              0.902618408203125,
+              1223.6041259765625
+            ],
+            [
+              538.9710693359375,
+              1223.5238037109375
+            ],
+            [
+              538.8587646484375,
+              1342.78076171875
+            ],
+            [
+              0.705902099609375,
+              1342.8507080078125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 4,
+          "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Total net weight</td><td style='text-align: center; word-wrap: break-word;'>: 4.680 Kgs.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total gross weight</td><td style='text-align: center; word-wrap: break-word;'>: 5.490 Kgs.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total measurement</td><td style='text-align: center; word-wrap: break-word;'>: 0.0200 M3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total</td><td style='text-align: center; word-wrap: break-word;'>1 BOX</td></tr></table>",
+          "text": "Total net weight : 4.680 Kgs. Total gross weight : 5.490 Kgs. Total measurement : 0.0200 M3 Total 1 BOX",
+          "tables": [
+            {
+              "page": 1,
+              "table_index": 2,
+              "rows": [
+                [
+                  {
+                    "text": "Total net weight",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 4.680 Kgs.",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Total gross weight",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 5.490 Kgs.",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Total measurement",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": ": 0.0200 M3",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "text": "Total",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  },
+                  {
+                    "text": "1 BOX",
+                    "attributes": {
+                      "style": "text-align: center; word-wrap: break-word;"
+                    }
+                  }
+                ]
+              ],
+              "grid": [
+                [
+                  {
+                    "text": "Total net weight",
+                    "source_row": 0,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 4.680 Kgs.",
+                    "source_row": 0,
+                    "source_column": 1,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Total gross weight",
+                    "source_row": 1,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 5.490 Kgs.",
+                    "source_row": 1,
+                    "source_column": 1,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Total measurement",
+                    "source_row": 2,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": ": 0.0200 M3",
+                    "source_row": 2,
+                    "source_column": 1,
+                    "merged": false
+                  }
+                ],
+                [
+                  {
+                    "text": "Total",
+                    "source_row": 3,
+                    "source_column": 0,
+                    "merged": false
+                  },
+                  {
+                    "text": "1 BOX",
+                    "source_row": 3,
+                    "source_column": 1,
+                    "merged": false
+                  }
+                ]
+              ],
+              "header_row": null,
+              "column_mapping": {},
+              "item_rows": [],
+              "parse_status": "rows_only",
+              "block_id": 4,
+              "block_label": "table",
+              "result_index": 0
+            }
+          ],
+          "image_refs": []
+        },
+        {
+          "block_id": 5,
+          "block_label": "text",
+          "block_order": 3,
+          "block_bbox": [
+            0,
+            1369,
+            332,
+            1426
+          ],
+          "block_quad": [
+            [
+              0.1256866455078125,
+              1369.49853515625
+            ],
+            [
+              331.5158386230469,
+              1369.32763671875
+            ],
+            [
+              331.4632568359375,
+              1425.8526611328125
+            ],
+            [
+              0.1897735595703125,
+              1425.8343505859375
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 5,
+          "raw_content": "COUNTRY OF ORIGIN: THAILAND\n\n\" FREIGHT PREPAID AT TTTC \"",
+          "text": "COUNTRY OF ORIGIN: THAILAND \" FREIGHT PREPAID AT TTTC \"",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 6,
+          "block_label": "text",
+          "block_order": 4,
+          "block_bbox": [
+            1,
+            1451,
+            207,
+            1611
+          ],
+          "block_quad": [
+            [
+              0.7562103271484375,
+              1450.8446044921875
+            ],
+            [
+              206.661376953125,
+              1450.5789794921875
+            ],
+            [
+              206.35406494140625,
+              1610.7977294921875
+            ],
+            [
+              1.2407073974609375,
+              1611.1640625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 6,
+          "raw_content": "Shipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004",
+          "text": "Shipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 7,
+          "block_label": "text",
+          "block_order": 5,
+          "block_bbox": [
+            1095,
+            1581,
+            1450,
+            1662
+          ],
+          "block_quad": [
+            [
+              1095.087158203125,
+              1581.31689453125
+            ],
+            [
+              1450.191162109375,
+              1581.46826171875
+            ],
+            [
+              1450.25732421875,
+              1662.438232421875
+            ],
+            [
+              1095.041748046875,
+              1662.2811279296875
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 7,
+          "raw_content": "Insurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd",
+          "text": "Insurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 8,
+          "block_label": "text",
+          "block_order": 6,
+          "block_bbox": [
+            1149,
+            1702,
+            1545,
+            1729
+          ],
+          "block_quad": [
+            [
+              1149.3834228515625,
+              1701.7484130859375
+            ],
+            [
+              1545.4949951171875,
+              1701.7332763671875
+            ],
+            [
+              1545.491455078125,
+              1729.1048583984375
+            ],
+            [
+              1149.3896484375,
+              1729.0689697265625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 8,
+          "raw_content": "TOYOTA TSUSHO ASIA PACIFIC PTE. LTD.",
+          "text": "TOYOTA TSUSHO ASIA PACIFIC PTE. LTD.",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 9,
+          "block_label": "text",
+          "block_order": 7,
+          "block_bbox": [
+            1282,
+            1802,
+            1340,
+            1867
+          ],
+          "block_quad": [
+            [
+              1282.3531494140625,
+              1802.207763671875
+            ],
+            [
+              1339.5826416015625,
+              1802.414306640625
+            ],
+            [
+              1339.5794677734375,
+              1867.2816162109375
+            ],
+            [
+              1282.3125,
+              1867.186767578125
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 9,
+          "raw_content": "In",
+          "text": "In",
+          "tables": [],
+          "image_refs": []
+        },
+        {
+          "block_id": 10,
+          "block_label": "footer",
+          "block_order": null,
+          "block_bbox": [
+            522,
+            1951,
+            1040,
+            2031
+          ],
+          "block_quad": [
+            [
+              522.3001708984375,
+              1951.20361328125
+            ],
+            [
+              1040.11865234375,
+              1951.307861328125
+            ],
+            [
+              1040.2056884765625,
+              2031.059326171875
+            ],
+            [
+              522.315185546875,
+              2031.0416259765625
+            ]
+          ],
+          "result_index": 0,
+          "block_index": 10,
+          "raw_content": "6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809\nMain Line : +65 6222-3711, Fax : +65 6293-3680\nCOMPANY REGISTRATION NUMBER: 197501152G",
+          "text": "6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809 Main Line : +65 6222-3711, Fax : +65 6293-3680 COMPANY REGISTRATION NUMBER: 197501152G",
+          "tables": [],
+          "image_refs": []
+        }
+      ],
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 0,
+          "rows": [
+            [
+              {
+                "text": "From",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": LAEM CHABANG, THAILAND",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "attributes": {
+                  "colspan": "2"
+                }
+              }
+            ],
+            [
+              {
+                "text": "To",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": GURUGRAM - PATLIICD - INDIA",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Date",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 02-Apr-26",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Vessel",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": DELPHINUS C 0110W",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Invoice",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 26040126",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "ETD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 08-Apr-26",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "BL No.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": ONEYBKKG83552600",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Payment",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": NON COMMERCIAL VALUE",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "EXP Ref no.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": K3-64-NINTT-0029",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "From",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": LAEM CHABANG, THAILAND",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": true
+              }
+            ],
+            [
+              {
+                "text": "To",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": GURUGRAM - PATLIICD - INDIA",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Date",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": 02-Apr-26",
+                "source_row": 1,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Vessel",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": DELPHINUS C 0110W",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Invoice",
+                "source_row": 2,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": 26040126",
+                "source_row": 2,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "ETD",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 08-Apr-26",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "BL No.",
+                "source_row": 3,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": ONEYBKKG83552600",
+                "source_row": 3,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Payment",
+                "source_row": 4,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": NON COMMERCIAL VALUE",
+                "source_row": 4,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "EXP Ref no.",
+                "source_row": 4,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": K3-64-NINTT-0029",
+                "source_row": 4,
+                "source_column": 3,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 2,
+          "block_label": "table",
+          "result_index": 0
+        },
+        {
+          "page": 1,
+          "table_index": 1,
+          "rows": [
+            [
+              {
+                "text": "TTC P/N",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Description",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Quantity",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "UOM",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Currency",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Unit Price (USD)",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Amount (USD)",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "CIF",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "TG2241002950",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "COOLER ASSY OIL",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "36",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "PCS",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "USD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "8.415",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "302.94",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "GRAND TOTAL",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "36",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "PCS",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "USD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "302.94",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "TTC P/N",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Description",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Quantity",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "UOM",
+                "source_row": 0,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "Currency",
+                "source_row": 0,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "Unit Price (USD)",
+                "source_row": 0,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "Amount (USD)",
+                "source_row": 0,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "CIF",
+                "source_row": 1,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "TG2241002950",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "COOLER ASSY OIL",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "36",
+                "source_row": 2,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "PCS",
+                "source_row": 2,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "USD",
+                "source_row": 2,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "8.415",
+                "source_row": 2,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "302.94",
+                "source_row": 2,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "GRAND TOTAL",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "36",
+                "source_row": 3,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "PCS",
+                "source_row": 3,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "USD",
+                "source_row": 3,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 3,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "302.94",
+                "source_row": 3,
+                "source_column": 6,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": 0,
+          "column_mapping": {
+            "description": 1,
+            "quantity": 2,
+            "uom": 3,
+            "unit_price": 5,
+            "amount": 6,
+            "currency": 4
+          },
+          "item_rows": [
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 1,
+              "row_type": "other",
+              "values": {
+                "description": "",
+                "quantity": "",
+                "uom": "",
+                "unit_price": "",
+                "amount": "CIF",
+                "currency": ""
+              },
+              "missing_fields": [
+                "description",
+                "quantity",
+                "uom",
+                "unit_price",
+                "currency"
+              ],
+              "source_text": "CIF"
+            },
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 2,
+              "row_type": "item",
+              "values": {
+                "description": "COOLER ASSY OIL",
+                "quantity": "36",
+                "uom": "PCS",
+                "unit_price": "8.415",
+                "amount": "302.94",
+                "currency": "USD"
+              },
+              "missing_fields": [],
+              "source_text": "TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94"
+            },
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 3,
+              "row_type": "total",
+              "values": {
+                "description": "",
+                "quantity": "36",
+                "uom": "PCS",
+                "unit_price": "",
+                "amount": "302.94",
+                "currency": "USD"
+              },
+              "missing_fields": [
+                "description",
+                "unit_price"
+              ],
+              "source_text": "GRAND TOTAL  36 PCS USD  302.94"
+            }
+          ],
+          "parse_status": "structured",
+          "block_id": 3,
+          "block_label": "table",
+          "result_index": 0
+        },
+        {
+          "page": 1,
+          "table_index": 2,
+          "rows": [
+            [
+              {
+                "text": "Total net weight",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 4.680 Kgs.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total gross weight",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 5.490 Kgs.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total measurement",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 0.0200 M3",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "1 BOX",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "Total net weight",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 4.680 Kgs.",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total gross weight",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 5.490 Kgs.",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total measurement",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 0.0200 M3",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "1 BOX",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 4,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "images": [],
+      "complete_text": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD\nTOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN\nFrom : LAEM CHABANG, THAILAND INVOICE & PACKING LIST To : GURUGRAM - PATLIICD - INDIA Date : 02-Apr-26 Vessel : DELPHINUS C 0110W Invoice : 26040126 ETD : 08-Apr-26 BL No. : ONEYBKKG83552600 Payment : NON COMMERCIAL VALUE EXP Ref no. : K3-64-NINTT-0029\nTTC P/N Description Quantity UOM Currency Unit Price (USD) Amount (USD) CIF TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94 GRAND TOTAL 36 PCS USD 302.94\nTotal net weight : 4.680 Kgs. Total gross weight : 5.490 Kgs. Total measurement : 0.0200 M3 Total 1 BOX\nCOUNTRY OF ORIGIN: THAILAND \" FREIGHT PREPAID AT TTTC \"\nShipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004\nInsurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd\nTOYOTA TSUSHO ASIA PACIFIC PTE. LTD.\nIn\n6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809 Main Line : +65 6222-3711, Fax : +65 6293-3680 COMPANY REGISTRATION NUMBER: 197501152G",
+      "error": "",
+      "source_json": "page_001.json"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": 0,
+      "block_label": "paragraph_title",
+      "block_order": 1,
+      "block_bbox": [
+        0,
+        1,
+        1344,
+        182
+      ],
+      "block_quad": [
+        [
+          0.5198974609375,
+          4.0162353515625
+        ],
+        [
+          1341.76904296875,
+          0.9135589599609375
+        ],
+        [
+          1343.5379638671875,
+          178.51895141601562
+        ],
+        [
+          -2.8863525390625,
+          181.7894744873047
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 0,
+      "raw_content": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD",
+      "text": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 1,
+      "block_label": "text",
+      "block_order": 2,
+      "block_bbox": [
+        1,
+        273,
+        558,
+        458
+      ],
+      "block_quad": [
+        [
+          0.515716552734375,
+          272.68194580078125
+        ],
+        [
+          558.01708984375,
+          272.986083984375
+        ],
+        [
+          558.2742919921875,
+          457.82232666015625
+        ],
+        [
+          0.669586181640625,
+          457.5718688964844
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 1,
+      "raw_content": "TOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN",
+      "text": "TOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 2,
+      "block_label": "table",
+      "block_order": null,
+      "block_bbox": [
+        1,
+        486,
+        1569,
+        822
+      ],
+      "block_quad": [
+        [
+          2.03594970703125,
+          486.24761962890625
+        ],
+        [
+          1569.40869140625,
+          485.76617431640625
+        ],
+        [
+          1569.450439453125,
+          822.3497924804688
+        ],
+        [
+          0.5113525390625,
+          821.9976806640625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 2,
+      "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>From</td><td style='text-align: center; word-wrap: break-word;'>: LAEM CHABANG, THAILAND</td><td colspan=\"2\">INVOICE &amp; PACKING LIST</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>To</td><td style='text-align: center; word-wrap: break-word;'>: GURUGRAM - PATLIICD - INDIA</td><td style='text-align: center; word-wrap: break-word;'>Date</td><td style='text-align: center; word-wrap: break-word;'>: 02-Apr-26</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Vessel</td><td style='text-align: center; word-wrap: break-word;'>: DELPHINUS C 0110W</td><td style='text-align: center; word-wrap: break-word;'>Invoice</td><td style='text-align: center; word-wrap: break-word;'>: 26040126</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ETD</td><td style='text-align: center; word-wrap: break-word;'>: 08-Apr-26</td><td style='text-align: center; word-wrap: break-word;'>BL No.</td><td style='text-align: center; word-wrap: break-word;'>: ONEYBKKG83552600</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Payment</td><td style='text-align: center; word-wrap: break-word;'>: NON COMMERCIAL VALUE</td><td style='text-align: center; word-wrap: break-word;'>EXP Ref no.</td><td style='text-align: center; word-wrap: break-word;'>: K3-64-NINTT-0029</td></tr></table>",
+      "text": "From : LAEM CHABANG, THAILAND INVOICE & PACKING LIST To : GURUGRAM - PATLIICD - INDIA Date : 02-Apr-26 Vessel : DELPHINUS C 0110W Invoice : 26040126 ETD : 08-Apr-26 BL No. : ONEYBKKG83552600 Payment : NON COMMERCIAL VALUE EXP Ref no. : K3-64-NINTT-0029",
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 0,
+          "rows": [
+            [
+              {
+                "text": "From",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": LAEM CHABANG, THAILAND",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "attributes": {
+                  "colspan": "2"
+                }
+              }
+            ],
+            [
+              {
+                "text": "To",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": GURUGRAM - PATLIICD - INDIA",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Date",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 02-Apr-26",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Vessel",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": DELPHINUS C 0110W",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Invoice",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 26040126",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "ETD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 08-Apr-26",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "BL No.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": ONEYBKKG83552600",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Payment",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": NON COMMERCIAL VALUE",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "EXP Ref no.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": K3-64-NINTT-0029",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "From",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": LAEM CHABANG, THAILAND",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "INVOICE & PACKING LIST",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": true
+              }
+            ],
+            [
+              {
+                "text": "To",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": GURUGRAM - PATLIICD - INDIA",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Date",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": 02-Apr-26",
+                "source_row": 1,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Vessel",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": DELPHINUS C 0110W",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Invoice",
+                "source_row": 2,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": 26040126",
+                "source_row": 2,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "ETD",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 08-Apr-26",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "BL No.",
+                "source_row": 3,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": ONEYBKKG83552600",
+                "source_row": 3,
+                "source_column": 3,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Payment",
+                "source_row": 4,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": NON COMMERCIAL VALUE",
+                "source_row": 4,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "EXP Ref no.",
+                "source_row": 4,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": ": K3-64-NINTT-0029",
+                "source_row": 4,
+                "source_column": 3,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 2,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "image_refs": []
+    },
+    {
+      "block_id": 3,
+      "block_label": "table",
+      "block_order": null,
+      "block_bbox": [
+        1,
+        856,
+        1570,
+        1112
+      ],
+      "block_quad": [
+        [
+          1.69866943359375,
+          857.576171875
+        ],
+        [
+          1570.322021484375,
+          855.849609375
+        ],
+        [
+          1570.38720703125,
+          1109.6812744140625
+        ],
+        [
+          1.43536376953125,
+          1111.837158203125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 3,
+      "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>TTC P/N</td><td style='text-align: center; word-wrap: break-word;'>Description</td><td style='text-align: center; word-wrap: break-word;'>Quantity</td><td style='text-align: center; word-wrap: break-word;'>UOM</td><td style='text-align: center; word-wrap: break-word;'>Currency</td><td style='text-align: center; word-wrap: break-word;'>Unit Price (USD)</td><td style='text-align: center; word-wrap: break-word;'>Amount (USD)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>CIF</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TG2241002950</td><td style='text-align: center; word-wrap: break-word;'>COOLER ASSY OIL</td><td style='text-align: center; word-wrap: break-word;'>36</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'>8.415</td><td style='text-align: center; word-wrap: break-word;'>302.94</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GRAND TOTAL</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>36</td><td style='text-align: center; word-wrap: break-word;'>PCS</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>302.94</td></tr></table>",
+      "text": "TTC P/N Description Quantity UOM Currency Unit Price (USD) Amount (USD) CIF TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94 GRAND TOTAL 36 PCS USD 302.94",
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 1,
+          "rows": [
+            [
+              {
+                "text": "TTC P/N",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Description",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Quantity",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "UOM",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Currency",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Unit Price (USD)",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "Amount (USD)",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "CIF",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "TG2241002950",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "COOLER ASSY OIL",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "36",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "PCS",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "USD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "8.415",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "302.94",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "GRAND TOTAL",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "36",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "PCS",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "USD",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "302.94",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "TTC P/N",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "Description",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "Quantity",
+                "source_row": 0,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "UOM",
+                "source_row": 0,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "Currency",
+                "source_row": 0,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "Unit Price (USD)",
+                "source_row": 0,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "Amount (USD)",
+                "source_row": 0,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 1,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "CIF",
+                "source_row": 1,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "TG2241002950",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "COOLER ASSY OIL",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "36",
+                "source_row": 2,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "PCS",
+                "source_row": 2,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "USD",
+                "source_row": 2,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "8.415",
+                "source_row": 2,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "302.94",
+                "source_row": 2,
+                "source_column": 6,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "GRAND TOTAL",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              },
+              {
+                "text": "36",
+                "source_row": 3,
+                "source_column": 2,
+                "merged": false
+              },
+              {
+                "text": "PCS",
+                "source_row": 3,
+                "source_column": 3,
+                "merged": false
+              },
+              {
+                "text": "USD",
+                "source_row": 3,
+                "source_column": 4,
+                "merged": false
+              },
+              {
+                "text": "",
+                "source_row": 3,
+                "source_column": 5,
+                "merged": false
+              },
+              {
+                "text": "302.94",
+                "source_row": 3,
+                "source_column": 6,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": 0,
+          "column_mapping": {
+            "description": 1,
+            "quantity": 2,
+            "uom": 3,
+            "unit_price": 5,
+            "amount": 6,
+            "currency": 4
+          },
+          "item_rows": [
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 1,
+              "row_type": "other",
+              "values": {
+                "description": "",
+                "quantity": "",
+                "uom": "",
+                "unit_price": "",
+                "amount": "CIF",
+                "currency": ""
+              },
+              "missing_fields": [
+                "description",
+                "quantity",
+                "uom",
+                "unit_price",
+                "currency"
+              ],
+              "source_text": "CIF"
+            },
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 2,
+              "row_type": "item",
+              "values": {
+                "description": "COOLER ASSY OIL",
+                "quantity": "36",
+                "uom": "PCS",
+                "unit_price": "8.415",
+                "amount": "302.94",
+                "currency": "USD"
+              },
+              "missing_fields": [],
+              "source_text": "TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94"
+            },
+            {
+              "page": 1,
+              "table_index": 1,
+              "row_index": 3,
+              "row_type": "total",
+              "values": {
+                "description": "",
+                "quantity": "36",
+                "uom": "PCS",
+                "unit_price": "",
+                "amount": "302.94",
+                "currency": "USD"
+              },
+              "missing_fields": [
+                "description",
+                "unit_price"
+              ],
+              "source_text": "GRAND TOTAL  36 PCS USD  302.94"
+            }
+          ],
+          "parse_status": "structured",
+          "block_id": 3,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "image_refs": []
+    },
+    {
+      "block_id": 4,
+      "block_label": "table",
+      "block_order": null,
+      "block_bbox": [
+        1,
+        1224,
+        539,
+        1343
+      ],
+      "block_quad": [
+        [
+          0.902618408203125,
+          1223.6041259765625
+        ],
+        [
+          538.9710693359375,
+          1223.5238037109375
+        ],
+        [
+          538.8587646484375,
+          1342.78076171875
+        ],
+        [
+          0.705902099609375,
+          1342.8507080078125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 4,
+      "raw_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Total net weight</td><td style='text-align: center; word-wrap: break-word;'>: 4.680 Kgs.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total gross weight</td><td style='text-align: center; word-wrap: break-word;'>: 5.490 Kgs.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total measurement</td><td style='text-align: center; word-wrap: break-word;'>: 0.0200 M3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total</td><td style='text-align: center; word-wrap: break-word;'>1 BOX</td></tr></table>",
+      "text": "Total net weight : 4.680 Kgs. Total gross weight : 5.490 Kgs. Total measurement : 0.0200 M3 Total 1 BOX",
+      "tables": [
+        {
+          "page": 1,
+          "table_index": 2,
+          "rows": [
+            [
+              {
+                "text": "Total net weight",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 4.680 Kgs.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total gross weight",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 5.490 Kgs.",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total measurement",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": ": 0.0200 M3",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ],
+            [
+              {
+                "text": "Total",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              },
+              {
+                "text": "1 BOX",
+                "attributes": {
+                  "style": "text-align: center; word-wrap: break-word;"
+                }
+              }
+            ]
+          ],
+          "grid": [
+            [
+              {
+                "text": "Total net weight",
+                "source_row": 0,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 4.680 Kgs.",
+                "source_row": 0,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total gross weight",
+                "source_row": 1,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 5.490 Kgs.",
+                "source_row": 1,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total measurement",
+                "source_row": 2,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": ": 0.0200 M3",
+                "source_row": 2,
+                "source_column": 1,
+                "merged": false
+              }
+            ],
+            [
+              {
+                "text": "Total",
+                "source_row": 3,
+                "source_column": 0,
+                "merged": false
+              },
+              {
+                "text": "1 BOX",
+                "source_row": 3,
+                "source_column": 1,
+                "merged": false
+              }
+            ]
+          ],
+          "header_row": null,
+          "column_mapping": {},
+          "item_rows": [],
+          "parse_status": "rows_only",
+          "block_id": 4,
+          "block_label": "table",
+          "result_index": 0
+        }
+      ],
+      "image_refs": []
+    },
+    {
+      "block_id": 5,
+      "block_label": "text",
+      "block_order": 3,
+      "block_bbox": [
+        0,
+        1369,
+        332,
+        1426
+      ],
+      "block_quad": [
+        [
+          0.1256866455078125,
+          1369.49853515625
+        ],
+        [
+          331.5158386230469,
+          1369.32763671875
+        ],
+        [
+          331.4632568359375,
+          1425.8526611328125
+        ],
+        [
+          0.1897735595703125,
+          1425.8343505859375
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 5,
+      "raw_content": "COUNTRY OF ORIGIN: THAILAND\n\n\" FREIGHT PREPAID AT TTTC \"",
+      "text": "COUNTRY OF ORIGIN: THAILAND \" FREIGHT PREPAID AT TTTC \"",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 6,
+      "block_label": "text",
+      "block_order": 4,
+      "block_bbox": [
+        1,
+        1451,
+        207,
+        1611
+      ],
+      "block_quad": [
+        [
+          0.7562103271484375,
+          1450.8446044921875
+        ],
+        [
+          206.661376953125,
+          1450.5789794921875
+        ],
+        [
+          206.35406494140625,
+          1610.7977294921875
+        ],
+        [
+          1.2407073974609375,
+          1611.1640625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 6,
+      "raw_content": "Shipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004",
+      "text": "Shipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 7,
+      "block_label": "text",
+      "block_order": 5,
+      "block_bbox": [
+        1095,
+        1581,
+        1450,
+        1662
+      ],
+      "block_quad": [
+        [
+          1095.087158203125,
+          1581.31689453125
+        ],
+        [
+          1450.191162109375,
+          1581.46826171875
+        ],
+        [
+          1450.25732421875,
+          1662.438232421875
+        ],
+        [
+          1095.041748046875,
+          1662.2811279296875
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 7,
+      "raw_content": "Insurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd",
+      "text": "Insurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 8,
+      "block_label": "text",
+      "block_order": 6,
+      "block_bbox": [
+        1149,
+        1702,
+        1545,
+        1729
+      ],
+      "block_quad": [
+        [
+          1149.3834228515625,
+          1701.7484130859375
+        ],
+        [
+          1545.4949951171875,
+          1701.7332763671875
+        ],
+        [
+          1545.491455078125,
+          1729.1048583984375
+        ],
+        [
+          1149.3896484375,
+          1729.0689697265625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 8,
+      "raw_content": "TOYOTA TSUSHO ASIA PACIFIC PTE. LTD.",
+      "text": "TOYOTA TSUSHO ASIA PACIFIC PTE. LTD.",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 9,
+      "block_label": "text",
+      "block_order": 7,
+      "block_bbox": [
+        1282,
+        1802,
+        1340,
+        1867
+      ],
+      "block_quad": [
+        [
+          1282.3531494140625,
+          1802.207763671875
+        ],
+        [
+          1339.5826416015625,
+          1802.414306640625
+        ],
+        [
+          1339.5794677734375,
+          1867.2816162109375
+        ],
+        [
+          1282.3125,
+          1867.186767578125
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 9,
+      "raw_content": "In",
+      "text": "In",
+      "tables": [],
+      "image_refs": []
+    },
+    {
+      "block_id": 10,
+      "block_label": "footer",
+      "block_order": null,
+      "block_bbox": [
+        522,
+        1951,
+        1040,
+        2031
+      ],
+      "block_quad": [
+        [
+          522.3001708984375,
+          1951.20361328125
+        ],
+        [
+          1040.11865234375,
+          1951.307861328125
+        ],
+        [
+          1040.2056884765625,
+          2031.059326171875
+        ],
+        [
+          522.315185546875,
+          2031.0416259765625
+        ]
+      ],
+      "result_index": 0,
+      "block_index": 10,
+      "raw_content": "6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809\nMain Line : +65 6222-3711, Fax : +65 6293-3680\nCOMPANY REGISTRATION NUMBER: 197501152G",
+      "text": "6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809 Main Line : +65 6222-3711, Fax : +65 6293-3680 COMPANY REGISTRATION NUMBER: 197501152G",
+      "tables": [],
+      "image_refs": []
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "table_index": 0,
+      "rows": [
+        [
+          {
+            "text": "From",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": LAEM CHABANG, THAILAND",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "INVOICE & PACKING LIST",
+            "attributes": {
+              "colspan": "2"
+            }
+          }
+        ],
+        [
+          {
+            "text": "To",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": GURUGRAM - PATLIICD - INDIA",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Date",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 02-Apr-26",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Vessel",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": DELPHINUS C 0110W",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Invoice",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 26040126",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "ETD",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 08-Apr-26",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "BL No.",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": ONEYBKKG83552600",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Payment",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": NON COMMERCIAL VALUE",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "EXP Ref no.",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": K3-64-NINTT-0029",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ]
+      ],
+      "grid": [
+        [
+          {
+            "text": "From",
+            "source_row": 0,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": LAEM CHABANG, THAILAND",
+            "source_row": 0,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "INVOICE & PACKING LIST",
+            "source_row": 0,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": "INVOICE & PACKING LIST",
+            "source_row": 0,
+            "source_column": 2,
+            "merged": true
+          }
+        ],
+        [
+          {
+            "text": "To",
+            "source_row": 1,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": GURUGRAM - PATLIICD - INDIA",
+            "source_row": 1,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "Date",
+            "source_row": 1,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": ": 02-Apr-26",
+            "source_row": 1,
+            "source_column": 3,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Vessel",
+            "source_row": 2,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": DELPHINUS C 0110W",
+            "source_row": 2,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "Invoice",
+            "source_row": 2,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": ": 26040126",
+            "source_row": 2,
+            "source_column": 3,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "ETD",
+            "source_row": 3,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": 08-Apr-26",
+            "source_row": 3,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "BL No.",
+            "source_row": 3,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": ": ONEYBKKG83552600",
+            "source_row": 3,
+            "source_column": 3,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Payment",
+            "source_row": 4,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": NON COMMERCIAL VALUE",
+            "source_row": 4,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "EXP Ref no.",
+            "source_row": 4,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": ": K3-64-NINTT-0029",
+            "source_row": 4,
+            "source_column": 3,
+            "merged": false
+          }
+        ]
+      ],
+      "header_row": null,
+      "column_mapping": {},
+      "item_rows": [],
+      "parse_status": "rows_only",
+      "block_id": 2,
+      "block_label": "table",
+      "result_index": 0
+    },
+    {
+      "page": 1,
+      "table_index": 1,
+      "rows": [
+        [
+          {
+            "text": "TTC P/N",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Description",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Quantity",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "UOM",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Currency",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Unit Price (USD)",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "Amount (USD)",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "CIF",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "TG2241002950",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "COOLER ASSY OIL",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "36",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "PCS",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "USD",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "8.415",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "302.94",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "GRAND TOTAL",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "36",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "PCS",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "USD",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "302.94",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ]
+      ],
+      "grid": [
+        [
+          {
+            "text": "TTC P/N",
+            "source_row": 0,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "Description",
+            "source_row": 0,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "Quantity",
+            "source_row": 0,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": "UOM",
+            "source_row": 0,
+            "source_column": 3,
+            "merged": false
+          },
+          {
+            "text": "Currency",
+            "source_row": 0,
+            "source_column": 4,
+            "merged": false
+          },
+          {
+            "text": "Unit Price (USD)",
+            "source_row": 0,
+            "source_column": 5,
+            "merged": false
+          },
+          {
+            "text": "Amount (USD)",
+            "source_row": 0,
+            "source_column": 6,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 3,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 4,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 1,
+            "source_column": 5,
+            "merged": false
+          },
+          {
+            "text": "CIF",
+            "source_row": 1,
+            "source_column": 6,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "TG2241002950",
+            "source_row": 2,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "COOLER ASSY OIL",
+            "source_row": 2,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "36",
+            "source_row": 2,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": "PCS",
+            "source_row": 2,
+            "source_column": 3,
+            "merged": false
+          },
+          {
+            "text": "USD",
+            "source_row": 2,
+            "source_column": 4,
+            "merged": false
+          },
+          {
+            "text": "8.415",
+            "source_row": 2,
+            "source_column": 5,
+            "merged": false
+          },
+          {
+            "text": "302.94",
+            "source_row": 2,
+            "source_column": 6,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "GRAND TOTAL",
+            "source_row": 3,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 3,
+            "source_column": 1,
+            "merged": false
+          },
+          {
+            "text": "36",
+            "source_row": 3,
+            "source_column": 2,
+            "merged": false
+          },
+          {
+            "text": "PCS",
+            "source_row": 3,
+            "source_column": 3,
+            "merged": false
+          },
+          {
+            "text": "USD",
+            "source_row": 3,
+            "source_column": 4,
+            "merged": false
+          },
+          {
+            "text": "",
+            "source_row": 3,
+            "source_column": 5,
+            "merged": false
+          },
+          {
+            "text": "302.94",
+            "source_row": 3,
+            "source_column": 6,
+            "merged": false
+          }
+        ]
+      ],
+      "header_row": 0,
+      "column_mapping": {
+        "description": 1,
+        "quantity": 2,
+        "uom": 3,
+        "unit_price": 5,
+        "amount": 6,
+        "currency": 4
+      },
+      "item_rows": [
+        {
+          "page": 1,
+          "table_index": 1,
+          "row_index": 1,
+          "row_type": "other",
+          "values": {
+            "description": "",
+            "quantity": "",
+            "uom": "",
+            "unit_price": "",
+            "amount": "CIF",
+            "currency": ""
+          },
+          "missing_fields": [
+            "description",
+            "quantity",
+            "uom",
+            "unit_price",
+            "currency"
+          ],
+          "source_text": "CIF"
+        },
+        {
+          "page": 1,
+          "table_index": 1,
+          "row_index": 2,
+          "row_type": "item",
+          "values": {
+            "description": "COOLER ASSY OIL",
+            "quantity": "36",
+            "uom": "PCS",
+            "unit_price": "8.415",
+            "amount": "302.94",
+            "currency": "USD"
+          },
+          "missing_fields": [],
+          "source_text": "TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94"
+        },
+        {
+          "page": 1,
+          "table_index": 1,
+          "row_index": 3,
+          "row_type": "total",
+          "values": {
+            "description": "",
+            "quantity": "36",
+            "uom": "PCS",
+            "unit_price": "",
+            "amount": "302.94",
+            "currency": "USD"
+          },
+          "missing_fields": [
+            "description",
+            "unit_price"
+          ],
+          "source_text": "GRAND TOTAL  36 PCS USD  302.94"
+        }
+      ],
+      "parse_status": "structured",
+      "block_id": 3,
+      "block_label": "table",
+      "result_index": 0
+    },
+    {
+      "page": 1,
+      "table_index": 2,
+      "rows": [
+        [
+          {
+            "text": "Total net weight",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 4.680 Kgs.",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Total gross weight",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 5.490 Kgs.",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Total measurement",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": ": 0.0200 M3",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ],
+        [
+          {
+            "text": "Total",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          },
+          {
+            "text": "1 BOX",
+            "attributes": {
+              "style": "text-align: center; word-wrap: break-word;"
+            }
+          }
+        ]
+      ],
+      "grid": [
+        [
+          {
+            "text": "Total net weight",
+            "source_row": 0,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": 4.680 Kgs.",
+            "source_row": 0,
+            "source_column": 1,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Total gross weight",
+            "source_row": 1,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": 5.490 Kgs.",
+            "source_row": 1,
+            "source_column": 1,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Total measurement",
+            "source_row": 2,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": ": 0.0200 M3",
+            "source_row": 2,
+            "source_column": 1,
+            "merged": false
+          }
+        ],
+        [
+          {
+            "text": "Total",
+            "source_row": 3,
+            "source_column": 0,
+            "merged": false
+          },
+          {
+            "text": "1 BOX",
+            "source_row": 3,
+            "source_column": 1,
+            "merged": false
+          }
+        ]
+      ],
+      "header_row": null,
+      "column_mapping": {},
+      "item_rows": [],
+      "parse_status": "rows_only",
+      "block_id": 4,
+      "block_label": "table",
+      "result_index": 0
+    }
+  ],
+  "items": [
+    {
+      "page": 1,
+      "table_index": 1,
+      "row_index": 2,
+      "row_type": "item",
+      "values": {
+        "description": "COOLER ASSY OIL",
+        "quantity": "36",
+        "uom": "PCS",
+        "unit_price": "8.415",
+        "amount": "302.94",
+        "currency": "USD"
+      },
+      "missing_fields": [],
+      "source_text": "TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94"
+    },
+    {
+      "page": 1,
+      "table_index": 1,
+      "row_index": 3,
+      "row_type": "total",
+      "values": {
+        "description": "",
+        "quantity": "36",
+        "uom": "PCS",
+        "unit_price": "",
+        "amount": "302.94",
+        "currency": "USD"
+      },
+      "missing_fields": [
+        "description",
+        "unit_price"
+      ],
+      "source_text": "GRAND TOTAL  36 PCS USD  302.94"
+    }
+  ],
+  "image_refs": [],
+  "complete_text": "### TOYOTA TSUSHO ASIA PACIFIC PTE. LTD\nTOYOTA TSUSHO INDIA PVT. LTD. BUILDING# 1, SURVEY# 36, 37, AND 63, ABBANAKUPPE VILLAGE, BIDADI INDUSTRIAL AREA PHASE 1 RAMANAGARA, TALUK AND DISTRICT - 562 109 INDIA, Tel: +919741435233 Fax: +918040823101 ATTN: CHANDAN\nFrom : LAEM CHABANG, THAILAND INVOICE & PACKING LIST To : GURUGRAM - PATLIICD - INDIA Date : 02-Apr-26 Vessel : DELPHINUS C 0110W Invoice : 26040126 ETD : 08-Apr-26 BL No. : ONEYBKKG83552600 Payment : NON COMMERCIAL VALUE EXP Ref no. : K3-64-NINTT-0029\nTTC P/N Description Quantity UOM Currency Unit Price (USD) Amount (USD) CIF TG2241002950 COOLER ASSY OIL 36 PCS USD 8.415 302.94 GRAND TOTAL 36 PCS USD 302.94\nTotal net weight : 4.680 Kgs. Total gross weight : 5.490 Kgs. Total measurement : 0.0200 M3 Total 1 BOX\nCOUNTRY OF ORIGIN: THAILAND \" FREIGHT PREPAID AT TTTC \"\nShipping marks & Nos. K3-64-NINTT-0029 INDIA (PATLI ICD) MADE IN THAILAND NS2604004\nInsurance coverage under Open Policy No SGC500261 by MSIG Insurance (Singapore) Pte. Ltd\nTOYOTA TSUSHO ASIA PACIFIC PTE. LTD.\nIn\n6 Shenton Way, OUE Downtown 2, #11-08, Singapore 068809 Main Line : +65 6222-3711, Fax : +65 6293-3680 COMPANY REGISTRATION NUMBER: 197501152G"
+}

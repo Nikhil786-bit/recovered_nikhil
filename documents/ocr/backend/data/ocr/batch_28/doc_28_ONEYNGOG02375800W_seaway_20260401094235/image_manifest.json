@@ -1,0 +1,38 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_28/doc_28_ONEYNGOG02375800W_seaway_20260401094235",
+  "reference_count": 3,
+  "preserved_count": 3,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_header_image_box_0_2_218_95.jpg",
+      "filename": "img_in_header_image_box_0_2_218_95.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_header_image_box_0_2_218_95.jpg",
+      "width": 218,
+      "height": 93,
+      "file_size_bytes": 9899
+    },
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_image_box_1531_2072_1644_2176.jpg",
+      "filename": "img_in_image_box_1531_2072_1644_2176.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_image_box_1531_2072_1644_2176.jpg",
+      "width": 113,
+      "height": 104,
+      "file_size_bytes": 8422
+    },
+    {
+      "source_page": 4,
+      "source_reference": "imgs/img_in_image_box_1063_2157_1331_2245.jpg",
+      "filename": "img_in_image_box_1063_2157_1331_2245.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_004/result_00/imgs/img_in_image_box_1063_2157_1331_2245.jpg",
+      "width": 268,
+      "height": 88,
+      "file_size_bytes": 5730
+    }
+  ]
+}

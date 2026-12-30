@@ -1,0 +1,253 @@
+{
+  "status": "success",
+  "source_pdf": "f7eb101e6689464da54d2f64fa4b36e0_IDIN00334A.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_27/f7eb101e6689464da54d2f64fa4b36e0_IDIN00334A.pdf",
+  "country": "China",
+  "page": 2,
+  "dpi": 200,
+  "processing_time_seconds": 10.1,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.056,
+    "inference_seconds": 10.037,
+    "parse_seconds": 0.004
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [],
+      "preserved": [],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_27/doc_27_IDIN00334A/_tmp_images/page_002.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 2339,
+        "height": 1653,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "figure_title",
+            "block_content": "<div style=\"text-align: center;\">INVOICE ATTACHED SHEETS Invoice No. IDIN00334A</div>\n",
+            "block_bbox": [
+              1,
+              2,
+              1268,
+              61
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_quad": [
+              [
+                1.84136962890625,
+                3.4152183532714844
+              ],
+              [
+                1268.4677734375,
+                1.6221351623535156
+              ],
+              [
+                1267.826171875,
+                59.352195739746094
+              ],
+              [
+                0.8760986328125,
+                60.59550476074219
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>NO.</td><td style='text-align: center; word-wrap: break-word;'>ORDER NO. (CUSTOMER ORDER REF NO.)</td><td style='text-align: center; word-wrap: break-word;'>PART NO.</td><td style='text-align: center; word-wrap: break-word;'>DESCRIPTION</td><td style='text-align: center; word-wrap: break-word;'>QTY</td><td style='text-align: center; word-wrap: break-word;'>UOM</td><td style='text-align: center; word-wrap: break-word;'>UNIT PRICE (USD)</td><td style='text-align: center; word-wrap: break-word;'>AMOUNT (USD)</td><td style='text-align: center; word-wrap: break-word;'>REMARKS</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>MSG06270 (JAN 26)</td><td style='text-align: center; word-wrap: break-word;'>HA0599058520</td><td style='text-align: center; word-wrap: break-word;'>GROMMET</td><td style='text-align: center; word-wrap: break-word;'>6,000</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>0.259</td><td style='text-align: center; word-wrap: break-word;'>1,554.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>MSG06270 (JAN&#x27;26 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>MBF763101</td><td style='text-align: center; word-wrap: break-word;'>ROD, DETENT</td><td style='text-align: center; word-wrap: break-word;'>4,050</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>0.246</td><td style='text-align: center; word-wrap: break-word;'>996.300</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'>MSG06270 (JAN&#x27;26 FIRM ORDER)</td><td style='text-align: center; word-wrap: break-word;'>MBF763201</td><td style='text-align: center; word-wrap: break-word;'>PIN, DETENT</td><td style='text-align: center; word-wrap: break-word;'>6,000</td><td style='text-align: center; word-wrap: break-word;'>PC</td><td style='text-align: center; word-wrap: break-word;'>0.915</td><td style='text-align: center; word-wrap: break-word;'>5,490.000</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"7\">TOTAL 16,050 PC</td><td style='text-align: center; word-wrap: break-word;'>USD</td><td style='text-align: center; word-wrap: break-word;'>8,040.30</td></tr></table>",
+            "block_bbox": [
+              0,
+              78,
+              2337,
+              1532
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_quad": [
+              [
+                -1.6885986328125,
+                81.20556640625
+              ],
+              [
+                2337.2646484375,
+                77.5318603515625
+              ],
+              [
+                2337.2646484375,
+                1530.159912109375
+              ],
+              [
+                -1.6885986328125,
+                1531.5625
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 7,
+              "label": "figure_title",
+              "score": 0.44766613841056824,
+              "coordinate": [
+                1,
+                2,
+                1268,
+                61
+              ],
+              "order": null,
+              "quad": [
+                [
+                  1.84136962890625,
+                  3.4152183532714844
+                ],
+                [
+                  1268.4677734375,
+                  1.6221351623535156
+                ],
+                [
+                  1267.826171875,
+                  59.352195739746094
+                ],
+                [
+                  0.8760986328125,
+                  60.59550476074219
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.46935173869132996,
+              "coordinate": [
+                913,
+                15,
+                1270,
+                57
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  913.5418090820312,
+                  14.7027587890625
+                ],
+                [
+                  1269.9996337890625,
+                  15.001293182373047
+                ],
+                [
+                  1269.5496826171875,
+                  57.08244323730469
+                ],
+                [
+                  913.094482421875,
+                  56.74134826660156
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.9120497107505798,
+              "coordinate": [
+                0,
+                78,
+                2337,
+                1532
+              ],
+              "order": null,
+              "quad": [
+                [
+                  -1.6885986328125,
+                  81.20556640625
+                ],
+                [
+                  2337.2646484375,
+                  77.5318603515625
+                ],
+                [
+                  2337.2646484375,
+                  1530.159912109375
+                ],
+                [
+                  -1.6885986328125,
+                  1531.5625
+                ]
+              ]
+            },
+            {
+              "cls_id": 22,
+              "label": "text",
+              "score": 0.33236321806907654,
+              "coordinate": [
+                7,
+                1492,
+                275,
+                1535
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  7.1302032470703125,
+                  1493.9154052734375
+                ],
+                [
+                  273.5687255859375,
+                  1492.29296875
+                ],
+                [
+                  274.88299560546875,
+                  1533.9256591796875
+                ],
+                [
+                  8.401535034179688,
+                  1535.42919921875
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.317596435546875,
+            0.9977948665618896,
+            0.5376957654953003,
+            -0.0007215983350761235,
+            8.795069879852235e-05
+          ]
+        }
+      }
+    }
+  ]
+}

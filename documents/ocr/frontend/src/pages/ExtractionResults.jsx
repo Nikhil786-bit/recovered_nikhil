@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Icon from '../components/Icon.jsx'
 import { apiGet, COUNTRIES, formatDate, statusClass, statusLabel } from '../api.js'
+import { Link } from 'react-router-dom'
 
 const FIELD_ORDER = [
   ['invoice_number', 'Invoice Number'],
@@ -249,9 +250,79 @@ export default function ExtractionResults() {
                     })}
                   </div>
 
+                  <div className="card-title">
+                    Complete Item Rows
+                    <span className="card-sub">{(detail.items || []).filter((row) => row.row_type === 'item').length} candidate item rows</span>
+                  </div>
+                  {(detail.items || []).length === 0 ? (
+                    <div className="empty-state">No structured item rows detected. Review the page-wise OCR text below.</div>
+                  ) : (
+                    <div className="table-wrap" style={{ marginBottom: 18 }}>
+                      <table className="data-table">
+                        <thead>
+                          <tr>
+                            <th>Page</th><th>Row</th><th>Type</th>
+                            {['order_number', 'part_number', 'serial_number', 'item_name', 'description', 'quantity', 'uom', 'unit_price', 'amount', 'currency', 'net_weight', 'gross_weight', 'packages', 'measurement'].map((key) => (
+                              <th key={key}>{key.replace(/_/g, ' ')}</th>
+                            ))}
+                            <th>Missing</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {detail.items.map((row, index) => (
+                            <tr key={`${row.page}-${row.table_index}-${row.row_index}-${index}`}>
+                              <td>{row.page ?? '—'}</td><td>{row.row_index ?? '—'}</td><td>{row.row_type}</td>
+                              {['order_number', 'part_number', 'serial_number', 'item_name', 'description', 'quantity', 'uom', 'unit_price', 'amount', 'currency', 'net_weight', 'gross_weight', 'packages', 'measurement'].map((key) => (
+                                <td key={key} className="cell-wrap">{row.values?.[key] || '—'}</td>
+                              ))}
+                              <td>{(row.missing_fields || []).join(', ') || '—'}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+
+                  <div className="page-actions" style={{ marginBottom: 14 }}>
+                    <a className="btn" href={`/api/accuracy/${detail.id}/pdf`} target="_blank" rel="noreferrer">View Original PDF</a>
+                  </div>
+
+                  {(detail.image_manifest?.assets || []).length > 0 && (
+                    <>
+                      <div className="card-title">
+                        Preserved OCR Images
+                        <span className="card-sub">
+                          {detail.image_manifest.preserved_count}/{detail.image_manifest.reference_count} image references preserved
+                        </span>
+                      </div>
+                      <div className="chip-row" style={{ marginBottom: 18 }}>
+                        {detail.image_manifest.assets.map((asset, index) => (
+                          <span className="chip" key={`${asset.source_page}-${asset.filename}-${index}`}>
+                            Page {asset.source_page}: {asset.filename} · {asset.preserved ? `${asset.width || '?'}×${asset.height || '?'}` : 'missing'}
+                          </span>
+                        ))}
+                      </div>
+                    </>
+                  )}
+
+                  {(detail.pages || []).length > 0 && (
+                    <>
+                      <div className="card-title">Page-wise OCR Content</div>
+                      {detail.pages.map((page) => (
+                        <details key={page.page} style={{ marginBottom: 8 }}>
+                          <summary>
+                            Page {page.page} · {page.status} · {page.processing_time_seconds ?? '—'}s
+                            {page.error ? ` · ${page.error}` : ''}
+                          </summary>
+                          <pre className="raw-text">{page.complete_text || 'No OCR text available.'}</pre>
+                        </details>
+                      ))}
+                    </>
+                  )}
+
                   {detail.raw_text && (
                     <>
-                      <div className="card-title">Raw OCR Text</div>
+                      <div className="card-title">Complete Raw OCR Text</div>
                       <pre className="raw-text">{detail.raw_text}</pre>
                     </>
                   )}

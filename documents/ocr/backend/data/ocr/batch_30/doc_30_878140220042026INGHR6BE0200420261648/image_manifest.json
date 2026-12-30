@@ -1,0 +1,208 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_30/doc_30_878140220042026INGHR6BE0200420261648",
+  "reference_count": 20,
+  "preserved_count": 20,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_image_box_1484_1_1677_191.jpg",
+      "filename": "img_in_image_box_1484_1_1677_191.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_image_box_1484_1_1677_191.jpg",
+      "width": 193,
+      "height": 190,
+      "file_size_bytes": 30281
+    },
+    {
+      "source_page": 1,
+      "source_reference": "imgs/img_in_image_box_2_2_862_232.jpg",
+      "filename": "img_in_image_box_2_2_862_232.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_001/result_00/imgs/img_in_image_box_2_2_862_232.jpg",
+      "width": 860,
+      "height": 230,
+      "file_size_bytes": 67622
+    },
+    {
+      "source_page": 2,
+      "source_reference": "imgs/img_in_header_image_box_153_20_269_102.jpg",
+      "filename": "img_in_header_image_box_153_20_269_102.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_002/result_00/imgs/img_in_header_image_box_153_20_269_102.jpg",
+      "width": 116,
+      "height": 82,
+      "file_size_bytes": 5793
+    },
+    {
+      "source_page": 2,
+      "source_reference": "imgs/img_in_image_box_1497_2_1687_186.jpg",
+      "filename": "img_in_image_box_1497_2_1687_186.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_002/result_00/imgs/img_in_image_box_1497_2_1687_186.jpg",
+      "width": 190,
+      "height": 184,
+      "file_size_bytes": 29057
+    },
+    {
+      "source_page": 2,
+      "source_reference": "imgs/img_in_image_box_512_15_838_101.jpg",
+      "filename": "img_in_image_box_512_15_838_101.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_002/result_00/imgs/img_in_image_box_512_15_838_101.jpg",
+      "width": 326,
+      "height": 86,
+      "file_size_bytes": 10248
+    },
+    {
+      "source_page": 3,
+      "source_reference": "imgs/img_in_image_box_1485_1_1675_193.jpg",
+      "filename": "img_in_image_box_1485_1_1675_193.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_003/result_00/imgs/img_in_image_box_1485_1_1675_193.jpg",
+      "width": 190,
+      "height": 192,
+      "file_size_bytes": 30054
+    },
+    {
+      "source_page": 3,
+      "source_reference": "imgs/img_in_image_box_152_17_267_102.jpg",
+      "filename": "img_in_image_box_152_17_267_102.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_003/result_00/imgs/img_in_image_box_152_17_267_102.jpg",
+      "width": 115,
+      "height": 85,
+      "file_size_bytes": 5779
+    },
+    {
+      "source_page": 3,
+      "source_reference": "imgs/img_in_image_box_511_14_841_101.jpg",
+      "filename": "img_in_image_box_511_14_841_101.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_003/result_00/imgs/img_in_image_box_511_14_841_101.jpg",
+      "width": 330,
+      "height": 87,
+      "file_size_bytes": 9980
+    },
+    {
+      "source_page": 4,
+      "source_reference": "imgs/img_in_image_box_1482_1_1674_193.jpg",
+      "filename": "img_in_image_box_1482_1_1674_193.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_004/result_00/imgs/img_in_image_box_1482_1_1674_193.jpg",
+      "width": 192,
+      "height": 192,
+      "file_size_bytes": 30003
+    },
+    {
+      "source_page": 4,
+      "source_reference": "imgs/img_in_image_box_152_16_267_102.jpg",
+      "filename": "img_in_image_box_152_16_267_102.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_004/result_00/imgs/img_in_image_box_152_16_267_102.jpg",
+      "width": 115,
+      "height": 86,
+      "file_size_bytes": 5844
+    },
+    {
+      "source_page": 4,
+      "source_reference": "imgs/img_in_image_box_511_14_843_102.jpg",
+      "filename": "img_in_image_box_511_14_843_102.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_004/result_00/imgs/img_in_image_box_511_14_843_102.jpg",
+      "width": 332,
+      "height": 88,
+      "file_size_bytes": 9968
+    },
+    {
+      "source_page": 5,
+      "source_reference": "imgs/img_in_image_box_1491_1_1678_192.jpg",
+      "filename": "img_in_image_box_1491_1_1678_192.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_005/result_00/imgs/img_in_image_box_1491_1_1678_192.jpg",
+      "width": 187,
+      "height": 191,
+      "file_size_bytes": 29782
+    },
+    {
+      "source_page": 5,
+      "source_reference": "imgs/img_in_image_box_156_16_272_101.jpg",
+      "filename": "img_in_image_box_156_16_272_101.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_005/result_00/imgs/img_in_image_box_156_16_272_101.jpg",
+      "width": 116,
+      "height": 85,
+      "file_size_bytes": 5803
+    },
+    {
+      "source_page": 5,
+      "source_reference": "imgs/img_in_image_box_514_14_847_102.jpg",
+      "filename": "img_in_image_box_514_14_847_102.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_005/result_00/imgs/img_in_image_box_514_14_847_102.jpg",
+      "width": 333,
+      "height": 88,
+      "file_size_bytes": 10001
+    },
+    {
+      "source_page": 6,
+      "source_reference": "imgs/img_in_header_image_box_1439_2085_1555_2162.jpg",
+      "filename": "img_in_header_image_box_1439_2085_1555_2162.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_006/result_00/imgs/img_in_header_image_box_1439_2085_1555_2162.jpg",
+      "width": 116,
+      "height": 77,
+      "file_size_bytes": 5269
+    },
+    {
+      "source_page": 6,
+      "source_reference": "imgs/img_in_image_box_63_2016_256_2196.jpg",
+      "filename": "img_in_image_box_63_2016_256_2196.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_006/result_00/imgs/img_in_image_box_63_2016_256_2196.jpg",
+      "width": 193,
+      "height": 180,
+      "file_size_bytes": 29314
+    },
+    {
+      "source_page": 6,
+      "source_reference": "imgs/img_in_image_box_880_2076_1559_2176.jpg",
+      "filename": "img_in_image_box_880_2076_1559_2176.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_006/result_00/imgs/img_in_image_box_880_2076_1559_2176.jpg",
+      "width": 679,
+      "height": 100,
+      "file_size_bytes": 18386
+    },
+    {
+      "source_page": 7,
+      "source_reference": "imgs/img_in_image_box_19_9_858_214.jpg",
+      "filename": "img_in_image_box_19_9_858_214.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_007/result_00/imgs/img_in_image_box_19_9_858_214.jpg",
+      "width": 839,
+      "height": 205,
+      "file_size_bytes": 61709
+    },
+    {
+      "source_page": 8,
+      "source_reference": "imgs/img_in_image_box_1476_3_1665_186.jpg",
+      "filename": "img_in_image_box_1476_3_1665_186.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_008/result_00/imgs/img_in_image_box_1476_3_1665_186.jpg",
+      "width": 189,
+      "height": 183,
+      "file_size_bytes": 28949
+    },
+    {
+      "source_page": 8,
+      "source_reference": "imgs/img_in_image_box_20_6_858_118.jpg",
+      "filename": "img_in_image_box_20_6_858_118.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_008/result_00/imgs/img_in_image_box_20_6_858_118.jpg",
+      "width": 838,
+      "height": 112,
+      "file_size_bytes": 22065
+    }
+  ]
+}

@@ -2,14 +2,15 @@ import React, { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import Icon from './Icon.jsx'
 import { apiGet } from '../api.js'
+import argusLogo from '../assets/ArgusBlackLogo.png'
 
 const MAIN_NAV = [
   { to: '/', label: 'Dashboard', icon: 'dashboard', end: true },
   { to: '/upload', label: 'Upload Documents', icon: 'upload' },
+  { to: '/processing', label: 'Document Processing', icon: 'history' },
   { to: '/history', label: 'Document History', icon: 'history' },
   { to: '/extraction', label: 'Extraction Results', icon: 'extraction' },
-  { to: '/comparison', label: 'Document Comparison', icon: 'comparison' },
-  { to: '/discrepancies', label: 'Discrepancy Report', icon: 'discrepancy' },
+  { to: '/dynamic-extraction', label: 'Dynamic Extraction', icon: 'extraction' },
   { to: '/reports', label: 'Excel Reports', icon: 'reports' },
 ]
 
@@ -21,22 +22,19 @@ const SYSTEM_NAV = [
 const TITLES = {
   '/': 'Dashboard',
   '/upload': 'Upload Documents',
+  '/processing': 'Document Processing',
   '/history': 'Document History',
   '/extraction': 'Extraction Results',
-  '/comparison': 'Document Comparison',
-  '/discrepancies': 'Discrepancy Report',
+  '/dynamic-extraction': 'Dynamic Extraction',
   '/reports': 'Excel Reports',
   '/settings': 'Settings',
   '/logs': 'System Logs',
 }
 
-function LogoMark({ size = 34 }) {
+function LogoMark({ size = 26 }) {
   return (
-    <span className="logo-mark" style={{ width: size, height: size }}>
-      <svg viewBox="0 0 32 32" width={size - 12} height={size - 12} aria-hidden="true">
-        <path d="M16 3l11 6.5v13L16 29 5 22.5v-13z" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" />
-        <path d="M16 9.5l5.5 3.2v6.6L16 22.5l-5.5-3.2v-6.6z" fill="currentColor" />
-      </svg>
+    <span className="logo-mark">
+      <img className="logo-img" src={argusLogo} alt="ARGUS" style={{ height: size }} />
     </span>
   )
 }
@@ -59,7 +57,6 @@ export default function Layout() {
   const profile = settings?.profile || {
     name: 'Demo User', role: 'Document Controller', initials: 'DU',
   }
-  const company = 'Toyota Tsusho'
   const appName = 'AI-Based Document Verification'
   const customer = settings?.settings?.customer_label || appName
   const title = TITLES[location.pathname] || 'Dashboard'
@@ -83,11 +80,8 @@ export default function Layout() {
 
       <aside className={`sidebar${sidebarOpen ? ' open' : ''}`}>
         <div className="sidebar-brand">
-          <LogoMark />
-          <div>
-            <div className="brand-name">{company}</div>
-            <div className="brand-sub">AI-BASED DOCUMENT VERIFICATION</div>
-          </div>
+          <LogoMark size={36} />
+          <div className="brand-sub">AI-BASED DOCUMENT VERIFICATION</div>
         </div>
 
         <nav className="sidebar-nav">
@@ -116,12 +110,15 @@ export default function Layout() {
             </button>
             <LogoMark size={30} />
             <div className="topbar-titles">
-              <div className="topbar-customer">{company}</div>
               <div className="topbar-page">{customer} · {title}</div>
             </div>
           </div>
 
           <div className="topbar-right">
+            <button className="icon-btn" aria-label="Refresh" title="Refresh page" onClick={() => window.location.reload()}>
+              <Icon name="refresh" size={19} />
+            </button>
+
             <button className="icon-btn notif-btn" aria-label="Notifications">
               <Icon name="bell" size={19} />
               <span className="notif-dot" />

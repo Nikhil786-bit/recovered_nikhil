@@ -8,6 +8,8 @@ from sqlalchemy.orm import Session
 from .. import config
 from ..database import get_db
 from ..models import Batch, Comparison, Document
+from ..services import extraction_service as es
+from ..services.verification.document_comparator import compare_item_rows
 
 router = APIRouter(prefix="/comparison", tags=["comparison"])
 discrepancies_router = APIRouter(prefix="/discrepancies", tags=["discrepancies"])
@@ -120,6 +122,16 @@ def get_comparison(
         .order_by(Document.id)
         .all()
     )
+    item_comparisons = compare_item_rows([
+        {
+            "id": doc.id,
+            "name": doc.original_filename,
+            "role": doc.role,
+            "status": doc.status,
+            "items": es.record_from_doc(doc).get("items", []),
+        }
+        for doc in docs
+    ])
 
     return {
         "batch": {
@@ -141,6 +153,7 @@ def get_comparison(
             for d in docs
         ],
         "rows": [_serialize_row(c) for c in rows],
+        "item_comparisons": item_comparisons,
     }
 
 

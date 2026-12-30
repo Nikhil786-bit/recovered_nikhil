@@ -1,0 +1,18 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_37/doc_37_CNIN00240A_revised ETD",
+  "reference_count": 1,
+  "preserved_count": 1,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 3,
+      "source_reference": "imgs/img_in_image_box_1076_1851_1410_1986.jpg",
+      "filename": "img_in_image_box_1076_1851_1410_1986.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_003/result_00/imgs/img_in_image_box_1076_1851_1410_1986.jpg",
+      "width": 334,
+      "height": 135,
+      "file_size_bytes": 12892
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "status": "success",
+  "source_pdf": "fe25232cb60c4ef6a082da9b8f06b151_MCG02062231.pdf",
+  "source_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/uploads/batch_24/fe25232cb60c4ef6a082da9b8f06b151_MCG02062231.pdf",
+  "country": "China",
+  "page": 1,
+  "dpi": 200,
+  "processing_time_seconds": 9.1,
+  "pipeline_version": "v1.8",
+  "device": "gpu:0",
+  "timings": {
+    "render_seconds": 0.373,
+    "inference_seconds": 8.722,
+    "parse_seconds": 0.004
+  },
+  "image_preservation": [
+    {
+      "status": "complete",
+      "references": [],
+      "preserved": [],
+      "errors": []
+    }
+  ],
+  "result": [
+    {
+      "res": {
+        "input_path": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_24/doc_24_MCG02062231/_tmp_images/page_001.png",
+        "page_index": null,
+        "page_count": null,
+        "width": 1653,
+        "height": 2339,
+        "model_settings": {
+          "use_doc_preprocessor": true,
+          "use_layout_detection": true,
+          "use_chart_recognition": false,
+          "use_seal_recognition": true,
+          "use_ocr_for_image_block": true,
+          "format_block_content": true,
+          "merge_layout_blocks": true,
+          "use_layout_deform": false,
+          "markdown_ignore_labels": [],
+          "return_layout_polygon_points": true
+        },
+        "parsing_res_list": [
+          {
+            "block_label": "doc_title",
+            "block_content": "# MSE 广州南丰快递货运有限公司 MSE CHINA (GUANGZHOU) CO.,LTD.",
+            "block_bbox": [
+              422,
+              0,
+              1110,
+              91
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_quad": [
+              [
+                422.43768310546875,
+                -0.8904838562011719
+              ],
+              [
+                1109.6129150390625,
+                0.21912384033203125
+              ],
+              [
+                1109.100830078125,
+                90.97100067138672
+              ],
+              [
+                422.1151428222656,
+                89.27069091796875
+              ]
+            ]
+          },
+          {
+            "block_label": "paragraph_title",
+            "block_content": "## CARGO MANIFEST",
+            "block_bbox": [
+              646,
+              100,
+              946,
+              149
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_quad": [
+              [
+                645.66015625,
+                99.72856140136719
+              ],
+              [
+                946.1409301757812,
+                99.70855712890625
+              ],
+              [
+                946.1947021484375,
+                148.93887329101562
+              ],
+              [
+                645.6909790039062,
+                148.89830017089844
+              ]
+            ]
+          },
+          {
+            "block_label": "table",
+            "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"2\">DESTINATION</td><td colspan=\"2\">ORIGIN</td><td colspan=\"2\">MASTER AWB, NO</td><td colspan=\"2\">MANIFEST NO.</td></tr><tr><td colspan=\"2\">DEL</td><td colspan=\"2\">TFU</td><td colspan=\"2\">876-43437634</td><td colspan=\"2\">MCG-20251230-3</td></tr><tr><td colspan=\"6\">CONSIGNED TO:</td><td colspan=\"2\">FLT NO. DATE</td></tr><tr><td colspan=\"6\">MSE FORWARDERS INDIA PVT LTD., DELHI, INDIA</td><td colspan=\"2\">3U9651 / 2026-1-3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DEST</td><td style='text-align: center; word-wrap: break-word;'>HAWB</td><td style='text-align: center; word-wrap: break-word;'>PC(S)</td><td style='text-align: center; word-wrap: break-word;'>WT(KG)</td><td style='text-align: center; word-wrap: break-word;'>NAME OF GOODS</td><td style='text-align: center; word-wrap: break-word;'>FREIGHT</td><td colspan=\"2\">REMARKS</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DEL</td><td style='text-align: center; word-wrap: break-word;'>MCG02062231</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>326.0</td><td style='text-align: center; word-wrap: break-word;'>MAGNET</td><td style='text-align: center; word-wrap: break-word;'>COLLECT</td><td colspan=\"2\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td></tr><tr><td colspan=\"2\">TOTAL :</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>326.0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"2\"></td></tr></table>",
+            "block_bbox": [
+              12,
+              187,
+              1609,
+              1326
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_quad": [
+              [
+                20.60821533203125,
+                186.87542724609375
+              ],
+              [
+                1609.251220703125,
+                196.75543212890625
+              ],
+              [
+                1605.759033203125,
+                1325.548095703125
+              ],
+              [
+                12.31951904296875,
+                1315.8472900390625
+              ]
+            ]
+          }
+        ],
+        "doc_preprocessor_res": {
+          "input_path": null,
+          "page_index": null,
+          "model_settings": {
+            "use_doc_orientation_classify": true,
+            "use_doc_unwarping": true
+          },
+          "angle": 0
+        },
+        "layout_det_res": {
+          "input_path": null,
+          "page_index": null,
+          "boxes": [
+            {
+              "cls_id": 6,
+              "label": "doc_title",
+              "score": 0.4590412974357605,
+              "coordinate": [
+                422,
+                0,
+                1110,
+                91
+              ],
+              "order": 1,
+              "quad": [
+                [
+                  422.43768310546875,
+                  -0.8904838562011719
+                ],
+                [
+                  1109.6129150390625,
+                  0.21912384033203125
+                ],
+                [
+                  1109.100830078125,
+                  90.97100067138672
+                ],
+                [
+                  422.1151428222656,
+                  89.27069091796875
+                ]
+              ]
+            },
+            {
+              "cls_id": 17,
+              "label": "paragraph_title",
+              "score": 0.5853433012962341,
+              "coordinate": [
+                646,
+                100,
+                946,
+                149
+              ],
+              "order": 2,
+              "quad": [
+                [
+                  645.66015625,
+                  99.72856140136719
+                ],
+                [
+                  946.1409301757812,
+                  99.70855712890625
+                ],
+                [
+                  946.1947021484375,
+                  148.93887329101562
+                ],
+                [
+                  645.6909790039062,
+                  148.89830017089844
+                ]
+              ]
+            },
+            {
+              "cls_id": 21,
+              "label": "table",
+              "score": 0.979068398475647,
+              "coordinate": [
+                12,
+                187,
+                1609,
+                1326
+              ],
+              "order": null,
+              "quad": [
+                [
+                  20.60821533203125,
+                  186.87542724609375
+                ],
+                [
+                  1609.251220703125,
+                  196.75543212890625
+                ],
+                [
+                  1605.759033203125,
+                  1325.548095703125
+                ],
+                [
+                  12.31951904296875,
+                  1315.8472900390625
+                ]
+              ]
+            }
+          ],
+          "warp_params": [
+            -0.704498291015625,
+            0.9995334148406982,
+            0.7908821702003479,
+            0.002329982351511717,
+            -0.005304440855979919
+          ]
+        }
+      }
+    }
+  ]
+}

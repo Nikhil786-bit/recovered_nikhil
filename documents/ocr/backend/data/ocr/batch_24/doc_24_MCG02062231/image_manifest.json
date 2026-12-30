@@ -1,0 +1,18 @@
+{
+  "source_folder": "/home/ekak-11/recovered_nikhil/documents/ocr/backend/data/ocr/batch_24/doc_24_MCG02062231",
+  "reference_count": 1,
+  "preserved_count": 1,
+  "missing_count": 0,
+  "assets": [
+    {
+      "source_page": 2,
+      "source_reference": "imgs/img_in_header_image_box_747_0_1247_121.jpg",
+      "filename": "img_in_header_image_box_747_0_1247_121.jpg",
+      "preserved": true,
+      "relative_path": "assets/page_002/result_00/imgs/img_in_header_image_box_747_0_1247_121.jpg",
+      "width": 500,
+      "height": 121,
+      "file_size_bytes": 26879
+    }
+  ]
+}
